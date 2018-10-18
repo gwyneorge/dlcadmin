@@ -395,7 +395,7 @@ export default {
             this.form.missingFloorBelow = parseInt(data.main_params.substring(34,36)),
             this.form.missingFloorAbove = parseInt(data.main_params.substring(36,38)),
             this.form.entranceFloor = parseInt(data.main_params.substring(38,40)),
-            this.form.ucmController = parseInt(data.main_params.substring(40,42)),
+            this.form.ucmController = parseInt(data.main_params.substring(46,48)),
             this.form.targetDistance = parseInt(data.main_params.substring(48,50)),
             this.form.homelift = parseInt(data.main_params.substring(50,52))
         },
