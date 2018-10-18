@@ -14,7 +14,9 @@ class CreateLiftStatusTable extends Migration
     public function up()
     {
         Schema::create('lift_status', function (Blueprint $table) {
-            $table->string('main_params', 100);
+            $table->string('main_params', 500);
+            $table->string('auxilary_params', 500);
+            $table->string('time_params', 500);
             $table->timestamp('last_updated_at');
         });
     }
