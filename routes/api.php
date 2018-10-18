@@ -16,3 +16,8 @@ use Illuminate\Http\Request;
 Route::middleware('auth:api')->get('/user', function (Request $request) {
     return $request->user();
 });
+
+Route::get('/lift-status', function () {
+    $status = DB::table('lift_status')->first();
+    return json_encode($status);
+});
