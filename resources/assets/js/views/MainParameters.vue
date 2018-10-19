@@ -1,5 +1,6 @@
 <template>
     <b-form @submit="onSubmit">
+        <h3>Main parameters (A)</h3>
 
         <b-form-group id="noOfStops"
             horizontal
@@ -193,7 +194,7 @@
             horizontal
             :label-cols="4"
             breakpoint="md"
-            label="A15 - Missing floor abve"
+            label="A15 - Missing floor above"
             label-for="missingFloorAbove">
             <b-form-input id="missingFloorAbove"
                 type="number"
@@ -379,7 +380,7 @@ export default {
     },
     methods: {
         setFormFromResponse(data) {
-            this.form.noOfStops = parseInt(data.main_params.substring(8,10));
+            this.form.noOfStops = parseInt(data.main_params.substring(8,10), 16);
             this.form.commandSystem = parseInt(data.main_params.substring(10,12)),
             this.form.liftType = parseInt(data.main_params.substring(12,14)),
             this.form.doorType = parseInt(data.main_params.substring(14,16)),

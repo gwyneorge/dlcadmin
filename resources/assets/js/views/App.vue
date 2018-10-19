@@ -1,12 +1,29 @@
 <template>
     <div>
-        <h1>DLC administration</h1>
-        <p>
-            <router-link :to="{ name: 'home' }">Home</router-link> |
-            <router-link :to="{ name: 'main.parameters' }">Main Parameters</router-link>
-        </p>
+        <b-navbar type="dark" variant="primary" toggleable>
+            <b-navbar-toggle target="nav_dropdown_collapse"></b-navbar-toggle>
+            <b-navbar-brand  :to="{ name: 'home' }">DLC-Admin</b-navbar-brand>
+            <b-collapse is-nav id="nav_dropdown_collapse">
+                <b-navbar-nav>
+                    <!-- Navbar dropdowns -->
+                    <b-nav-item-dropdown text="Parameters" right>
+                        <b-dropdown-item :to="{ name: 'main.parameters' }">
+                            Main Parameters
+                        </b-dropdown-item>
+                        <b-dropdown-item :to="{ name: 'auxilary.parameters' }">
+                            Auxilary Parameters
+                        </b-dropdown-item>
+                        <b-dropdown-item :to="{ name: 'time.parameters' }">
+                            Time Parameters
+                        </b-dropdown-item>
+                    </b-nav-item-dropdown>
+                </b-navbar-nav>
+            </b-collapse>
+        </b-navbar>
         <div class="container">
-            <router-view></router-view>
+            <b-card>
+                <router-view></router-view>
+            </b-card>
         </div>
     </div>
 </template>

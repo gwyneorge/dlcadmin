@@ -12,6 +12,8 @@ import 'bootstrap-vue/dist/bootstrap-vue.css'
 import App from './views/App'
 import Home from './views/Home'
 import MainParameters from './views/MainParameters'
+import AuxilaryParameters from './views/AuxilaryParameters'
+import TimeParameters from './views/TimeParameters'
 
 const router = new VueRouter({
     mode: 'history',
@@ -25,6 +27,16 @@ const router = new VueRouter({
             path: '/main-parameters',
             name: 'main.parameters',
             component: MainParameters,
+        },
+        {
+            path: '/auxilary-parameters',
+            name: 'auxilary.parameters',
+            component: AuxilaryParameters,
+        },
+        {
+            path: '/time-parameters',
+            name: 'time.parameters',
+            component: TimeParameters,
         },
     ],
 });
