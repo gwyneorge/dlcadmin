@@ -17,6 +17,8 @@ class CreateLiftStatusTable extends Migration
             $table->string('main_params', 500);
             $table->string('auxilary_params', 500);
             $table->string('time_params', 500);
+            $table->string('input_params', 500);
+            $table->string('output_params', 500);
             $table->timestamp('last_updated_at');
         });
     }

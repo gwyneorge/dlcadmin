@@ -14,6 +14,7 @@ import Home from './views/Home'
 import MainParameters from './views/MainParameters'
 import AuxilaryParameters from './views/AuxilaryParameters'
 import TimeParameters from './views/TimeParameters'
+import InputParameters from './views/InputParameters'
 
 const router = new VueRouter({
     mode: 'history',
@@ -37,6 +38,11 @@ const router = new VueRouter({
             path: '/time-parameters',
             name: 'time.parameters',
             component: TimeParameters,
+        },
+        {
+            path: '/input-parameters',
+            name: 'input.parameters',
+            component: InputParameters,
         },
     ],
 });
