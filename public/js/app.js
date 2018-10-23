@@ -1787,85 +1787,6 @@ function updateLink (link, options, obj) {
 /* 14 */
 /***/ (function(module, exports) {
 
-var g;
-
-// This works in non-strict mode
-g = (function() {
-	return this;
-})();
-
-try {
-	// This works if eval is allowed (see CSP)
-	g = g || Function("return this")() || (1,eval)("this");
-} catch(e) {
-	// This works if the window reference is available
-	if(typeof window === "object")
-		g = window;
-}
-
-// g can still be undefined, but nothing to do about it...
-// We return undefined, instead of nothing here, so it's
-// easier to handle this case. if(!global) { ...}
-
-module.exports = g;
-
-
-/***/ }),
-/* 15 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-/* harmony export (immutable) */ __webpack_exports__["a"] = pluckProps;
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__object__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__array__ = __webpack_require__(3);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__identity__ = __webpack_require__(39);
-
-
-
-
-/**
- * Given an array of properties or an object of property keys,
- * plucks all the values off the target object.
- * @param {{}|string[]} keysToPluck
- * @param {{}} objToPluck
- * @param {Function} transformFn
- * @return {{}}
- */
-function pluckProps(keysToPluck, objToPluck) {
-  var transformFn = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : __WEBPACK_IMPORTED_MODULE_2__identity__["a" /* default */];
-
-  return (Object(__WEBPACK_IMPORTED_MODULE_1__array__["d" /* isArray */])(keysToPluck) ? keysToPluck.slice() : Object(__WEBPACK_IMPORTED_MODULE_0__object__["e" /* keys */])(keysToPluck)).reduce(function (memo, prop) {
-    // eslint-disable-next-line no-sequences
-    return memo[transformFn(prop)] = objToPluck[prop], memo;
-  }, {});
-}
-
-/***/ }),
-/* 16 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-/* harmony default export */ __webpack_exports__["a"] = ({
-  props: {
-    size: {
-      type: String,
-      default: null
-    }
-  },
-  computed: {
-    sizeFormClass: function sizeFormClass() {
-      return [this.size ? "form-control-" + this.size : null];
-    },
-    sizeBtnClass: function sizeBtnClass() {
-      return [this.size ? "btn-" + this.size : null];
-    }
-  }
-});
-
-/***/ }),
-/* 17 */
-/***/ (function(module, exports) {
-
 /* globals __VUE_SSR_CONTEXT__ */
 
 // IMPORTANT: Do NOT use ES2015 features in this file.
@@ -1970,6 +1891,85 @@ module.exports = function normalizeComponent (
   }
 }
 
+
+/***/ }),
+/* 15 */
+/***/ (function(module, exports) {
+
+var g;
+
+// This works in non-strict mode
+g = (function() {
+	return this;
+})();
+
+try {
+	// This works if eval is allowed (see CSP)
+	g = g || Function("return this")() || (1,eval)("this");
+} catch(e) {
+	// This works if the window reference is available
+	if(typeof window === "object")
+		g = window;
+}
+
+// g can still be undefined, but nothing to do about it...
+// We return undefined, instead of nothing here, so it's
+// easier to handle this case. if(!global) { ...}
+
+module.exports = g;
+
+
+/***/ }),
+/* 16 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* harmony export (immutable) */ __webpack_exports__["a"] = pluckProps;
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__object__ = __webpack_require__(2);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__array__ = __webpack_require__(3);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__identity__ = __webpack_require__(39);
+
+
+
+
+/**
+ * Given an array of properties or an object of property keys,
+ * plucks all the values off the target object.
+ * @param {{}|string[]} keysToPluck
+ * @param {{}} objToPluck
+ * @param {Function} transformFn
+ * @return {{}}
+ */
+function pluckProps(keysToPluck, objToPluck) {
+  var transformFn = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : __WEBPACK_IMPORTED_MODULE_2__identity__["a" /* default */];
+
+  return (Object(__WEBPACK_IMPORTED_MODULE_1__array__["d" /* isArray */])(keysToPluck) ? keysToPluck.slice() : Object(__WEBPACK_IMPORTED_MODULE_0__object__["e" /* keys */])(keysToPluck)).reduce(function (memo, prop) {
+    // eslint-disable-next-line no-sequences
+    return memo[transformFn(prop)] = objToPluck[prop], memo;
+  }, {});
+}
+
+/***/ }),
+/* 17 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* harmony default export */ __webpack_exports__["a"] = ({
+  props: {
+    size: {
+      type: String,
+      default: null
+    }
+  },
+  computed: {
+    sizeFormClass: function sizeFormClass() {
+      return [this.size ? "form-control-" + this.size : null];
+    },
+    sizeBtnClass: function sizeBtnClass() {
+      return [this.size ? "btn-" + this.size : null];
+    }
+  }
+});
 
 /***/ }),
 /* 18 */
@@ -2142,6 +2142,12 @@ var BVRL = '__BV_root_listeners__';
 
 /***/ }),
 /* 21 */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__(207);
+
+/***/ }),
+/* 22 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2158,7 +2164,7 @@ function prefixPropName(prefix, value) {
 }
 
 /***/ }),
-/* 22 */
+/* 23 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2199,7 +2205,7 @@ function copyProps(props) {
 }
 
 /***/ }),
-/* 23 */
+/* 24 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2225,7 +2231,7 @@ function copyProps(props) {
 });
 
 /***/ }),
-/* 24 */
+/* 25 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4762,13 +4768,7 @@ Popper.Defaults = Defaults;
 /* harmony default export */ __webpack_exports__["a"] = (Popper);
 //# sourceMappingURL=popper.js.map
 
-/* WEBPACK VAR INJECTION */}.call(__webpack_exports__, __webpack_require__(14)))
-
-/***/ }),
-/* 25 */
-/***/ (function(module, exports, __webpack_require__) {
-
-module.exports = __webpack_require__(207);
+/* WEBPACK VAR INJECTION */}.call(__webpack_exports__, __webpack_require__(15)))
 
 /***/ }),
 /* 26 */
@@ -4836,7 +4836,7 @@ var props = {
 "use strict";
 /* unused harmony export props */
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_vue_functional_data_merge__ = __webpack_require__(0);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_pluck_props__ = __webpack_require__(15);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_pluck_props__ = __webpack_require__(16);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__utils_array__ = __webpack_require__(3);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__utils_object__ = __webpack_require__(2);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__utils_dom__ = __webpack_require__(4);
@@ -5464,7 +5464,7 @@ function isObject(obj) {
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_popper_js__ = __webpack_require__(24);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_popper_js__ = __webpack_require__(25);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__bv_event_class__ = __webpack_require__(33);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__object__ = __webpack_require__(2);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__array__ = __webpack_require__(3);
@@ -6926,7 +6926,7 @@ var props = Object(__WEBPACK_IMPORTED_MODULE_1__utils_object__["a" /* assign */]
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "b", function() { return props; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_vue_functional_data_merge__ = __webpack_require__(0);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_pluck_props__ = __webpack_require__(15);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_pluck_props__ = __webpack_require__(16);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__utils_object__ = __webpack_require__(2);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__link_link__ = __webpack_require__(8);
 
@@ -7025,10 +7025,10 @@ function upperFirst(str) {
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "b", function() { return props; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_vue_functional_data_merge__ = __webpack_require__(0);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_prefix_prop_name__ = __webpack_require__(21);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__utils_copyProps__ = __webpack_require__(22);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_prefix_prop_name__ = __webpack_require__(22);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__utils_copyProps__ = __webpack_require__(23);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__utils_object__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__mixins_card_mixin__ = __webpack_require__(23);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__mixins_card_mixin__ = __webpack_require__(24);
 function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
 
 
@@ -7105,10 +7105,10 @@ var props = Object(__WEBPACK_IMPORTED_MODULE_3__utils_object__["a" /* assign */]
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "b", function() { return props; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_vue_functional_data_merge__ = __webpack_require__(0);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_prefix_prop_name__ = __webpack_require__(21);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__utils_copyProps__ = __webpack_require__(22);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_prefix_prop_name__ = __webpack_require__(22);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__utils_copyProps__ = __webpack_require__(23);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__utils_object__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__mixins_card_mixin__ = __webpack_require__(23);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__mixins_card_mixin__ = __webpack_require__(24);
 function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
 
 
@@ -7154,10 +7154,10 @@ var props = Object(__WEBPACK_IMPORTED_MODULE_3__utils_object__["a" /* assign */]
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "b", function() { return props; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_vue_functional_data_merge__ = __webpack_require__(0);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_prefix_prop_name__ = __webpack_require__(21);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__utils_copyProps__ = __webpack_require__(22);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_prefix_prop_name__ = __webpack_require__(22);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__utils_copyProps__ = __webpack_require__(23);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__utils_object__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__mixins_card_mixin__ = __webpack_require__(23);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__mixins_card_mixin__ = __webpack_require__(24);
 function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
 
 
@@ -7404,7 +7404,7 @@ var unbindTargets = function unbindTargets(vnode, binding, listenTypes) {
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_popper_js__ = __webpack_require__(24);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_popper_js__ = __webpack_require__(25);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__clickout__ = __webpack_require__(114);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__listen_on_root__ = __webpack_require__(19);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__utils_array__ = __webpack_require__(3);
@@ -8021,7 +8021,7 @@ var props = {
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__mixins_id__ = __webpack_require__(5);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__mixins_form_radio_check__ = __webpack_require__(59);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__mixins_form__ = __webpack_require__(10);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__mixins_form_size__ = __webpack_require__(16);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__mixins_form_size__ = __webpack_require__(17);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__mixins_form_state__ = __webpack_require__(9);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__mixins_form_custom__ = __webpack_require__(20);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__utils_array__ = __webpack_require__(3);
@@ -9851,7 +9851,7 @@ module.exports = Cancel;
 /***/ (function(module, exports, __webpack_require__) {
 
 __webpack_require__(75);
-module.exports = __webpack_require__(235);
+module.exports = __webpack_require__(238);
 
 
 /***/ }),
@@ -9882,12 +9882,15 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_10__views_TimeParameters___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_10__views_TimeParameters__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__views_InputParameters__ = __webpack_require__(232);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__views_InputParameters___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_11__views_InputParameters__);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_12__views_OutputParameters__ = __webpack_require__(235);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_12__views_OutputParameters___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_12__views_OutputParameters__);
 
 
 
 
 __WEBPACK_IMPORTED_MODULE_0_vue___default.a.use(__WEBPACK_IMPORTED_MODULE_1_vue_router__["a" /* default */]);
 __WEBPACK_IMPORTED_MODULE_0_vue___default.a.use(__WEBPACK_IMPORTED_MODULE_2_bootstrap_vue__["a" /* default */]);
+
 
 
 
@@ -9922,6 +9925,10 @@ var router = new __WEBPACK_IMPORTED_MODULE_1_vue_router__["a" /* default */]({
         path: '/input-parameters',
         name: 'input.parameters',
         component: __WEBPACK_IMPORTED_MODULE_11__views_InputParameters___default.a
+    }, {
+        path: '/output-parameters',
+        name: 'output.parameters',
+        component: __WEBPACK_IMPORTED_MODULE_12__views_OutputParameters___default.a
     }]
 });
 
@@ -20895,7 +20902,7 @@ Vue.compile = compileToFunctions;
 
 module.exports = Vue;
 
-/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(14), __webpack_require__(77).setImmediate))
+/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(15), __webpack_require__(77).setImmediate))
 
 /***/ }),
 /* 77 */
@@ -20965,7 +20972,7 @@ exports.clearImmediate = (typeof self !== "undefined" && self.clearImmediate) ||
                          (typeof global !== "undefined" && global.clearImmediate) ||
                          (this && this.clearImmediate);
 
-/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(14)))
+/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(15)))
 
 /***/ }),
 /* 78 */
@@ -21158,7 +21165,7 @@ exports.clearImmediate = (typeof self !== "undefined" && self.clearImmediate) ||
     attachTo.clearImmediate = clearImmediate;
 }(typeof self === "undefined" ? typeof global === "undefined" ? this : global : self));
 
-/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(14), __webpack_require__(38)))
+/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(15), __webpack_require__(38)))
 
 /***/ }),
 /* 79 */
@@ -24268,7 +24275,7 @@ Object(__WEBPACK_IMPORTED_MODULE_1__utils_plugins__["c" /* vueUse */])(VuePlugin
 "use strict";
 /* unused harmony export props */
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_vue_functional_data_merge__ = __webpack_require__(0);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_pluck_props__ = __webpack_require__(15);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_pluck_props__ = __webpack_require__(16);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__utils_object__ = __webpack_require__(2);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__link_link__ = __webpack_require__(8);
 
@@ -24835,12 +24842,12 @@ Object(__WEBPACK_IMPORTED_MODULE_6__utils_plugins__["c" /* vueUse */])(VuePlugin
 "use strict";
 /* unused harmony export props */
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_vue_functional_data_merge__ = __webpack_require__(0);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_prefix_prop_name__ = __webpack_require__(21);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_prefix_prop_name__ = __webpack_require__(22);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__utils_unprefix_prop_name__ = __webpack_require__(100);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__utils_copyProps__ = __webpack_require__(22);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__utils_pluck_props__ = __webpack_require__(15);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__utils_copyProps__ = __webpack_require__(23);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__utils_pluck_props__ = __webpack_require__(16);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__utils_object__ = __webpack_require__(2);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__mixins_card_mixin__ = __webpack_require__(23);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__mixins_card_mixin__ = __webpack_require__(24);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__card_body__ = __webpack_require__(45);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__card_header__ = __webpack_require__(46);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__card_footer__ = __webpack_require__(47);
@@ -26989,7 +26996,7 @@ Object(__WEBPACK_IMPORTED_MODULE_2__utils_plugins__["c" /* vueUse */])(VuePlugin
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__mixins_id__ = __webpack_require__(5);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__mixins_form__ = __webpack_require__(10);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__mixins_form_options__ = __webpack_require__(35);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__mixins_form_size__ = __webpack_require__(16);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__mixins_form_size__ = __webpack_require__(17);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__mixins_form_state__ = __webpack_require__(9);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__mixins_form_custom__ = __webpack_require__(20);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__form_checkbox__ = __webpack_require__(58);
@@ -27138,7 +27145,7 @@ Object(__WEBPACK_IMPORTED_MODULE_2__utils_plugins__["c" /* vueUse */])(VuePlugin
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__mixins_id__ = __webpack_require__(5);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__mixins_form_options__ = __webpack_require__(35);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__mixins_form__ = __webpack_require__(10);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__mixins_form_size__ = __webpack_require__(16);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__mixins_form_size__ = __webpack_require__(17);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__mixins_form_state__ = __webpack_require__(9);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__mixins_form_custom__ = __webpack_require__(20);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__form_radio__ = __webpack_require__(60);
@@ -27282,7 +27289,7 @@ Object(__WEBPACK_IMPORTED_MODULE_1__utils_plugins__["c" /* vueUse */])(VuePlugin
 "use strict";
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__mixins_id__ = __webpack_require__(5);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__mixins_form__ = __webpack_require__(10);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__mixins_form_size__ = __webpack_require__(16);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__mixins_form_size__ = __webpack_require__(17);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__mixins_form_state__ = __webpack_require__(9);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__utils_array__ = __webpack_require__(3);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__form_input_css__ = __webpack_require__(133);
@@ -27514,7 +27521,7 @@ Object(__WEBPACK_IMPORTED_MODULE_1__utils_plugins__["c" /* vueUse */])(VuePlugin
 "use strict";
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__mixins_id__ = __webpack_require__(5);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__mixins_form__ = __webpack_require__(10);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__mixins_form_size__ = __webpack_require__(16);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__mixins_form_size__ = __webpack_require__(17);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__mixins_form_state__ = __webpack_require__(9);
 
 
@@ -27979,7 +27986,7 @@ Object(__WEBPACK_IMPORTED_MODULE_1__utils_plugins__["c" /* vueUse */])(VuePlugin
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__mixins_id__ = __webpack_require__(5);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__mixins_form_options__ = __webpack_require__(35);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__mixins_form__ = __webpack_require__(10);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__mixins_form_size__ = __webpack_require__(16);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__mixins_form_size__ = __webpack_require__(17);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__mixins_form_state__ = __webpack_require__(9);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__mixins_form_custom__ = __webpack_require__(20);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__utils_array__ = __webpack_require__(3);
@@ -28533,7 +28540,7 @@ var props = {
 "use strict";
 /* unused harmony export props */
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_vue_functional_data_merge__ = __webpack_require__(0);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_pluck_props__ = __webpack_require__(15);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_pluck_props__ = __webpack_require__(16);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__utils_object__ = __webpack_require__(2);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__utils_array__ = __webpack_require__(3);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__link_link__ = __webpack_require__(8);
@@ -29883,7 +29890,7 @@ var props = {
 /* unused harmony export props */
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__link_link__ = __webpack_require__(8);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_vue_functional_data_merge__ = __webpack_require__(0);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__utils_pluck_props__ = __webpack_require__(15);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__utils_pluck_props__ = __webpack_require__(16);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__utils_object__ = __webpack_require__(2);
 
 
@@ -31947,7 +31954,7 @@ function words(string, pattern, guard) {
 
 module.exports = startCase;
 
-/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(14)))
+/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(15)))
 
 /***/ }),
 /* 177 */
@@ -32885,7 +32892,7 @@ function get(object, path, defaultValue) {
 
 module.exports = get;
 
-/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(14)))
+/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(15)))
 
 /***/ }),
 /* 178 */
@@ -34261,7 +34268,7 @@ Object(__WEBPACK_IMPORTED_MODULE_1__utils_plugins__["c" /* vueUse */])(VuePlugin
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_popper_js__ = __webpack_require__(24);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_popper_js__ = __webpack_require__(25);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_tooltip_class__ = __webpack_require__(36);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__utils_object__ = __webpack_require__(2);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__utils_warn__ = __webpack_require__(7);
@@ -34460,7 +34467,7 @@ Object(__WEBPACK_IMPORTED_MODULE_1__utils_plugins__["c" /* vueUse */])(VuePlugin
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_popper_js__ = __webpack_require__(24);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_popper_js__ = __webpack_require__(25);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__utils_popover_class__ = __webpack_require__(66);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__utils_object__ = __webpack_require__(2);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__utils_warn__ = __webpack_require__(7);
@@ -34770,7 +34777,7 @@ exports.push([module.i, ".fade-enter-active, .fade-leave-active {\n    transitio
 /***/ (function(module, exports, __webpack_require__) {
 
 var disposed = false
-var normalizeComponent = __webpack_require__(17)
+var normalizeComponent = __webpack_require__(14)
 /* script */
 var __vue_script__ = __webpack_require__(201)
 /* template */
@@ -34818,6 +34825,9 @@ module.exports = Component.exports
 
 "use strict";
 Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
+//
+//
+//
 //
 //
 //
@@ -34923,6 +34933,16 @@ var render = function() {
                             "\n                        Input Parameters\n                    "
                           )
                         ]
+                      ),
+                      _vm._v(" "),
+                      _c(
+                        "b-dropdown-item",
+                        { attrs: { to: { name: "output.parameters" } } },
+                        [
+                          _vm._v(
+                            "\n                        Output Parameters\n                    "
+                          )
+                        ]
                       )
                     ],
                     1
@@ -34962,7 +34982,7 @@ if (false) {
 /***/ (function(module, exports, __webpack_require__) {
 
 var disposed = false
-var normalizeComponent = __webpack_require__(17)
+var normalizeComponent = __webpack_require__(14)
 /* script */
 var __vue_script__ = null
 /* template */
@@ -35029,7 +35049,7 @@ if (false) {
 /***/ (function(module, exports, __webpack_require__) {
 
 var disposed = false
-var normalizeComponent = __webpack_require__(17)
+var normalizeComponent = __webpack_require__(14)
 /* script */
 var __vue_script__ = __webpack_require__(206)
 /* template */
@@ -35077,8 +35097,10 @@ module.exports = Component.exports
 
 "use strict";
 Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_axios__ = __webpack_require__(25);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_axios__ = __webpack_require__(21);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_axios___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_axios__);
+//
+//
 //
 //
 //
@@ -36320,6 +36342,21 @@ var render = function() {
       _c("h3", [_vm._v("Main parameters (A)")]),
       _vm._v(" "),
       _c(
+        "div",
+        { staticClass: "fixedElement" },
+        [
+          _c("b-button", { attrs: { variant: "primary" } }, [_vm._v("Edit")]),
+          _vm._v(" "),
+          _c("b-button", { attrs: { variant: "danger" } }, [_vm._v("Cancel")]),
+          _vm._v(" "),
+          _c("b-button", { attrs: { type: "submit", variant: "success" } }, [
+            _vm._v("Submit")
+          ])
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
         "b-form-group",
         {
           attrs: {
@@ -36892,11 +36929,7 @@ var render = function() {
           })
         ],
         1
-      ),
-      _vm._v(" "),
-      _c("b-button", { attrs: { type: "submit", variant: "primary" } }, [
-        _vm._v("Submit")
-      ])
+      )
     ],
     1
   )
@@ -36916,7 +36949,7 @@ if (false) {
 /***/ (function(module, exports, __webpack_require__) {
 
 var disposed = false
-var normalizeComponent = __webpack_require__(17)
+var normalizeComponent = __webpack_require__(14)
 /* script */
 var __vue_script__ = __webpack_require__(227)
 /* template */
@@ -36964,7 +36997,7 @@ module.exports = Component.exports
 
 "use strict";
 Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_axios__ = __webpack_require__(25);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_axios__ = __webpack_require__(21);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_axios___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_axios__);
 //
 //
@@ -40023,7 +40056,7 @@ if (false) {
 /***/ (function(module, exports, __webpack_require__) {
 
 var disposed = false
-var normalizeComponent = __webpack_require__(17)
+var normalizeComponent = __webpack_require__(14)
 /* script */
 var __vue_script__ = __webpack_require__(230)
 /* template */
@@ -40071,7 +40104,7 @@ module.exports = Component.exports
 
 "use strict";
 Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_axios__ = __webpack_require__(25);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_axios__ = __webpack_require__(21);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_axios___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_axios__);
 //
 //
@@ -40148,7 +40181,7 @@ if (false) {
 /***/ (function(module, exports, __webpack_require__) {
 
 var disposed = false
-var normalizeComponent = __webpack_require__(17)
+var normalizeComponent = __webpack_require__(14)
 /* script */
 var __vue_script__ = __webpack_require__(233)
 /* template */
@@ -40196,7 +40229,7 @@ module.exports = Component.exports
 
 "use strict";
 Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_axios__ = __webpack_require__(25);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_axios__ = __webpack_require__(21);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_axios___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_axios__);
 //
 //
@@ -41617,6 +41650,1562 @@ if (false) {
 
 /***/ }),
 /* 235 */
+/***/ (function(module, exports, __webpack_require__) {
+
+var disposed = false
+var normalizeComponent = __webpack_require__(14)
+/* script */
+var __vue_script__ = __webpack_require__(236)
+/* template */
+var __vue_template__ = __webpack_require__(237)
+/* template functional */
+var __vue_template_functional__ = false
+/* styles */
+var __vue_styles__ = null
+/* scopeId */
+var __vue_scopeId__ = null
+/* moduleIdentifier (server only) */
+var __vue_module_identifier__ = null
+var Component = normalizeComponent(
+  __vue_script__,
+  __vue_template__,
+  __vue_template_functional__,
+  __vue_styles__,
+  __vue_scopeId__,
+  __vue_module_identifier__
+)
+Component.options.__file = "resources/assets/js/views/OutputParameters.vue"
+
+/* hot reload */
+if (false) {(function () {
+  var hotAPI = require("vue-hot-reload-api")
+  hotAPI.install(require("vue"), false)
+  if (!hotAPI.compatible) return
+  module.hot.accept()
+  if (!module.hot.data) {
+    hotAPI.createRecord("data-v-2da2521e", Component.options)
+  } else {
+    hotAPI.reload("data-v-2da2521e", Component.options)
+  }
+  module.hot.dispose(function (data) {
+    disposed = true
+  })
+})()}
+
+module.exports = Component.exports
+
+
+/***/ }),
+/* 236 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_axios__ = __webpack_require__(21);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_axios___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_axios__);
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+
+
+/* harmony default export */ __webpack_exports__["default"] = ({
+    data: function data() {
+        return {
+            form: {
+                S1: null,
+                S2: null,
+                S3: null,
+                S4: null,
+                O1: null,
+                O2: null,
+                O3: null,
+                O4: null,
+                O5: null,
+                O6: null,
+                O7: null,
+                O8: null,
+                O9: null,
+                OA: null,
+                OB: null,
+                OC: null,
+                R1: null,
+                R2: null,
+                R3: null,
+                R4: null,
+                R5: null,
+                R6: null,
+                R7: null,
+                E1: null,
+                E2: null,
+                E3: null,
+                E4: null,
+                E5: null,
+                E6: null,
+                E7: null,
+                E8: null,
+                ES1: null,
+                KK: null,
+                KA: null
+            },
+            inputs: [{ text: "Not set", value: 0 }, { text: "STOP CLOSED", value: 1 }, { text: "STOP OPEN", value: 2 }, { text: "INSPECTION", value: 3 }, { text: "NORMAL OPERATION", value: 4 }, { text: "FAULT OCCURANCE", value: 5 }, { text: "NO FAULT", value: 6 }, { text: "SLOW MOTION", value: 7 }, { text: "NO SLOW MOTION", value: 8 }, { text: "NO MOTION", value: 9 }, { text: "MOTION", value: 10 }, { text: "FAST MOTION", value: 11 }, { text: "FAST/HIGH MOTION", value: 12 }, { text: "DOOR LOCK CLOSED", value: 13 }, { text: "DOOR LOCK OPEN", value: 14 }, { text: "AT FLOOR LEVEL", value: 15 }, { text: "AT FLOOR LEVEL NO MOTION", value: 16 }, { text: "DIRECTION UP", value: 17 }, { text: "DIRECTION DOWN", value: 18 }, { text: "BUSY ON", value: 19 }, { text: "START OR MOTION", value: 20 }, { text: "VVVF BRAKE", value: 21 }, { text: "LEVELING UP", value: 22 }, { text: "LEVELING MOTION", value: 23 }, { text: "PARK TIME", value: 24 }, { text: "MOTION+BRAKE", value: 25 }, { text: "RETIRING CAM", value: 26 }, { text: "MOTION+BRAKE(INS)", value: 27 }, { text: "HIGH SPEED", value: 28 }, { text: "PAWL DEVICE", value: 29 }, { text: "START AND LOCK", value: 30 }, { text: "NO CALLS", value: 31 }, { text: "ZERO SPEED", value: 32 }, { text: "JOG SPEED", value: 33 }, { text: "M0 SIMULATOR", value: 34 }, { text: "MK SIMULATOR", value: 35 }, { text: "817 SIMULATOR", value: 36 }, { text: "HYDRAULIC UP", value: 37 }, { text: "HYDRAULIC DOWN", value: 38 }, { text: "DEVICE RESET", value: 39 }, { text: "M0", value: 40 }, { text: "M1", value: 41 }, { text: "M2", value: 42 }, { text: "M3", value: 43 }, { text: "M4", value: 44 }, { text: "CLOSE 2.DOOR", value: 45 }, { text: "OPEN 2.DOOR", value: 46 }, { text: "GONG", value: 47 }, { text: "LEVELING", value: 48 }, { text: "PREOPEN+LEVELING", value: 49 }, { text: "DOOR BRIDGING", value: 50 }, { text: "DOOR LOCK+BRAKE", value: 51 }, { text: "FAST DELAY", value: 52 }, { text: "DOWN SERVICE ARROW", value: 53 }, { text: "UP SERVICE ARROW", value: 54 }, { text: "MAX. START COUNTER", value: 55 }, { text: "ML OUTPUT", value: 56 }, { text: "HYDRAULIC MOTION", value: 57 }, { text: "ALARM FILTER", value: 58 }, { text: "PREOPEN+LEV. 2 DOOR", value: 59 }, { text: "FIRE DOOR ALARM", value: 60 }, { text: "NO FLR LEV.140", value: 61 }, { text: "PRIORITY CALL", value: 62 }, { text: "OUT OF SERVICE", value: 63 }, { text: "OVERLOAD", value: 64 }, { text: "OVERLOAD SIGNAL", value: 65 }, { text: "SLOW OR STOP", value: 66 }, { text: "POW. LINE OK", value: 67 }, { text: "POW. LINE FAILURE", value: 68 }, { text: "ERS is PASSIVE", value: 69 }, { text: "ERS is WORKING", value: 70 }, { text: "UPS ERS", value: 71 }, { text: "ERS FKK", value: 72 }, { text: "FIRE", value: 73 }, { text: "DOOR SIDE A", value: 74 }, { text: "DOOR SIDE B", value: 75 }, { text: "COUNTER M0", value: 76 }, { text: "NEXT DIRECTION DOWN", value: 77 }, { text: "NEXT DIRECTION UP", value: 78 }, { text: "NOT BUSY", value: 79 }, { text: "FAN", value: 80 }, { text: "SHORT FLOOR BOTTOM", value: 81 }, { text: "SHORT FLOOR TOP", value: 82 }, { text: "SPEED GOVERNER COIL", value: 83 }, { text: "HALL CALL SIGNAL", value: 84 }, { text: "DOWN IN FIRE", value: 85 }, { text: "UP IN FIRE", value: 86 }, { text: "HIGH TEMPERATURE", value: 87 }, { text: "DOOR INHIBITED", value: 88 }, { text: "BLOCKED", value: 89 }, { text: "ULTRA SPEED", value: 90 }, { text: "B0 BINARY CODE", value: 91 }, { text: "B1 BINARY CODE", value: 92 }, { text: "B2 BINARY CODE", value: 93 }, { text: "B3 BINARY CODE", value: 94 }, { text: "B4 BINARY CODE", value: 95 }, { text: "LOADING BUTTON", value: 96 }, { text: "SWITCH OFF UPS", value: 97 }, { text: "CAR STAYING AT 0 FLOOR", value: 100 }, { text: "CAR STAYING AT 1 FLOOR", value: 101 }, { text: "CAR STAYING AT 2 FLOOR", value: 102 }, { text: "CAR STAYING AT 3 FLOOR", value: 103 }, { text: "CAR STAYING AT 4 FLOOR", value: 104 }, { text: "CAR STAYING AT 5 FLOOR", value: 105 }, { text: "CAR STAYING AT 6 FLOOR", value: 106 }, { text: "CAR STAYING AT 7 FLOOR", value: 107 }, { text: "CAR STAYING AT 8 FLOOR", value: 108 }, { text: "CAR STAYING AT 9 FLOOR", value: 109 }, { text: "CAR STAYING AT 10 FLOOR", value: 110 }, { text: "CAR STAYING AT 11 FLOOR", value: 111 }, { text: "CAR STAYING AT 12 FLOOR", value: 112 }, { text: "CAR STAYING AT 13 FLOOR", value: 113 }, { text: "CAR STAYING AT 14 FLOOR", value: 114 }, { text: "CAR STAYING AT 15 FLOOR", value: 115 }, { text: "CAR STAYING AT 16 FLOOR", value: 116 }, { text: "CAR STAYING AT 17 FLOOR", value: 117 }, { text: "CAR STAYING AT 18 FLOOR", value: 118 }, { text: "CAR STAYING AT 19 FLOOR", value: 119 }, { text: "CAR STAYING AT 20 FLOOR", value: 120 }, { text: "CAR STAYING AT 21 FLOOR", value: 121 }, { text: "CAR STAYING AT 22 FLOOR", value: 122 }, { text: "CAR STAYING AT 23 FLOOR", value: 123 }, { text: "CAR STAYING AT 24 FLOOR", value: 124 }, { text: "CAR STAYING AT 25 FLOOR", value: 125 }, { text: "CAR STAYING AT 26 FLOOR", value: 126 }, { text: "CAR STAYING AT 27 FLOOR", value: 127 }, { text: "CAR STAYING AT 28 FLOOR", value: 128 }, { text: "CAR STAYING AT 29 FLOOR", value: 129 }, { text: "CAR STAYING AT 30 FLOOR", value: 130 }, { text: "CAR STAYING AT 31 FLOOR", value: 131 }, { text: "CAR STAYING AT 32 FLOOR", value: 132 }, { text: "CAR STAYING AT 33 FLOOR", value: 133 }, { text: "CAR STAYING AT 34 FLOOR", value: 134 }, { text: "CAR STAYING AT 35 FLOOR", value: 135 }, { text: "CAR STAYING AT 36 FLOOR", value: 136 }, { text: "CAR STAYING AT 37 FLOOR", value: 137 }, { text: "CAR STAYING AT 38 FLOOR", value: 138 }, { text: "CAR STAYING AT 39 FLOOR", value: 139 }, { text: "CAR STAYING AT 40 FLOOR", value: 140 }, { text: "CAR STAYING AT 41 FLOOR", value: 141 }, { text: "CAR STAYING AT 42 FLOOR", value: 142 }, { text: "CAR STAYING AT 43 FLOOR", value: 143 }, { text: "CAR STAYING AT 44 FLOOR", value: 144 }, { text: "CAR STAYING AT 45 FLOOR", value: 145 }, { text: "CAR STAYING AT 46 FLOOR", value: 146 }, { text: "CAR STAYING AT 47 FLOOR", value: 147 }, { text: "CAR STAYING AT 48 FLOOR", value: 148 }, { text: "CAR STAYING AT 49 FLOOR", value: 149 }, { text: "CAR STAYING AT 50 FLOOR", value: 150 }, { text: "CAR STAYING AT 51 FLOOR", value: 151 }, { text: "CAR STAYING AT 52 FLOOR", value: 152 }, { text: "CAR STAYING AT 53 FLOOR", value: 153 }, { text: "CAR STAYING AT 54 FLOOR", value: 154 }, { text: "CAR STAYING AT 55 FLOOR", value: 155 }, { text: "CAR STAYING AT 56 FLOOR", value: 156 }, { text: "CAR STAYING AT 57 FLOOR", value: 157 }, { text: "CAR STAYING AT 58 FLOOR", value: 158 }, { text: "CAR STAYING AT 59 FLOOR", value: 159 }, { text: "CAR STAYING AT 60 FLOOR", value: 160 }, { text: "CAR STAYING AT 61 FLOOR", value: 161 }, { text: "CAR STAYING AT 62 FLOOR", value: 162 }, { text: "CAR STAYING AT 63 FLOOR", value: 163 }, { text: "CAR IS AT 0 FLOOR", value: 200 }, { text: "CAR IS AT 1 FLOOR", value: 201 }, { text: "CAR IS AT 2 FLOOR", value: 202 }, { text: "CAR IS AT 3 FLOOR", value: 203 }, { text: "CAR IS AT 4 FLOOR", value: 204 }, { text: "CAR IS AT 5 FLOOR", value: 205 }, { text: "CAR IS AT 6 FLOOR", value: 206 }, { text: "CAR IS AT 7 FLOOR", value: 207 }, { text: "CAR IS AT 8 FLOOR", value: 208 }, { text: "CAR IS AT 9 FLOOR", value: 209 }, { text: "CAR IS AT 10 FLOOR", value: 210 }, { text: "CAR IS AT 11 FLOOR", value: 211 }, { text: "CAR IS AT 12 FLOOR", value: 212 }, { text: "CAR IS AT 13 FLOOR", value: 213 }, { text: "CAR IS AT 14 FLOOR", value: 214 }, { text: "CAR IS AT 15 FLOOR", value: 215 }, { text: "CAR IS AT 16 FLOOR", value: 216 }, { text: "CAR IS AT 17 FLOOR", value: 217 }, { text: "CAR IS AT 18 FLOOR", value: 218 }, { text: "CAR IS AT 19 FLOOR", value: 219 }, { text: "CAR IS AT 20 FLOOR", value: 220 }, { text: "CAR IS AT 21 FLOOR", value: 221 }, { text: "CAR IS AT 22 FLOOR", value: 222 }, { text: "CAR IS AT 23 FLOOR", value: 223 }, { text: "CAR IS AT 24 FLOOR", value: 224 }, { text: "CAR IS AT 25 FLOOR", value: 225 }, { text: "CAR IS AT 26 FLOOR", value: 226 }, { text: "CAR IS AT 27 FLOOR", value: 227 }, { text: "CAR IS AT 28 FLOOR", value: 228 }, { text: "CAR IS AT 29 FLOOR", value: 229 }, { text: "CAR IS AT 30 FLOOR", value: 230 }, { text: "CAR IS AT 31 FLOOR", value: 231 }, { text: "CAR IS AT 32 FLOOR", value: 232 }, { text: "CAR IS AT 33 FLOOR", value: 233 }, { text: "CAR IS AT 34 FLOOR", value: 234 }, { text: "CAR IS AT 35 FLOOR", value: 235 }, { text: "CAR IS AT 36 FLOOR", value: 236 }, { text: "CAR IS AT 37 FLOOR", value: 237 }, { text: "CAR IS AT 38 FLOOR", value: 238 }, { text: "CAR IS AT 39 FLOOR", value: 239 }, { text: "CAR IS AT 40 FLOOR", value: 240 }, { text: "CAR IS AT 41 FLOOR", value: 241 }, { text: "CAR IS AT 42 FLOOR", value: 242 }, { text: "CAR IS AT 43 FLOOR", value: 243 }, { text: "CAR IS AT 44 FLOOR", value: 244 }, { text: "CAR IS AT 45 FLOOR", value: 245 }, { text: "CAR IS AT 46 FLOOR", value: 246 }, { text: "CAR IS AT 47 FLOOR", value: 247 }, { text: "CAR IS AT 48 FLOOR", value: 248 }, { text: "CAR IS AT 49 FLOOR", value: 249 }],
+            error: null,
+            interval: null
+        };
+    },
+
+    methods: {
+        setFormFromResponse: function setFormFromResponse(data) {
+            this.form.S1 = parseInt(data.output_params.substring(10, 12), 16);
+            this.form.S2 = parseInt(data.output_params.substring(12, 14), 16);
+            this.form.S3 = parseInt(data.output_params.substring(14, 16), 16);
+            this.form.S4 = parseInt(data.output_params.substring(16, 18), 16);
+            this.form.O1 = parseInt(data.output_params.substring(18, 20), 16);
+            this.form.O2 = parseInt(data.output_params.substring(20, 22), 16);
+            this.form.O3 = parseInt(data.output_params.substring(22, 24), 16);
+            this.form.O4 = parseInt(data.output_params.substring(24, 26), 16);
+            this.form.O5 = parseInt(data.output_params.substring(26, 28), 16);
+            this.form.O6 = parseInt(data.output_params.substring(28, 30), 16);
+            this.form.O7 = parseInt(data.output_params.substring(30, 32), 16);
+            this.form.O8 = parseInt(data.output_params.substring(32, 34), 16);
+            this.form.O9 = parseInt(data.output_params.substring(34, 36), 16);
+            this.form.OA = parseInt(data.output_params.substring(36, 38), 16);
+            this.form.OB = parseInt(data.output_params.substring(38, 40), 16);
+            this.form.OC = parseInt(data.output_params.substring(40, 42), 16);
+            this.form.R1 = parseInt(data.output_params.substring(42, 44), 16);
+            this.form.R2 = parseInt(data.output_params.substring(44, 46), 16);
+            this.form.R3 = parseInt(data.output_params.substring(46, 48), 16);
+            this.form.R4 = parseInt(data.output_params.substring(48, 50), 16);
+            this.form.R5 = parseInt(data.output_params.substring(50, 52), 16);
+            this.form.R6 = parseInt(data.output_params.substring(52, 54), 16);
+            this.form.R7 = parseInt(data.output_params.substring(54, 56), 16);
+            this.form.E1 = parseInt(data.output_params.substring(56, 58), 16);
+            this.form.E2 = parseInt(data.output_params.substring(58, 60), 16);
+            this.form.E3 = parseInt(data.output_params.substring(60, 62), 16);
+            this.form.E4 = parseInt(data.output_params.substring(62, 64), 16);
+            this.form.E5 = parseInt(data.output_params.substring(64, 66), 16);
+            this.form.E6 = parseInt(data.output_params.substring(66, 68), 16);
+            this.form.E7 = parseInt(data.output_params.substring(68, 70), 16);
+            this.form.E8 = parseInt(data.output_params.substring(70, 72), 16);
+            this.form.ES1 = parseInt(data.output_params.substring(72, 74), 16);
+            this.form.KK = parseInt(data.output_params.substring(74, 76), 16);
+            this.form.KA = parseInt(data.output_params.substring(76, 78), 16);
+        },
+        fetchData: function fetchData() {
+            var _this = this;
+
+            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.get('/api/lift-status').then(function (response) {
+                _this.setFormFromResponse(response.data);
+            });
+        },
+        onSubmit: function onSubmit(evt) {
+            evt.preventDefault();
+            alert(JSON.stringify(this.form));
+        }
+    },
+    created: function created() {
+        this.fetchData();
+
+        this.interval = setInterval(function () {
+            this.fetchData();
+        }.bind(this), 1000);
+    },
+
+    beforeDestroy: function beforeDestroy() {
+        clearInterval(this.interval);
+    }
+});
+
+/***/ }),
+/* 237 */
+/***/ (function(module, exports, __webpack_require__) {
+
+var render = function() {
+  var _vm = this
+  var _h = _vm.$createElement
+  var _c = _vm._self._c || _h
+  return _c(
+    "b-form",
+    { on: { submit: _vm.onSubmit } },
+    [
+      _c("h3", [_vm._v("Output parameters")]),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "S1",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "S1",
+            "label-for": "S1"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "S1", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.S1,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "S1", $$v)
+              },
+              expression: "form.S1"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "S2",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "S2",
+            "label-for": "S2"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "S2", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.S2,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "S2", $$v)
+              },
+              expression: "form.S2"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "S3",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "S3",
+            "label-for": "S3"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "S3", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.S3,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "S3", $$v)
+              },
+              expression: "form.S3"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "S4",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "S4",
+            "label-for": "S4"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "S4", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.S4,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "S4", $$v)
+              },
+              expression: "form.S4"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "O1",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "O1",
+            "label-for": "O1"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "O1", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.O1,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "O1", $$v)
+              },
+              expression: "form.O1"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "O2",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "O2",
+            "label-for": "O2"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "O2", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.O2,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "O2", $$v)
+              },
+              expression: "form.O2"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "O3",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "O3",
+            "label-for": "O3"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "O3", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.O3,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "O3", $$v)
+              },
+              expression: "form.O3"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "O4",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "O4",
+            "label-for": "O4"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "O4", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.O4,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "O4", $$v)
+              },
+              expression: "form.O4"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "O5",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "O5",
+            "label-for": "O5"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "O5", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.O5,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "O5", $$v)
+              },
+              expression: "form.O5"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "O6",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "O6",
+            "label-for": "O6"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "O6", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.O6,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "O6", $$v)
+              },
+              expression: "form.O6"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "O7",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "O7",
+            "label-for": "O7"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "O7", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.O7,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "O7", $$v)
+              },
+              expression: "form.O7"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "O8",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "O8",
+            "label-for": "O8"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "O8", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.O8,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "O8", $$v)
+              },
+              expression: "form.O8"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "O9",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "O9",
+            "label-for": "O9"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "O9", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.O9,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "O9", $$v)
+              },
+              expression: "form.O9"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "OA",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "OA",
+            "label-for": "OA"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "OA", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.OA,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "OA", $$v)
+              },
+              expression: "form.OA"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "OB",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "OB",
+            "label-for": "OB"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "OB", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.OB,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "OB", $$v)
+              },
+              expression: "form.OB"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "OC",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "OC",
+            "label-for": "OC"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "OC", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.OC,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "OC", $$v)
+              },
+              expression: "form.OC"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "R1",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "R1",
+            "label-for": "R1"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "R1", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.R1,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "R1", $$v)
+              },
+              expression: "form.R1"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "R2",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "R2",
+            "label-for": "R2"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "R2", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.R2,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "R2", $$v)
+              },
+              expression: "form.R2"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "R3",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "R3",
+            "label-for": "R3"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "R3", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.R3,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "R3", $$v)
+              },
+              expression: "form.R3"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "R4",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "R4",
+            "label-for": "R4"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "R4", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.R4,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "R4", $$v)
+              },
+              expression: "form.R4"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "R5",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "R5",
+            "label-for": "R5"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "R5", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.R5,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "R5", $$v)
+              },
+              expression: "form.R5"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "R6",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "R6",
+            "label-for": "R6"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "R6", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.R6,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "R6", $$v)
+              },
+              expression: "form.R6"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "R7",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "R7",
+            "label-for": "R7"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "R7", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.R7,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "R7", $$v)
+              },
+              expression: "form.R7"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "E1",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "E1",
+            "label-for": "E1"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "E1", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.E1,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "E1", $$v)
+              },
+              expression: "form.E1"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "E2",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "E2",
+            "label-for": "E2"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "E2", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.E2,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "E2", $$v)
+              },
+              expression: "form.E2"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "E3",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "E3",
+            "label-for": "E3"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "E3", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.E3,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "E3", $$v)
+              },
+              expression: "form.E3"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "E4",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "E4",
+            "label-for": "E4"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "E4", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.E4,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "E4", $$v)
+              },
+              expression: "form.E4"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "E5",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "E5",
+            "label-for": "E5"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "E5", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.E5,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "E5", $$v)
+              },
+              expression: "form.E5"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "E6",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "E6",
+            "label-for": "E6"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "E6", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.E6,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "E6", $$v)
+              },
+              expression: "form.E6"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "E7",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "E7",
+            "label-for": "E7"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "E7", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.E7,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "E7", $$v)
+              },
+              expression: "form.E7"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "E8",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "E8",
+            "label-for": "E8"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "E8", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.E8,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "E8", $$v)
+              },
+              expression: "form.E8"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "ES1",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "ES1",
+            "label-for": "ES1"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "ES1", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.ES1,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "ES1", $$v)
+              },
+              expression: "form.ES1"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "KK",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "KK",
+            "label-for": "KK"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "KK", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.KK,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "KK", $$v)
+              },
+              expression: "form.KK"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "KA",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "KA",
+            "label-for": "KA"
+          }
+        },
+        [
+          _c("b-form-select", {
+            attrs: { id: "KA", options: _vm.inputs, required: "" },
+            model: {
+              value: _vm.form.KA,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "KA", $$v)
+              },
+              expression: "form.KA"
+            }
+          })
+        ],
+        1
+      )
+    ],
+    1
+  )
+}
+var staticRenderFns = []
+render._withStripped = true
+module.exports = { render: render, staticRenderFns: staticRenderFns }
+if (false) {
+  module.hot.accept()
+  if (module.hot.data) {
+    require("vue-hot-reload-api")      .rerender("data-v-2da2521e", module.exports)
+  }
+}
+
+/***/ }),
+/* 238 */
 /***/ (function(module, exports) {
 
 // removed by extract-text-webpack-plugin

@@ -15,6 +15,7 @@ import MainParameters from './views/MainParameters'
 import AuxilaryParameters from './views/AuxilaryParameters'
 import TimeParameters from './views/TimeParameters'
 import InputParameters from './views/InputParameters'
+import OutputParameters from './views/OutputParameters'
 
 const router = new VueRouter({
     mode: 'history',
@@ -43,6 +44,11 @@ const router = new VueRouter({
             path: '/input-parameters',
             name: 'input.parameters',
             component: InputParameters,
+        },
+        {
+            path: '/output-parameters',
+            name: 'output.parameters',
+            component: OutputParameters,
         },
     ],
 });

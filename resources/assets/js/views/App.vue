@@ -19,6 +19,9 @@
                         <b-dropdown-item :to="{ name: 'input.parameters' }">
                             Input Parameters
                         </b-dropdown-item>
+                        <b-dropdown-item :to="{ name: 'output.parameters' }">
+                            Output Parameters
+                        </b-dropdown-item>
                     </b-nav-item-dropdown>
                 </b-navbar-nav>
             </b-collapse>

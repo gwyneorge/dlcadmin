@@ -1,7 +1,11 @@
 <template>
     <b-form @submit="onSubmit">
         <h3>Main parameters (A)</h3>
-
+        <div class="fixedElement">
+            <b-button variant="primary">Edit</b-button>
+            <b-button variant="danger">Cancel</b-button>
+            <b-button type="submit" variant="success">Submit</b-button>
+        </div>
         <b-form-group id="noOfStops"
             horizontal
             :label-cols="4"
@@ -258,8 +262,6 @@
                 v-model="form.homelift">
             </b-form-select>
         </b-form-group>
-
-        <b-button type="submit" variant="primary">Submit</b-button>
 
     </b-form>
 </template>
