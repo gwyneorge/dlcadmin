@@ -40111,19 +40111,791 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 //
 //
 //
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
 
 
 /* harmony default export */ __webpack_exports__["default"] = ({
     data: function data() {
         return {
-            form: {},
+            form: {
+                c01: null,
+                c02: null,
+                c03: null,
+                c04: null,
+                c05: null,
+                c06: null,
+                c07: null,
+                c08: null,
+                c09: null,
+                c10: null,
+                c11: null,
+                c12: null,
+                c13: null,
+                c14: null,
+                c15: null,
+                c16: null,
+                c17: null,
+                c18: null,
+                c19: null,
+                c20: null,
+                c21: null,
+                c22: null,
+                c23: null,
+                c24: null,
+                c25: null,
+                c26: null,
+                c27: null,
+                c28: null,
+                c29: null,
+                c30: null,
+                c31: null,
+                c32: null,
+                c33: null,
+                c34: null,
+                c35: null,
+                c36: null,
+                c37: null,
+                c38: null,
+                c39: null,
+                c40: null,
+                c41: null,
+                c42: null,
+                c43: null,
+                c44: null,
+                c45: null
+            },
             error: null,
             interval: null
         };
     },
 
     methods: {
-        setFormFromResponse: function setFormFromResponse(data) {},
+        setFormFromResponse: function setFormFromResponse(data) {
+            this.form.c01 = parseInt(data.time_params.substring(8, 12), 16);
+            this.form.c02 = parseInt(data.time_params.substring(12, 16), 16);
+            this.form.c03 = parseInt(data.time_params.substring(16, 20), 16);
+            this.form.c04 = parseInt(data.time_params.substring(20, 24), 16);
+            this.form.c05 = parseInt(data.time_params.substring(24, 28), 16);
+            this.form.c06 = parseInt(data.time_params.substring(28, 32), 16);
+            this.form.c07 = parseInt(data.time_params.substring(32, 36), 16);
+            this.form.c08 = parseInt(data.time_params.substring(36, 40), 16);
+            this.form.c09 = parseInt(data.time_params.substring(40, 44), 16);
+            this.form.c10 = parseInt(data.time_params.substring(44, 48), 16);
+            this.form.c11 = parseInt(data.time_params.substring(48, 52), 16);
+            this.form.c12 = parseInt(data.time_params.substring(52, 56), 16);
+            this.form.c13 = parseInt(data.time_params.substring(56, 60), 16);
+            this.form.c14 = parseInt(data.time_params.substring(60, 64), 16);
+            this.form.c15 = parseInt(data.time_params.substring(64, 68), 16);
+            this.form.c16 = parseInt(data.time_params.substring(68, 72), 16);
+            this.form.c17 = parseInt(data.time_params.substring(72, 76), 16);
+            this.form.c18 = parseInt(data.time_params.substring(76, 80), 16);
+            this.form.c19 = parseInt(data.time_params.substring(80, 84), 16);
+            this.form.c20 = parseInt(data.time_params.substring(84, 88), 16);
+            this.form.c21 = parseInt(data.time_params.substring(88, 92), 16);
+            this.form.c22 = parseInt(data.time_params.substring(92, 96), 16);
+            this.form.c23 = parseInt(data.time_params.substring(96, 100), 16);
+            this.form.c24 = parseInt(data.time_params.substring(100, 104), 16);
+            this.form.c25 = parseInt(data.time_params.substring(104, 108), 16);
+            this.form.c26 = parseInt(data.time_params.substring(108, 112), 16);
+            this.form.c27 = parseInt(data.time_params.substring(112, 116), 16);
+            this.form.c28 = parseInt(data.time_params.substring(116, 120), 16);
+            this.form.c29 = parseInt(data.time_params.substring(120, 124), 16);
+            this.form.c30 = parseInt(data.time_params.substring(124, 128), 16);
+            this.form.c31 = parseInt(data.time_params.substring(128, 132), 16);
+            this.form.c32 = parseInt(data.time_params.substring(132, 136), 16);
+            this.form.c33 = parseInt(data.time_params.substring(136, 140), 16);
+            this.form.c34 = parseInt(data.time_params.substring(140, 144), 16);
+            this.form.c35 = parseInt(data.time_params.substring(144, 148), 16);
+            this.form.c36 = parseInt(data.time_params.substring(148, 152), 16);
+            this.form.c37 = parseInt(data.time_params.substring(152, 156), 16);
+            this.form.c38 = parseInt(data.time_params.substring(156, 160), 16);
+            this.form.c39 = parseInt(data.time_params.substring(160, 164), 16);
+            this.form.c40 = parseInt(data.time_params.substring(164, 168), 16);
+            this.form.c41 = parseInt(data.time_params.substring(168, 172), 16);
+            this.form.c42 = parseInt(data.time_params.substring(172, 176), 16);
+            this.form.c43 = parseInt(data.time_params.substring(176, 180), 16);
+            this.form.c44 = parseInt(data.time_params.substring(180, 184), 16);
+            this.form.c45 = parseInt(data.time_params.substring(184, 188), 16);
+        },
         fetchData: function fetchData() {
             var _this = this;
 
@@ -40157,16 +40929,1516 @@ var render = function() {
   var _vm = this
   var _h = _vm.$createElement
   var _c = _vm._self._c || _h
-  return _vm._m(0)
+  return _c(
+    "b-form",
+    { on: { submit: _vm.onSubmit } },
+    [
+      _c("h3", [_vm._v("Time parameters (C)")]),
+      _vm._v(" "),
+      _c(
+        "div",
+        { staticClass: "fixedElement" },
+        [
+          _c("b-button", { attrs: { variant: "primary" } }, [_vm._v("Edit")]),
+          _vm._v(" "),
+          _c("b-button", { attrs: { variant: "danger" } }, [_vm._v("Cancel")]),
+          _vm._v(" "),
+          _c("b-button", { attrs: { type: "submit", variant: "success" } }, [
+            _vm._v("Submit")
+          ])
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c01",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C01 - Busy period",
+            "label-for": "c01"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c01",
+              type: "number",
+              min: "20",
+              max: "999",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c01,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c01", $$v)
+              },
+              expression: "form.c01"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c02",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C02 - Park wait time",
+            "label-for": "c02"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c02",
+              type: "number",
+              min: "0",
+              max: "9999",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c02,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c02", $$v)
+              },
+              expression: "form.c02"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c03",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C03 - Open wait period",
+            "label-for": "c03"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c03",
+              type: "number",
+              min: "0",
+              max: "500",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c03,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c03", $$v)
+              },
+              expression: "form.c03"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c04",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C04 - Door open period",
+            "label-for": "c04"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c04",
+              type: "number",
+              min: "0",
+              max: "999",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c04,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c04", $$v)
+              },
+              expression: "form.c04"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c05",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C05 - Door lock wait period",
+            "label-for": "c05"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c05",
+              type: "number",
+              min: "0",
+              max: "999",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c05,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c05", $$v)
+              },
+              expression: "form.c05"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c06",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C06 - In floor wait period",
+            "label-for": "c06"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c06",
+              type: "number",
+              min: "20",
+              max: "999",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c06,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c06", $$v)
+              },
+              expression: "form.c06"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c07",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C07 - Startup delay",
+            "label-for": "c07"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c07",
+              type: "number",
+              min: "0",
+              max: "100",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c07,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c07", $$v)
+              },
+              expression: "form.c07"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c08",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C08 - Fast maximum period",
+            "label-for": "c08"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c08",
+              type: "number",
+              min: "0",
+              max: "9999",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c08,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c08", $$v)
+              },
+              expression: "form.c08"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c09",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C09 - Slow speed maximum period",
+            "label-for": "c09"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c09",
+              type: "number",
+              min: "0",
+              max: "999",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c09,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c09", $$v)
+              },
+              expression: "form.c09"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c10",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C10 - Arch travel",
+            "label-for": "c10"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c10",
+              type: "number",
+              min: "0",
+              max: "999",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c10,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c10", $$v)
+              },
+              expression: "form.c10"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c11",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C11 - Group door open period",
+            "label-for": "c11"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c11",
+              type: "number",
+              min: "6",
+              max: "999",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c11,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c11", $$v)
+              },
+              expression: "form.c11"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c12",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C12 - Brake delay time",
+            "label-for": "c12"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c12",
+              type: "number",
+              min: "0",
+              max: "100",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c12,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c12", $$v)
+              },
+              expression: "form.c12"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c13",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C13 - Motor valve delay time",
+            "label-for": "c13"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c13",
+              type: "number",
+              min: "0",
+              max: "99",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c13,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c13", $$v)
+              },
+              expression: "form.c13"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c14",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C14 - Star delta switching period",
+            "label-for": "c14"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c14",
+              type: "number",
+              min: "0",
+              max: "99",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c14,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c14", $$v)
+              },
+              expression: "form.c14"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c15",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C01 - Valve motor delay time",
+            "label-for": "c15"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c15",
+              type: "number",
+              min: "0",
+              max: "99",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c15,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c15", $$v)
+              },
+              expression: "form.c15"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c16",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C16 - Maximum busy time",
+            "label-for": "c16"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c16",
+              type: "number",
+              min: "0",
+              max: "30000",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c16,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c16", $$v)
+              },
+              expression: "form.c16"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c17",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C17 - Pawl motion up",
+            "label-for": "c17"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c17",
+              type: "number",
+              min: "0",
+              max: "999",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c17,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c17", $$v)
+              },
+              expression: "form.c17"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c18",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C18 - Pawl lock wait",
+            "label-for": "c18"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c18",
+              type: "number",
+              min: "0",
+              max: "999",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c18,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c18", $$v)
+              },
+              expression: "form.c18"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c19",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C19 - Pawl pressure wait",
+            "label-for": "c19"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c19",
+              type: "number",
+              min: "0",
+              max: "999",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c19,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c19", $$v)
+              },
+              expression: "form.c19"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c20",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C20 - DTS Button relay",
+            "label-for": "c20"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c20",
+              type: "number",
+              min: "0",
+              max: "150",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c20,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c20", $$v)
+              },
+              expression: "form.c20"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c21",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C21 - Maximum motion wait period",
+            "label-for": "c21"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c21",
+              type: "number",
+              min: "0",
+              max: "100",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c21,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c21", $$v)
+              },
+              expression: "form.c21"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c22",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C22 - Retiring cam delay",
+            "label-for": "c22"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c22",
+              type: "number",
+              min: "0",
+              max: "160",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c22,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c22", $$v)
+              },
+              expression: "form.c22"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c23",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C23 - Level overflow",
+            "label-for": "c23"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c23",
+              type: "number",
+              min: "0",
+              max: "500",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c23,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c23", $$v)
+              },
+              expression: "form.c23"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c24",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C24 - Door open delay",
+            "label-for": "c24"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c24",
+              type: "number",
+              min: "0",
+              max: "35",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c24,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c24", $$v)
+              },
+              expression: "form.c24"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c25",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C25 - Maximum ERS period",
+            "label-for": "c25"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c25",
+              type: "number",
+              min: "600",
+              max: "5000",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c25,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c25", $$v)
+              },
+              expression: "form.c25"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c26",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C26 - Fast delay timer",
+            "label-for": "c26"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c26",
+              type: "number",
+              min: "0",
+              max: "99",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c26,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c26", $$v)
+              },
+              expression: "form.c26"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c27",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C27 - Direction delay",
+            "label-for": "c27"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c27",
+              type: "number",
+              min: "0",
+              max: "110",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c27,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c27", $$v)
+              },
+              expression: "form.c27"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c28",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C28 - Maximum motor time",
+            "label-for": "c28"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c28",
+              type: "number",
+              min: "200",
+              max: "3000",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c28,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c28", $$v)
+              },
+              expression: "form.c28"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c29",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C29 - ERS door open period",
+            "label-for": "c29"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c29",
+              type: "number",
+              min: "20",
+              max: "300",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c29,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c29", $$v)
+              },
+              expression: "form.c29"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c30",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C30 - K20 period",
+            "label-for": "c30"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c30",
+              type: "number",
+              min: "6",
+              max: "200",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c30,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c30", $$v)
+              },
+              expression: "form.c30"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c31",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C31 - K22 period",
+            "label-for": "c31"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c31",
+              type: "number",
+              min: "6",
+              max: "200",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c31,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c31", $$v)
+              },
+              expression: "form.c31"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c32",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C32 - Loading period",
+            "label-for": "c32"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c32",
+              type: "number",
+              min: "0",
+              max: "9999",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c32,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c32", $$v)
+              },
+              expression: "form.c32"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c33",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C33 - Encoder control",
+            "label-for": "c33"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c33",
+              type: "number",
+              min: "20",
+              max: "99",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c33,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c33", $$v)
+              },
+              expression: "form.c33"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c34",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C34 - Contactor delay",
+            "label-for": "c34"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c34",
+              type: "number",
+              min: "0",
+              max: "10",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c34,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c34", $$v)
+              },
+              expression: "form.c34"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c35",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C35 - Priority period",
+            "label-for": "c35"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c35",
+              type: "number",
+              min: "300",
+              max: "3000",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c35,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c35", $$v)
+              },
+              expression: "form.c35"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c36",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C36 - Cam delay",
+            "label-for": "c36"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c36",
+              type: "number",
+              min: "0",
+              max: "60",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c36,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c36", $$v)
+              },
+              expression: "form.c36"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c37",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C37 - UPS ERS delay",
+            "label-for": "c37"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c37",
+              type: "number",
+              min: "20",
+              max: "200",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c37,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c37", $$v)
+              },
+              expression: "form.c37"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c38",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C38 - AGS delay",
+            "label-for": "c38"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c38",
+              type: "number",
+              min: "100",
+              max: "9999",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c38,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c38", $$v)
+              },
+              expression: "form.c38"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c39",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C39 - Early door delay",
+            "label-for": "c39"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c39",
+              type: "number",
+              min: "0",
+              max: "50",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c39,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c39", $$v)
+              },
+              expression: "form.c39"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c40",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C40 - Maximum open state",
+            "label-for": "c40"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c40",
+              type: "number",
+              min: "0",
+              max: "3000",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c40,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c40", $$v)
+              },
+              expression: "form.c40"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c41",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C41 - Gong period",
+            "label-for": "c41"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c41",
+              type: "number",
+              min: "10",
+              max: "200",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c41,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c41", $$v)
+              },
+              expression: "form.c41"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c42",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C42 - Speed governor stop delay",
+            "label-for": "c42"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c42",
+              type: "number",
+              min: "0",
+              max: "80",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c42,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c42", $$v)
+              },
+              expression: "form.c42"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c43",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C43 - ERS start wit",
+            "label-for": "c43"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c43",
+              type: "number",
+              min: "0",
+              max: "200",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c43,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c43", $$v)
+              },
+              expression: "form.c43"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c44",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C44 - Photocell period",
+            "label-for": "c44"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c44",
+              type: "number",
+              min: "20",
+              max: "500",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c44,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c44", $$v)
+              },
+              expression: "form.c44"
+            }
+          })
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
+        "b-form-group",
+        {
+          attrs: {
+            id: "c45",
+            horizontal: "",
+            "label-cols": 4,
+            breakpoint: "md",
+            label: "C45 - MI run delay",
+            "label-for": "c45"
+          }
+        },
+        [
+          _c("b-form-input", {
+            attrs: {
+              id: "c45",
+              type: "number",
+              min: "0",
+              max: "30",
+              required: ""
+            },
+            model: {
+              value: _vm.form.c45,
+              callback: function($$v) {
+                _vm.$set(_vm.form, "c45", $$v)
+              },
+              expression: "form.c45"
+            }
+          })
+        ],
+        1
+      )
+    ],
+    1
+  )
 }
-var staticRenderFns = [
-  function() {
-    var _vm = this
-    var _h = _vm.$createElement
-    var _c = _vm._self._c || _h
-    return _c("div", [_c("h3", [_vm._v("Time parameters (C)")])])
-  }
-]
+var staticRenderFns = []
 render._withStripped = true
 module.exports = { render: render, staticRenderFns: staticRenderFns }
 if (false) {
