@@ -21,3 +21,15 @@ Route::get('/lift-status', function () {
     $status = DB::table('lift_status')->first();
     return json_encode($status);
 });
+
+Route::post('/lift-action', function (Request $request) {
+	$actionName = $request->input('action');
+
+	DB::table('lift_actions')->insert([
+		'name' => $actionName, 
+		'from_ip' => $request->ip(),
+		'executed' => false
+	]);
+
+    return response('ok', 200);
+});

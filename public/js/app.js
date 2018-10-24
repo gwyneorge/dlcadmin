@@ -9884,6 +9884,10 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_11__views_InputParameters___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_11__views_InputParameters__);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_12__views_OutputParameters__ = __webpack_require__(235);
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_12__views_OutputParameters___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_12__views_OutputParameters__);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_13__views_COP__ = __webpack_require__(246);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_13__views_COP___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_13__views_COP__);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_14__views_LOP__ = __webpack_require__(248);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_14__views_LOP___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_14__views_LOP__);
 
 
 
@@ -9903,12 +9907,22 @@ __WEBPACK_IMPORTED_MODULE_0_vue___default.a.use(__WEBPACK_IMPORTED_MODULE_2_boot
 
 
 
+
+
 var router = new __WEBPACK_IMPORTED_MODULE_1_vue_router__["a" /* default */]({
     mode: 'history',
     routes: [{
         path: '/',
         name: 'home',
         component: __WEBPACK_IMPORTED_MODULE_7__views_Home___default.a
+    }, {
+        path: '/cop',
+        name: 'cop',
+        component: __WEBPACK_IMPORTED_MODULE_13__views_COP___default.a
+    }, {
+        path: '/lop',
+        name: 'lop',
+        component: __WEBPACK_IMPORTED_MODULE_14__views_LOP___default.a
     }, {
         path: '/main-parameters',
         name: 'main.parameters',
@@ -34860,6 +34874,8 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 //
 //
 //
+//
+//
 
 /* harmony default export */ __webpack_exports__["default"] = ({});
 
@@ -34891,6 +34907,14 @@ var render = function() {
               _c(
                 "b-navbar-nav",
                 [
+                  _c("b-nav-item", { attrs: { to: { name: "cop" } } }, [
+                    _vm._v("Car calls")
+                  ]),
+                  _vm._v(" "),
+                  _c("b-nav-item", { attrs: { to: { name: "lop" } } }, [
+                    _vm._v("Landing calls")
+                  ]),
+                  _vm._v(" "),
                   _c(
                     "b-nav-item-dropdown",
                     { attrs: { text: "Parameters", right: "" } },
@@ -45481,6 +45505,243 @@ if (false) {
 /***/ (function(module, exports) {
 
 // removed by extract-text-webpack-plugin
+
+/***/ }),
+/* 239 */,
+/* 240 */,
+/* 241 */,
+/* 242 */,
+/* 243 */,
+/* 244 */,
+/* 245 */,
+/* 246 */
+/***/ (function(module, exports, __webpack_require__) {
+
+var disposed = false
+var normalizeComponent = __webpack_require__(14)
+/* script */
+var __vue_script__ = __webpack_require__(250)
+/* template */
+var __vue_template__ = __webpack_require__(247)
+/* template functional */
+var __vue_template_functional__ = false
+/* styles */
+var __vue_styles__ = null
+/* scopeId */
+var __vue_scopeId__ = null
+/* moduleIdentifier (server only) */
+var __vue_module_identifier__ = null
+var Component = normalizeComponent(
+  __vue_script__,
+  __vue_template__,
+  __vue_template_functional__,
+  __vue_styles__,
+  __vue_scopeId__,
+  __vue_module_identifier__
+)
+Component.options.__file = "resources/assets/js/views/COP.vue"
+
+/* hot reload */
+if (false) {(function () {
+  var hotAPI = require("vue-hot-reload-api")
+  hotAPI.install(require("vue"), false)
+  if (!hotAPI.compatible) return
+  module.hot.accept()
+  if (!module.hot.data) {
+    hotAPI.createRecord("data-v-febe51fe", Component.options)
+  } else {
+    hotAPI.reload("data-v-febe51fe", Component.options)
+  }
+  module.hot.dispose(function (data) {
+    disposed = true
+  })
+})()}
+
+module.exports = Component.exports
+
+
+/***/ }),
+/* 247 */
+/***/ (function(module, exports, __webpack_require__) {
+
+var render = function() {
+  var _vm = this
+  var _h = _vm.$createElement
+  var _c = _vm._self._c || _h
+  return _c(
+    "div",
+    [
+      _c(
+        "b-form",
+        { on: { submit: _vm.onSubmit } },
+        [
+          _c(
+            "b-form-group",
+            {
+              attrs: {
+                id: "floor",
+                label: "Go to floor:",
+                "label-for": "floor"
+              }
+            },
+            [
+              _c("b-form-input", {
+                attrs: {
+                  id: "floor",
+                  type: "number",
+                  min: "0",
+                  max: "63",
+                  required: ""
+                },
+                model: {
+                  value: _vm.form.floor,
+                  callback: function($$v) {
+                    _vm.$set(_vm.form, "floor", $$v)
+                  },
+                  expression: "form.floor"
+                }
+              })
+            ],
+            1
+          ),
+          _vm._v(" "),
+          _c("b-button", { attrs: { type: "submit", variant: "primary" } }, [
+            _vm._v("Submit")
+          ])
+        ],
+        1
+      )
+    ],
+    1
+  )
+}
+var staticRenderFns = []
+render._withStripped = true
+module.exports = { render: render, staticRenderFns: staticRenderFns }
+if (false) {
+  module.hot.accept()
+  if (module.hot.data) {
+    require("vue-hot-reload-api")      .rerender("data-v-febe51fe", module.exports)
+  }
+}
+
+/***/ }),
+/* 248 */
+/***/ (function(module, exports, __webpack_require__) {
+
+var disposed = false
+var normalizeComponent = __webpack_require__(14)
+/* script */
+var __vue_script__ = null
+/* template */
+var __vue_template__ = __webpack_require__(249)
+/* template functional */
+var __vue_template_functional__ = false
+/* styles */
+var __vue_styles__ = null
+/* scopeId */
+var __vue_scopeId__ = null
+/* moduleIdentifier (server only) */
+var __vue_module_identifier__ = null
+var Component = normalizeComponent(
+  __vue_script__,
+  __vue_template__,
+  __vue_template_functional__,
+  __vue_styles__,
+  __vue_scopeId__,
+  __vue_module_identifier__
+)
+Component.options.__file = "resources/assets/js/views/LOP.vue"
+
+/* hot reload */
+if (false) {(function () {
+  var hotAPI = require("vue-hot-reload-api")
+  hotAPI.install(require("vue"), false)
+  if (!hotAPI.compatible) return
+  module.hot.accept()
+  if (!module.hot.data) {
+    hotAPI.createRecord("data-v-5cb8ec4a", Component.options)
+  } else {
+    hotAPI.reload("data-v-5cb8ec4a", Component.options)
+  }
+  module.hot.dispose(function (data) {
+    disposed = true
+  })
+})()}
+
+module.exports = Component.exports
+
+
+/***/ }),
+/* 249 */
+/***/ (function(module, exports, __webpack_require__) {
+
+var render = function() {
+  var _vm = this
+  var _h = _vm.$createElement
+  var _c = _vm._self._c || _h
+  return _c("div", [_vm._v("This is the LOP")])
+}
+var staticRenderFns = []
+render._withStripped = true
+module.exports = { render: render, staticRenderFns: staticRenderFns }
+if (false) {
+  module.hot.accept()
+  if (module.hot.data) {
+    require("vue-hot-reload-api")      .rerender("data-v-5cb8ec4a", module.exports)
+  }
+}
+
+/***/ }),
+/* 250 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_axios__ = __webpack_require__(21);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_axios___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_axios__);
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+
+
+/* harmony default export */ __webpack_exports__["default"] = ({
+	data: function data() {
+		return {
+			form: {
+				floor: null
+			}
+		};
+	},
+
+	methods: {
+		onSubmit: function onSubmit(evt) {
+			evt.preventDefault();
+			if (this.form.floor != null) {
+				var params = {
+					action: this.form.floor
+				};
+				__WEBPACK_IMPORTED_MODULE_0_axios___default.a.post('/api/lift-action', params).then(function (response) {});
+			}
+		}
+	}
+});
 
 /***/ })
 /******/ ]);

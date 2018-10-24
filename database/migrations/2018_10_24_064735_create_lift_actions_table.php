@@ -17,7 +17,7 @@ class CreateLiftActionsTable extends Migration
             $table->increments('id');
             $table->string('name', 10);
             $table->string('from_ip', 10);
-            $table->timestamp('registered_at');
+            $table->timestamp('registered_at')->useCurrent();
             $table->boolean('executed');
             $table->timestamp('executed_at')->nullable();
         });

@@ -5,7 +5,9 @@
             <b-navbar-brand  :to="{ name: 'home' }">DLC-Admin</b-navbar-brand>
             <b-collapse is-nav id="nav_dropdown_collapse">
                 <b-navbar-nav>
-                    <!-- Navbar dropdowns -->
+                    <b-nav-item :to="{ name: 'cop' }">Car calls</b-nav-item>
+                    <b-nav-item :to="{ name: 'lop' }">Landing calls</b-nav-item>
+                    <!-- Navbar dropdown -->
                     <b-nav-item-dropdown text="Parameters" right>
                         <b-dropdown-item :to="{ name: 'main.parameters' }">
                             Main Parameters

@@ -16,6 +16,8 @@ import AuxilaryParameters from './views/AuxilaryParameters'
 import TimeParameters from './views/TimeParameters'
 import InputParameters from './views/InputParameters'
 import OutputParameters from './views/OutputParameters'
+import COP from './views/COP'
+import LOP from './views/LOP'
 
 const router = new VueRouter({
     mode: 'history',
@@ -24,6 +26,16 @@ const router = new VueRouter({
             path: '/',
             name: 'home',
             component: Home
+        },
+        {
+            path: '/cop',
+            name: 'cop',
+            component: COP
+        },
+        {
+            path: '/lop',
+            name: 'lop',
+            component: LOP
         },
         {
             path: '/main-parameters',
