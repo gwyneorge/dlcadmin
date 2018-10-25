@@ -1,20 +1,23 @@
 <template>
-  <div>
-    <b-form @submit="onSubmit">
-      <b-form-group id="floor"
-                    label="Go to floor:"
-                    label-for="floor">
-        <b-form-input id="floor"
-                      type="number"
-                      v-model="form.floor"
-                      min=0
-                      max=63
-                      required>
-        </b-form-input>
-      </b-form-group>
-      <b-button type="submit" variant="primary">Submit</b-button>
-    </b-form>
-  </div>
+	<div>
+		<b-form @submit="onSubmit">
+
+			<h3>Car operating panel calls</h3>
+			
+		  	<b-form-group id="floor"
+				label="Go to floor:"
+		        label-for="floor">
+		    	<b-form-input id="floor"
+		        	type="number"
+		            v-model="form.floor"
+		            min=0
+		            max=63
+		            required>
+		    	</b-form-input>
+		  	</b-form-group>
+		  	<b-button type="submit" variant="primary">Submit</b-button>
+		</b-form>
+	</div>
 </template>
 
 <script>
