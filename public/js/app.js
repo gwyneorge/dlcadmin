@@ -35475,7 +35475,7 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
             var _this2 = this;
 
             evt.preventDefault();
-            var value = this.form.noOfStops + "," + this.form.commandSystem + "," + this.form.liftType + "," + this.form.doorType + "," + this.form.floorSelectorSystem + "," + this.form.preopeningDoor + "," + this.form.leveling + "," + this.form.noOfAutomaticDoorsInCabin + "," + this.form.controllerShaftCommunication + "," + this.form.noOfStoppers + "," + this.form.highSpeed + "," + this.form.group + "," + this.form.groupNo + "," + this.form.missingFloorBelow + "," + this.form.missingFloorAbove + "," + this.form.entranceFloor + "," + "0,0,0," + this.form.ucmController + "," + this.form.targetDistance + "," + this.form.homelift;
+            var value = this.form.noOfStops + "," + this.form.commandSystem + "," + this.form.liftType + "," + this.form.doorType + "," + this.form.floorSelectorSystem + "," + this.form.preopeningDoor + "," + this.form.leveling + "," + this.form.noOfAutomaticDoorsInCabin + "," + this.form.controllerShaftCommunication + "," + this.form.noOfStoppers + "," + this.form.highSpeed + "," + this.form.group + "," + this.form.groupNo + "," + this.form.missingFloorBelow + "," + this.form.missingFloorAbove + "," + this.form.entranceFloor + "," + this.form.ucmController + "," + this.form.targetDistance + "," + this.form.homelift;
 
             var params = {
                 'value': value,
