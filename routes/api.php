@@ -33,3 +33,17 @@ Route::post('/lift-action', function (Request $request) {
 
     return response('ok', 200);
 });
+
+Route::post('/lift-param-change', function (Request $request) {
+	$parameterType = $request->input('parameterType');
+	$value = $request->input('value');
+
+	DB::table('lift_param_changes')->insert([
+		'parameter_type' => $parameterType,
+		'value' => $value, 
+		'from_ip' => $request->ip(),
+		'executed' => false
+	]);
+
+    return response('ok', 200);
+});

@@ -35390,6 +35390,25 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 //
 //
 //
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
 
 
 /* harmony default export */ __webpack_exports__["default"] = ({
@@ -35431,14 +35450,17 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
             preopeningDoors: [{ text: "No", value: 0 }, { text: "Yes", value: 1 }],
             levelings: [{ text: "No", value: 0 }, { text: "Open Door/Mot+", value: 1 }, { text: "Closed Door/Mot+", value: 2 }, { text: "Open Door/Mot-", value: 3 }, { text: "Closed Door/Mot-", value: 4 }],
             error: null,
-            interval: null
+            interval: null,
+            edit: false
         };
     },
 
     methods: {
         setFormFromResponse: function setFormFromResponse(data) {
-            this.form.noOfStops = parseInt(data.main_params.substring(8, 10), 16);
-            this.form.commandSystem = parseInt(data.main_params.substring(10, 12)), this.form.liftType = parseInt(data.main_params.substring(12, 14)), this.form.doorType = parseInt(data.main_params.substring(14, 16)), this.form.floorSelectorSystem = parseInt(data.main_params.substring(16, 18)), this.form.preopeningDoor = parseInt(data.main_params.substring(18, 20)), this.form.leveling = parseInt(data.main_params.substring(20, 22)), this.form.noOfAutomaticDoorsInCabin = parseInt(data.main_params.substring(22, 24)), this.form.controllerShaftCommunication = parseInt(data.main_params.substring(24, 26)), this.form.noOfStoppers = parseInt(data.main_params.substring(26, 28)), this.form.highSpeed = parseInt(data.main_params.substring(28, 30)), this.form.group = parseInt(data.main_params.substring(30, 32)), this.form.groupNo = parseInt(data.main_params.substring(32, 34)), this.form.missingFloorBelow = parseInt(data.main_params.substring(34, 36)), this.form.missingFloorAbove = parseInt(data.main_params.substring(36, 38)), this.form.entranceFloor = parseInt(data.main_params.substring(38, 40)), this.form.ucmController = parseInt(data.main_params.substring(46, 48)), this.form.targetDistance = parseInt(data.main_params.substring(48, 50)), this.form.homelift = parseInt(data.main_params.substring(50, 52));
+            if (!this.edit) {
+                this.form.noOfStops = parseInt(data.main_params.substring(8, 10), 16);
+                this.form.commandSystem = parseInt(data.main_params.substring(10, 12)), this.form.liftType = parseInt(data.main_params.substring(12, 14)), this.form.doorType = parseInt(data.main_params.substring(14, 16)), this.form.floorSelectorSystem = parseInt(data.main_params.substring(16, 18)), this.form.preopeningDoor = parseInt(data.main_params.substring(18, 20)), this.form.leveling = parseInt(data.main_params.substring(20, 22)), this.form.noOfAutomaticDoorsInCabin = parseInt(data.main_params.substring(22, 24)), this.form.controllerShaftCommunication = parseInt(data.main_params.substring(24, 26)), this.form.noOfStoppers = parseInt(data.main_params.substring(26, 28)), this.form.highSpeed = parseInt(data.main_params.substring(28, 30)), this.form.group = parseInt(data.main_params.substring(30, 32)), this.form.groupNo = parseInt(data.main_params.substring(32, 34)), this.form.missingFloorBelow = parseInt(data.main_params.substring(34, 36)), this.form.missingFloorAbove = parseInt(data.main_params.substring(36, 38)), this.form.entranceFloor = parseInt(data.main_params.substring(38, 40)), this.form.ucmController = parseInt(data.main_params.substring(46, 48)), this.form.targetDistance = parseInt(data.main_params.substring(48, 50)), this.form.homelift = parseInt(data.main_params.substring(50, 52));
+            }
         },
         fetchData: function fetchData() {
             var _this = this;
@@ -35450,8 +35472,18 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
             });
         },
         onSubmit: function onSubmit(evt) {
+            var _this2 = this;
+
             evt.preventDefault();
-            alert(JSON.stringify(this.form));
+            var value = this.form.noOfStops + "," + this.form.commandSystem + "," + this.form.liftType + "," + this.form.doorType + "," + this.form.floorSelectorSystem + "," + this.form.preopeningDoor + "," + this.form.leveling + "," + this.form.noOfAutomaticDoorsInCabin + "," + this.form.controllerShaftCommunication + "," + this.form.noOfStoppers + "," + this.form.highSpeed + "," + this.form.group + "," + this.form.groupNo + "," + this.form.missingFloorBelow + "," + this.form.missingFloorAbove + "," + this.form.entranceFloor + "," + "0,0,0," + this.form.ucmController + "," + this.form.targetDistance + "," + this.form.homelift;
+
+            var params = {
+                'value': value,
+                'parameterType': 'main_params'
+            };
+            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.post('/api/lift-param-change', params).then(function (response) {
+                _this2.edit = false;
+            });
         }
     },
     created: function created() {
@@ -36369,13 +36401,63 @@ var render = function() {
         "div",
         { staticClass: "fixedElement" },
         [
-          _c("b-button", { attrs: { variant: "primary" } }, [_vm._v("Edit")]),
+          _c(
+            "b-button",
+            {
+              directives: [
+                {
+                  name: "show",
+                  rawName: "v-show",
+                  value: !_vm.edit,
+                  expression: "!edit"
+                }
+              ],
+              attrs: { variant: "primary" },
+              on: {
+                click: function($event) {
+                  _vm.edit = true
+                }
+              }
+            },
+            [_vm._v("Edit")]
+          ),
           _vm._v(" "),
-          _c("b-button", { attrs: { variant: "danger" } }, [_vm._v("Cancel")]),
+          _c(
+            "b-button",
+            {
+              directives: [
+                {
+                  name: "show",
+                  rawName: "v-show",
+                  value: _vm.edit,
+                  expression: "edit"
+                }
+              ],
+              attrs: { variant: "danger" },
+              on: {
+                click: function($event) {
+                  _vm.edit = false
+                }
+              }
+            },
+            [_vm._v("Cancel")]
+          ),
           _vm._v(" "),
-          _c("b-button", { attrs: { type: "submit", variant: "success" } }, [
-            _vm._v("Submit")
-          ])
+          _c(
+            "b-button",
+            {
+              directives: [
+                {
+                  name: "show",
+                  rawName: "v-show",
+                  value: _vm.edit,
+                  expression: "edit"
+                }
+              ],
+              attrs: { type: "submit", variant: "success" }
+            },
+            [_vm._v("Submit")]
+          )
         ],
         1
       ),
@@ -36399,7 +36481,8 @@ var render = function() {
               type: "number",
               min: "1",
               max: "64",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.noOfStops,
@@ -36430,7 +36513,8 @@ var render = function() {
             attrs: {
               id: "commandSystem",
               options: _vm.commandSystems,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.commandSystem,
@@ -36458,7 +36542,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "liftType", options: _vm.liftTypes, required: "" },
+            attrs: {
+              id: "liftType",
+              options: _vm.liftTypes,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.liftType,
               callback: function($$v) {
@@ -36485,7 +36574,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "doorType", options: _vm.doorTypes, required: "" },
+            attrs: {
+              id: "doorType",
+              options: _vm.doorTypes,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.doorType,
               callback: function($$v) {
@@ -36515,7 +36609,8 @@ var render = function() {
             attrs: {
               id: "floorSelectorSystem",
               options: _vm.floorSelectorSystems,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.floorSelectorSystem,
@@ -36546,7 +36641,8 @@ var render = function() {
             attrs: {
               id: "preopeningDoor",
               options: _vm.preopeningDoors,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.preopeningDoor,
@@ -36574,7 +36670,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "leveling", options: _vm.levelings, required: "" },
+            attrs: {
+              id: "leveling",
+              options: _vm.levelings,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.leveling,
               callback: function($$v) {
@@ -36604,7 +36705,8 @@ var render = function() {
             attrs: {
               id: "noOfAutomaticDoorsInCabin",
               options: _vm.noOfAutomaticDoorsInCabins,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.noOfAutomaticDoorsInCabin,
@@ -36635,7 +36737,8 @@ var render = function() {
             attrs: {
               id: "controllerShaftCommunication",
               options: _vm.controllerShaftCommunications,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.controllerShaftCommunication,
@@ -36666,7 +36769,8 @@ var render = function() {
             attrs: {
               id: "noOfStoppers",
               options: _vm.noOfStoppers,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.noOfStoppers,
@@ -36694,7 +36798,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "highSpeed", options: _vm.highSpeeds, required: "" },
+            attrs: {
+              id: "highSpeed",
+              options: _vm.highSpeeds,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.highSpeed,
               callback: function($$v) {
@@ -36721,7 +36830,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "group", options: _vm.groups, required: "" },
+            attrs: {
+              id: "group",
+              options: _vm.groups,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.group,
               callback: function($$v) {
@@ -36753,7 +36867,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "7",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.groupNo,
@@ -36786,7 +36901,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "5",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.missingFloorBelow,
@@ -36819,7 +36935,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "5",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.missingFloorAbove,
@@ -36852,7 +36969,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "8",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.entranceFloor,
@@ -36883,7 +37001,8 @@ var render = function() {
             attrs: {
               id: "ucmController",
               options: _vm.ucmControllers,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.ucmController,
@@ -36914,7 +37033,8 @@ var render = function() {
             attrs: {
               id: "targetDistance",
               options: _vm.targetDistances,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.targetDistance,
@@ -36942,7 +37062,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "homelift", options: _vm.homelifts, required: "" },
+            attrs: {
+              id: "homelift",
+              options: _vm.homelifts,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.homelift,
               callback: function($$v) {

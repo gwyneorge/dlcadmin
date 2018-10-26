@@ -16,7 +16,7 @@ class CreateLiftActionsTable extends Migration
         Schema::create('lift_actions', function (Blueprint $table) {
             $table->increments('id');
             $table->string('name', 10);
-            $table->string('from_ip', 10);
+            $table->string('from_ip', 16);
             $table->timestamp('registered_at')->useCurrent();
             $table->boolean('executed');
             $table->timestamp('executed_at')->nullable();

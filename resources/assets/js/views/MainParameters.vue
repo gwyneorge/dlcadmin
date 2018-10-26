@@ -2,9 +2,9 @@
     <b-form @submit="onSubmit">
         <h3>Main parameters (A)</h3>
         <div class="fixedElement">
-            <b-button variant="primary">Edit</b-button>
-            <b-button variant="danger">Cancel</b-button>
-            <b-button type="submit" variant="success">Submit</b-button>
+            <b-button v-on:click="edit=true" v-show="!edit" variant="primary">Edit</b-button>
+            <b-button v-on:click="edit=false" v-show="edit" variant="danger">Cancel</b-button>
+            <b-button v-show="edit" type="submit" variant="success">Submit</b-button>
         </div>
         <b-form-group id="noOfStops"
             horizontal
@@ -17,7 +17,8 @@
                 v-model="form.noOfStops"
                 min=1
                 max=64
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
 
@@ -30,7 +31,8 @@
             <b-form-select id="commandSystem"
                 :options="commandSystems"
                 required
-                v-model="form.commandSystem">
+                v-model="form.commandSystem"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -43,7 +45,8 @@
             <b-form-select id="liftType"
                 :options="liftTypes"
                 required
-                v-model="form.liftType">
+                v-model="form.liftType"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -56,7 +59,8 @@
             <b-form-select id="doorType"
                 :options="doorTypes"
                 required
-                v-model="form.doorType">
+                v-model="form.doorType"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -69,7 +73,8 @@
             <b-form-select id="floorSelectorSystem"
                 :options="floorSelectorSystems"
                 required
-                v-model="form.floorSelectorSystem">
+                v-model="form.floorSelectorSystem"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -82,7 +87,8 @@
             <b-form-select id="preopeningDoor"
                 :options="preopeningDoors"
                 required
-                v-model="form.preopeningDoor">
+                v-model="form.preopeningDoor"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -95,7 +101,8 @@
             <b-form-select id="leveling"
                 :options="levelings"
                 required
-                v-model="form.leveling">
+                v-model="form.leveling"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -108,7 +115,8 @@
             <b-form-select id="noOfAutomaticDoorsInCabin"
                 :options="noOfAutomaticDoorsInCabins"
                 required
-                v-model="form.noOfAutomaticDoorsInCabin">
+                v-model="form.noOfAutomaticDoorsInCabin"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -121,7 +129,8 @@
             <b-form-select id="controllerShaftCommunication"
                 :options="controllerShaftCommunications"
                 required
-                v-model="form.controllerShaftCommunication">
+                v-model="form.controllerShaftCommunication"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -134,7 +143,8 @@
             <b-form-select id="noOfStoppers"
                 :options="noOfStoppers"
                 required
-                v-model="form.noOfStoppers">
+                v-model="form.noOfStoppers"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -147,7 +157,8 @@
             <b-form-select id="highSpeed"
                 :options="highSpeeds"
                 required
-                v-model="form.highSpeed">
+                v-model="form.highSpeed"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -160,7 +171,8 @@
             <b-form-select id="group"
                 :options="groups"
                 required
-                v-model="form.group">
+                v-model="form.group"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -175,7 +187,8 @@
                 v-model="form.groupNo"
                 min=0
                 max=7
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
 
@@ -190,7 +203,8 @@
                 v-model="form.missingFloorBelow"
                 min=0
                 max=5
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
 
@@ -205,7 +219,8 @@
                 v-model="form.missingFloorAbove"
                 min=0
                 max=5
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
 
@@ -220,7 +235,8 @@
                 v-model="form.entranceFloor"
                 min=0
                 max=8
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
 
@@ -233,7 +249,8 @@
             <b-form-select id="ucmController"
                 :options="ucmControllers"
                 required
-                v-model="form.ucmController">
+                v-model="form.ucmController"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -246,7 +263,8 @@
             <b-form-select id="targetDistance"
                 :options="targetDistances"
                 required
-                v-model="form.targetDistance">
+                v-model="form.targetDistance"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -259,7 +277,8 @@
             <b-form-select id="homelift"
                 :options="homelifts"
                 required
-                v-model="form.homelift">
+                v-model="form.homelift"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -378,29 +397,32 @@ export default {
             ],
             error: null,
             interval: null,
+            edit: false
         };
     },
     methods: {
         setFormFromResponse(data) {
-            this.form.noOfStops = parseInt(data.main_params.substring(8,10), 16);
-            this.form.commandSystem = parseInt(data.main_params.substring(10,12)),
-            this.form.liftType = parseInt(data.main_params.substring(12,14)),
-            this.form.doorType = parseInt(data.main_params.substring(14,16)),
-            this.form.floorSelectorSystem = parseInt(data.main_params.substring(16,18)),
-            this.form.preopeningDoor = parseInt(data.main_params.substring(18,20)),
-            this.form.leveling = parseInt(data.main_params.substring(20,22)),
-            this.form.noOfAutomaticDoorsInCabin = parseInt(data.main_params.substring(22,24)),
-            this.form.controllerShaftCommunication = parseInt(data.main_params.substring(24,26)),
-            this.form.noOfStoppers = parseInt(data.main_params.substring(26,28)),
-            this.form.highSpeed = parseInt(data.main_params.substring(28,30)),
-            this.form.group = parseInt(data.main_params.substring(30,32)),
-            this.form.groupNo = parseInt(data.main_params.substring(32,34)),
-            this.form.missingFloorBelow = parseInt(data.main_params.substring(34,36)),
-            this.form.missingFloorAbove = parseInt(data.main_params.substring(36,38)),
-            this.form.entranceFloor = parseInt(data.main_params.substring(38,40)),
-            this.form.ucmController = parseInt(data.main_params.substring(46,48)),
-            this.form.targetDistance = parseInt(data.main_params.substring(48,50)),
-            this.form.homelift = parseInt(data.main_params.substring(50,52))
+            if (!this.edit) {
+                this.form.noOfStops = parseInt(data.main_params.substring(8,10), 16);
+                this.form.commandSystem = parseInt(data.main_params.substring(10,12)),
+                this.form.liftType = parseInt(data.main_params.substring(12,14)),
+                this.form.doorType = parseInt(data.main_params.substring(14,16)),
+                this.form.floorSelectorSystem = parseInt(data.main_params.substring(16,18)),
+                this.form.preopeningDoor = parseInt(data.main_params.substring(18,20)),
+                this.form.leveling = parseInt(data.main_params.substring(20,22)),
+                this.form.noOfAutomaticDoorsInCabin = parseInt(data.main_params.substring(22,24)),
+                this.form.controllerShaftCommunication = parseInt(data.main_params.substring(24,26)),
+                this.form.noOfStoppers = parseInt(data.main_params.substring(26,28)),
+                this.form.highSpeed = parseInt(data.main_params.substring(28,30)),
+                this.form.group = parseInt(data.main_params.substring(30,32)),
+                this.form.groupNo = parseInt(data.main_params.substring(32,34)),
+                this.form.missingFloorBelow = parseInt(data.main_params.substring(34,36)),
+                this.form.missingFloorAbove = parseInt(data.main_params.substring(36,38)),
+                this.form.entranceFloor = parseInt(data.main_params.substring(38,40)),
+                this.form.ucmController = parseInt(data.main_params.substring(46,48)),
+                this.form.targetDistance = parseInt(data.main_params.substring(48,50)),
+                this.form.homelift = parseInt(data.main_params.substring(50,52))
+            }
         },
         fetchData() {
             this.error = this.users = null;
@@ -411,7 +433,34 @@ export default {
         },
         onSubmit (evt) {
             evt.preventDefault();
-            alert(JSON.stringify(this.form));
+            var value = this.form.noOfStops + "," +
+                this.form.commandSystem + "," +
+                this.form.liftType + "," +
+                this.form.doorType + "," +
+                this.form.floorSelectorSystem + "," +
+                this.form.preopeningDoor + "," +
+                this.form.leveling + "," +
+                this.form.noOfAutomaticDoorsInCabin + "," +
+                this.form.controllerShaftCommunication + "," +
+                this.form.noOfStoppers + "," +
+                this.form.highSpeed + "," +
+                this.form.group + "," +
+                this.form.groupNo + "," +
+                this.form.missingFloorBelow + "," +
+                this.form.missingFloorAbove + "," +
+                this.form.entranceFloor + "," +
+                "0,0,0," +
+                this.form.ucmController + "," +
+                this.form.targetDistance + "," +
+                this.form.homelift;
+
+                var params = {
+                    'value': value,
+                    'parameterType' : 'main_params'
+                };
+                axios.post('/api/lift-param-change', params).then(response => {
+                   this.edit = false; 
+                });
         },
     },
     created() {
