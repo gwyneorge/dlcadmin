@@ -449,7 +449,6 @@ export default {
                 this.form.missingFloorBelow + "," +
                 this.form.missingFloorAbove + "," +
                 this.form.entranceFloor + "," +
-                "0,0,0," +
                 this.form.ucmController + "," +
                 this.form.targetDistance + "," +
                 this.form.homelift;
