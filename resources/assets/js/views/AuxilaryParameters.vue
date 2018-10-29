@@ -1307,7 +1307,7 @@ export default {
                 this.form.phaseControl + "," +
                 this.form.hydraulicStopStyle + "," +
                 this.form.ersMotorInverter + "," +
-                this.form.backlight + "," +
+                this.form.backlight + ",0," +
                 this.form.halfLoadCurrent + "," +
                 this.form.maximumCurrent + "," +
                 this.form.idControl + "," +
