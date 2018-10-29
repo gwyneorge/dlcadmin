@@ -16,7 +16,7 @@ class CreateLiftParamChangesTable extends Migration
         Schema::create('lift_param_changes', function (Blueprint $table) {
             $table->increments('id');
             $table->string('parameter_type', 100);
-            $table->string('value', 300);
+            $table->string('value', 1000);
             $table->string('from_ip', 16);
             $table->timestamp('registered_at')->useCurrent();
             $table->boolean('executed');

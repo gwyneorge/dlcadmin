@@ -402,8 +402,6 @@ export default {
     },
     methods: {
         setFormFromResponse(data) {
-            console.log(data.input_output.substring(120,122));
-            console.log(("00000000" + (parseInt(data.input_output.substring(120,122), 16)).toString(2)).substr(-8));
             if (!this.edit) {
                 this.form.noOfStops = parseInt(data.main_params.substring(8,10), 16);
                 this.form.commandSystem = parseInt(data.main_params.substring(10,12)),

@@ -2,9 +2,9 @@
     <b-form @submit="onSubmit">
         <h3>Time parameters (C)</h3>
         <div class="fixedElement">
-            <b-button variant="primary">Edit</b-button>
-            <b-button variant="danger">Cancel</b-button>
-            <b-button type="submit" variant="success">Submit</b-button>
+            <b-button v-on:click="edit=true" v-show="!edit" variant="primary">Edit</b-button>
+            <b-button v-on:click="edit=false" v-show="edit" variant="danger">Cancel</b-button>
+            <b-button v-show="edit" type="submit" variant="success">Submit</b-button>
         </div>
         
         <b-form-group id="c01"
@@ -18,7 +18,8 @@
                 v-model="form.c01"
                 min=20
                 max=999
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -33,7 +34,8 @@
                 v-model="form.c02"
                 min=0
                 max=9999
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -48,7 +50,8 @@
                 v-model="form.c03"
                 min=0
                 max=500
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -63,7 +66,8 @@
                 v-model="form.c04"
                 min=0
                 max=999
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -78,7 +82,8 @@
                 v-model="form.c05"
                 min=0
                 max=999
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -93,7 +98,8 @@
                 v-model="form.c06"
                 min=20
                 max=999
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -108,7 +114,8 @@
                 v-model="form.c07"
                 min=0
                 max=100
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -123,7 +130,8 @@
                 v-model="form.c08"
                 min=0
                 max=9999
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -138,7 +146,8 @@
                 v-model="form.c09"
                 min=0
                 max=999
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -153,7 +162,8 @@
                 v-model="form.c10"
                 min=0
                 max=999
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -168,7 +178,8 @@
                 v-model="form.c11"
                 min=6
                 max=999
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -183,7 +194,8 @@
                 v-model="form.c12"
                 min=0
                 max=100
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -198,7 +210,8 @@
                 v-model="form.c13"
                 min=0
                 max=99
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -213,7 +226,8 @@
                 v-model="form.c14"
                 min=0
                 max=99
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -228,7 +242,8 @@
                 v-model="form.c15"
                 min=0
                 max=99
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -243,7 +258,8 @@
                 v-model="form.c16"
                 min=0
                 max=30000
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -258,7 +274,8 @@
                 v-model="form.c17"
                 min=0
                 max=999
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -273,7 +290,8 @@
                 v-model="form.c18"
                 min=0
                 max=999
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -288,7 +306,8 @@
                 v-model="form.c19"
                 min=0
                 max=999
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -303,7 +322,8 @@
                 v-model="form.c20"
                 min=0
                 max=150
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -318,7 +338,8 @@
                 v-model="form.c21"
                 min=0
                 max=100
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -333,7 +354,8 @@
                 v-model="form.c22"
                 min=0
                 max=160
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -348,7 +370,8 @@
                 v-model="form.c23"
                 min=0
                 max=500
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -363,7 +386,8 @@
                 v-model="form.c24"
                 min=0
                 max=35
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -378,7 +402,8 @@
                 v-model="form.c25"
                 min=600
                 max=5000
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -393,7 +418,8 @@
                 v-model="form.c26"
                 min=0
                 max=99
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -408,7 +434,8 @@
                 v-model="form.c27"
                 min=0
                 max=110
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -423,7 +450,8 @@
                 v-model="form.c28"
                 min=200
                 max=3000
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -438,7 +466,8 @@
                 v-model="form.c29"
                 min=20
                 max=300
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -453,7 +482,8 @@
                 v-model="form.c30"
                 min=6
                 max=200
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -468,7 +498,8 @@
                 v-model="form.c31"
                 min=6
                 max=200
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -483,7 +514,8 @@
                 v-model="form.c32"
                 min=0
                 max=9999
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -498,7 +530,8 @@
                 v-model="form.c33"
                 min=20
                 max=99
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -513,7 +546,8 @@
                 v-model="form.c34"
                 min=0
                 max=10
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -528,7 +562,8 @@
                 v-model="form.c35"
                 min=300
                 max=3000
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -543,7 +578,8 @@
                 v-model="form.c36"
                 min=0
                 max=60
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -558,7 +594,8 @@
                 v-model="form.c37"
                 min=20
                 max=200
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -573,7 +610,8 @@
                 v-model="form.c38"
                 min=100
                 max=9999
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -588,7 +626,8 @@
                 v-model="form.c39"
                 min=0
                 max=50
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -603,7 +642,8 @@
                 v-model="form.c40"
                 min=0
                 max=3000
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -618,7 +658,8 @@
                 v-model="form.c41"
                 min=10
                 max=200
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -633,7 +674,8 @@
                 v-model="form.c42"
                 min=0
                 max=80
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -648,7 +690,8 @@
                 v-model="form.c43"
                 min=0
                 max=200
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -663,7 +706,8 @@
                 v-model="form.c44"
                 min=20
                 max=500
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
         
@@ -678,7 +722,8 @@
                 v-model="form.c45"
                 min=0
                 max=30
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
     </b-form>
@@ -737,55 +782,58 @@ export default {
             },
             error: null,
             interval: null,
+            edit: false
         };
     },
     methods: {
         setFormFromResponse(data) {
-            this.form.c01 = parseInt(data.time_params.substring(8,12), 16);
-            this.form.c02 = parseInt(data.time_params.substring(12,16), 16);
-            this.form.c03 = parseInt(data.time_params.substring(16,20), 16);
-            this.form.c04 = parseInt(data.time_params.substring(20,24), 16);
-            this.form.c05 = parseInt(data.time_params.substring(24,28), 16);
-            this.form.c06 = parseInt(data.time_params.substring(28,32), 16);
-            this.form.c07 = parseInt(data.time_params.substring(32,36), 16);
-            this.form.c08 = parseInt(data.time_params.substring(36,40), 16);
-            this.form.c09 = parseInt(data.time_params.substring(40,44), 16);
-            this.form.c10 = parseInt(data.time_params.substring(44,48), 16);
-            this.form.c11 = parseInt(data.time_params.substring(48,52), 16);
-            this.form.c12 = parseInt(data.time_params.substring(52,56), 16);
-            this.form.c13 = parseInt(data.time_params.substring(56,60), 16);
-            this.form.c14 = parseInt(data.time_params.substring(60,64), 16);
-            this.form.c15 = parseInt(data.time_params.substring(64,68), 16);
-            this.form.c16 = parseInt(data.time_params.substring(68,72), 16);
-            this.form.c17 = parseInt(data.time_params.substring(72,76), 16);
-            this.form.c18 = parseInt(data.time_params.substring(76,80), 16);
-            this.form.c19 = parseInt(data.time_params.substring(80,84), 16);
-            this.form.c20 = parseInt(data.time_params.substring(84,88), 16);
-            this.form.c21 = parseInt(data.time_params.substring(88,92), 16);
-            this.form.c22 = parseInt(data.time_params.substring(92,96), 16);
-            this.form.c23 = parseInt(data.time_params.substring(96,100), 16);
-            this.form.c24 = parseInt(data.time_params.substring(100,104), 16);
-            this.form.c25 = parseInt(data.time_params.substring(104,108), 16);
-            this.form.c26 = parseInt(data.time_params.substring(108,112), 16);
-            this.form.c27 = parseInt(data.time_params.substring(112,116), 16);
-            this.form.c28 = parseInt(data.time_params.substring(116,120), 16);
-            this.form.c29 = parseInt(data.time_params.substring(120,124), 16);
-            this.form.c30 = parseInt(data.time_params.substring(124,128), 16);
-            this.form.c31 = parseInt(data.time_params.substring(128,132), 16);
-            this.form.c32 = parseInt(data.time_params.substring(132,136), 16);
-            this.form.c33 = parseInt(data.time_params.substring(136,140), 16);
-            this.form.c34 = parseInt(data.time_params.substring(140,144), 16);
-            this.form.c35 = parseInt(data.time_params.substring(144,148), 16);
-            this.form.c36 = parseInt(data.time_params.substring(148,152), 16);
-            this.form.c37 = parseInt(data.time_params.substring(152,156), 16);
-            this.form.c38 = parseInt(data.time_params.substring(156,160), 16);
-            this.form.c39 = parseInt(data.time_params.substring(160,164), 16);
-            this.form.c40 = parseInt(data.time_params.substring(164,168), 16);
-            this.form.c41 = parseInt(data.time_params.substring(168,172), 16);
-            this.form.c42 = parseInt(data.time_params.substring(172,176), 16);
-            this.form.c43 = parseInt(data.time_params.substring(176,180), 16);
-            this.form.c44 = parseInt(data.time_params.substring(180,184), 16);
-            this.form.c45 = parseInt(data.time_params.substring(184,188), 16);
+            if (!this.edit) {
+                this.form.c01 = parseInt(data.time_params.substring(8,12), 16);
+                this.form.c02 = parseInt(data.time_params.substring(12,16), 16);
+                this.form.c03 = parseInt(data.time_params.substring(16,20), 16);
+                this.form.c04 = parseInt(data.time_params.substring(20,24), 16);
+                this.form.c05 = parseInt(data.time_params.substring(24,28), 16);
+                this.form.c06 = parseInt(data.time_params.substring(28,32), 16);
+                this.form.c07 = parseInt(data.time_params.substring(32,36), 16);
+                this.form.c08 = parseInt(data.time_params.substring(36,40), 16);
+                this.form.c09 = parseInt(data.time_params.substring(40,44), 16);
+                this.form.c10 = parseInt(data.time_params.substring(44,48), 16);
+                this.form.c11 = parseInt(data.time_params.substring(48,52), 16);
+                this.form.c12 = parseInt(data.time_params.substring(52,56), 16);
+                this.form.c13 = parseInt(data.time_params.substring(56,60), 16);
+                this.form.c14 = parseInt(data.time_params.substring(60,64), 16);
+                this.form.c15 = parseInt(data.time_params.substring(64,68), 16);
+                this.form.c16 = parseInt(data.time_params.substring(68,72), 16);
+                this.form.c17 = parseInt(data.time_params.substring(72,76), 16);
+                this.form.c18 = parseInt(data.time_params.substring(76,80), 16);
+                this.form.c19 = parseInt(data.time_params.substring(80,84), 16);
+                this.form.c20 = parseInt(data.time_params.substring(84,88), 16);
+                this.form.c21 = parseInt(data.time_params.substring(88,92), 16);
+                this.form.c22 = parseInt(data.time_params.substring(92,96), 16);
+                this.form.c23 = parseInt(data.time_params.substring(96,100), 16);
+                this.form.c24 = parseInt(data.time_params.substring(100,104), 16);
+                this.form.c25 = parseInt(data.time_params.substring(104,108), 16);
+                this.form.c26 = parseInt(data.time_params.substring(108,112), 16);
+                this.form.c27 = parseInt(data.time_params.substring(112,116), 16);
+                this.form.c28 = parseInt(data.time_params.substring(116,120), 16);
+                this.form.c29 = parseInt(data.time_params.substring(120,124), 16);
+                this.form.c30 = parseInt(data.time_params.substring(124,128), 16);
+                this.form.c31 = parseInt(data.time_params.substring(128,132), 16);
+                this.form.c32 = parseInt(data.time_params.substring(132,136), 16);
+                this.form.c33 = parseInt(data.time_params.substring(136,140), 16);
+                this.form.c34 = parseInt(data.time_params.substring(140,144), 16);
+                this.form.c35 = parseInt(data.time_params.substring(144,148), 16);
+                this.form.c36 = parseInt(data.time_params.substring(148,152), 16);
+                this.form.c37 = parseInt(data.time_params.substring(152,156), 16);
+                this.form.c38 = parseInt(data.time_params.substring(156,160), 16);
+                this.form.c39 = parseInt(data.time_params.substring(160,164), 16);
+                this.form.c40 = parseInt(data.time_params.substring(164,168), 16);
+                this.form.c41 = parseInt(data.time_params.substring(168,172), 16);
+                this.form.c42 = parseInt(data.time_params.substring(172,176), 16);
+                this.form.c43 = parseInt(data.time_params.substring(176,180), 16);
+                this.form.c44 = parseInt(data.time_params.substring(180,184), 16);
+                this.form.c45 = parseInt(data.time_params.substring(184,188), 16);
+            }
         },
         fetchData() {
             axios.get('/api/lift-status').then(response => {
@@ -794,7 +842,59 @@ export default {
         },
         onSubmit (evt) {
             evt.preventDefault();
-            alert(JSON.stringify(this.form));
+            var value = this.form.c01 + "," +
+                this.form.c02 + "," +
+                this.form.c03 + "," +
+                this.form.c04 + "," +
+                this.form.c05 + "," +
+                this.form.c06 + "," +
+                this.form.c07 + "," +
+                this.form.c08 + "," +
+                this.form.c09 + "," +
+                this.form.c10 + "," +
+                this.form.c11 + "," +
+                this.form.c12 + "," +
+                this.form.c13 + "," +
+                this.form.c14 + "," +
+                this.form.c15 + "," +
+                this.form.c16 + "," +
+                this.form.c17 + "," +
+                this.form.c18 + "," +
+                this.form.c19 + "," +
+                this.form.c20 + "," +
+                this.form.c21 + "," +
+                this.form.c22 + "," +
+                this.form.c23 + "," +
+                this.form.c24 + "," +
+                this.form.c25 + "," +
+                this.form.c26 + "," +
+                this.form.c27 + "," +
+                this.form.c28 + "," +
+                this.form.c29 + "," +
+                this.form.c30 + "," +
+                this.form.c31 + "," +
+                this.form.c32 + "," +
+                this.form.c33 + "," +
+                this.form.c34 + "," +
+                this.form.c35 + "," +
+                this.form.c36 + "," +
+                this.form.c37 + "," +
+                this.form.c38 + "," +
+                this.form.c39 + "," +
+                this.form.c40 + "," +
+                this.form.c41 + "," +
+                this.form.c42 + "," +
+                this.form.c43 + "," +
+                this.form.c44 + "," +
+                this.form.c45;
+
+            var params = {
+                'value': value,
+                'parameterType' : 'time_params'
+            };
+            axios.post('/api/lift-param-change', params).then(response => {
+               this.edit = false; 
+            });
         },
     },
     created() {

@@ -1,6 +1,11 @@
 <template>
     <b-form @submit="onSubmit">
         <h3>Auxilary parameters (B)</h3>
+        <div class="fixedElement">
+            <b-button v-on:click="edit=true" v-show="!edit" variant="primary">Edit</b-button>
+            <b-button v-on:click="edit=false" v-show="edit" variant="danger">Cancel</b-button>
+            <b-button v-show="edit" type="submit" variant="success">Submit</b-button>
+        </div>
     	
         <b-form-group id="afterLockFailure"
             horizontal
@@ -11,7 +16,8 @@
             <b-form-select id="afterLockFailure"
                 :options="afterLockFailures"
                 required
-                v-model="form.afterLockFailure">
+                v-model="form.afterLockFailure"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -24,7 +30,8 @@
             <b-form-select id="errorReport"
                 :options="errorReports"
                 required
-                v-model="form.errorReport">
+                v-model="form.errorReport"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -37,7 +44,8 @@
             <b-form-select id="parkDefinition"
                 :options="parkDefinitions"
                 required
-                v-model="form.parkDefinition">
+                v-model="form.parkDefinition"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -52,7 +60,8 @@
                 v-model="form.parkFloor"
                 min=0
                 max=63
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
 
@@ -67,7 +76,8 @@
                 v-model="form.fireFloor1"
                 min=0
                 max=63
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
 
@@ -82,7 +92,8 @@
                 v-model="form.maximumCabinCalls"
                 min=1
                 max=64
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
 
@@ -95,7 +106,8 @@
             <b-form-select id="breakpointCode"
                 :options="breakpointCodes"
                 required
-                v-model="form.breakpointCode">
+                v-model="form.breakpointCode"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -108,7 +120,8 @@
             <b-form-select id="continueOnError"
                 :options="continueOnErrors"
                 required
-                v-model="form.continueOnError">
+                v-model="form.continueOnError"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -121,7 +134,8 @@
             <b-form-select id="waitDoorOpen"
                 :options="waitDoorOpens"
                 required
-                v-model="form.waitDoorOpen">
+                v-model="form.waitDoorOpen"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -134,7 +148,8 @@
             <b-form-select id="remoteReporting"
                 :options="remoteReportings"
                 required
-                v-model="form.remoteReporting">
+                v-model="form.remoteReporting"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -147,7 +162,8 @@
             <b-form-select id="language"
                 :options="languages"
                 required
-                v-model="form.language">
+                v-model="form.language"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -162,7 +178,8 @@
                 v-model="form.maximumErrorRepeat"
                 min=4
                 max=100
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
 
@@ -175,7 +192,8 @@
             <b-form-select id="serialPort1"
                 :options="serialPorts"
                 required
-                v-model="form.serialPort1">
+                v-model="form.serialPort1"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -188,7 +206,8 @@
             <b-form-select id="serialPort2"
                 :options="serialPorts"
                 required
-                v-model="form.serialPort2">
+                v-model="form.serialPort2"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -201,7 +220,8 @@
             <b-form-select id="serialPort3"
                 :options="serialPorts"
                 required
-                v-model="form.serialPort3">
+                v-model="form.serialPort3"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -214,7 +234,8 @@
             <b-form-select id="serialPort4"
                 :options="serialPorts"
                 required
-                v-model="form.serialPort4">
+                v-model="form.serialPort4"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -227,7 +248,8 @@
             <b-form-select id="hallCallsInhibit"
                 :options="hallCallsInhibits"
                 required
-                v-model="form.hallCallsInhibit">
+                v-model="form.hallCallsInhibit"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -240,7 +262,8 @@
             <b-form-select id="twoDoorsSelection"
                 :options="twoDoorsSelections"
                 required
-                v-model="form.twoDoorsSelection">
+                v-model="form.twoDoorsSelection"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -253,7 +276,8 @@
             <b-form-select id="afterStopFailure"
                 :options="afterStopFailures"
                 required
-                v-model="form.afterStopFailure">
+                v-model="form.afterStopFailure"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -266,7 +290,8 @@
             <b-form-select id="inspectionSpeed"
                 :options="inspectionSpeeds"
                 required
-                v-model="form.inspectionSpeed">
+                v-model="form.inspectionSpeed"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -279,7 +304,8 @@
             <b-form-select id="thermometer"
                 :options="thermometers"
                 required
-                v-model="form.thermometer">
+                v-model="form.thermometer"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -292,7 +318,8 @@
             <b-form-select id="inspectionSwitch"
                 :options="inspectionSwitches"
                 required
-                v-model="form.inspectionSwitch">
+                v-model="form.inspectionSwitch"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -305,7 +332,8 @@
             <b-form-select id="ptcControl"
                 :options="ptcControls"
                 required
-                v-model="form.ptcControl">
+                v-model="form.ptcControl"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -318,7 +346,8 @@
             <b-form-select id="phaseControl"
                 :options="phaseControls"
                 required
-                v-model="form.phaseControl">
+                v-model="form.phaseControl"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -331,7 +360,8 @@
             <b-form-select id="hydraulicStopStyle"
                 :options="hydraulicStopStyles"
                 required
-                v-model="form.hydraulicStopStyle">
+                v-model="form.hydraulicStopStyle"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -344,7 +374,8 @@
             <b-form-select id="ersMotorInverter"
                 :options="ersMotorInverters"
                 required
-                v-model="form.ersMotorInverter">
+                v-model="form.ersMotorInverter"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -357,7 +388,8 @@
             <b-form-select id="backlight"
                 :options="backlights"
                 required
-                v-model="form.backlight">
+                v-model="form.backlight"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -372,7 +404,8 @@
                 v-model="form.halfLoadCurrent"
                 min=1
                 max=60
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
 
@@ -387,7 +420,8 @@
                 v-model="form.maximumCurrent"
                 min=2
                 max=100
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
 
@@ -400,7 +434,8 @@
             <b-form-select id="idControl"
                 :options="idControls"
                 required
-                v-model="form.idControl">
+                v-model="form.idControl"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -413,7 +448,8 @@
             <b-form-select id="gongSelection"
                 :options="gongSelections"
                 required
-                v-model="form.gongSelection">
+                v-model="form.gongSelection"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -426,7 +462,8 @@
             <b-form-select id="doorAtStop"
                 :options="doorAtStops"
                 required
-                v-model="form.doorAtStop">
+                v-model="form.doorAtStop"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -439,7 +476,8 @@
             <b-form-select id="mkSwitch"
                 :options="mkSwitches"
                 required
-                v-model="form.mkSwitch">
+                v-model="form.mkSwitch"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -454,7 +492,8 @@
                 v-model="form.mkDelay"
                 min=0
                 max=50
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
 
@@ -467,7 +506,8 @@
             <b-form-select id="blockingControl"
                 :options="blockingControls"
                 required
-                v-model="form.blockingControl">
+                v-model="form.blockingControl"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -482,7 +522,8 @@
                 v-model="form.encoderRatio"
                 min=0
                 max=100
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
 
@@ -495,7 +536,8 @@
             <b-form-select id="carDisplayOutput"
                 :options="carDisplayOutputs"
                 required
-                v-model="form.carDisplayOutput">
+                v-model="form.carDisplayOutput"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -508,7 +550,8 @@
             <b-form-select id="hallDisplayOutput"
                 :options="hallDisplayOutputs"
                 required
-                v-model="form.hallDisplayOutput">
+                v-model="form.hallDisplayOutput"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -523,7 +566,8 @@
                 v-model="form.fireFloor2"
                 min=0
                 max=63
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
 
@@ -536,7 +580,8 @@
             <b-form-select id="prioritySystem"
                 :options="prioritySystems"
                 required
-                v-model="form.prioritySystem">
+                v-model="form.prioritySystem"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -551,7 +596,8 @@
                 v-model="form.machineRoomMinimumTemperature"
                 min=0
                 max=10
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
 
@@ -566,7 +612,8 @@
                 v-model="form.machineRoomMaximumTemperature"
                 min=30
                 max=60
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
 
@@ -579,7 +626,8 @@
             <b-form-select id="dateAndTime"
                 :options="dateAndTimes"
                 required
-                v-model="form.dateAndTime">
+                v-model="form.dateAndTime"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -594,7 +642,8 @@
                 v-model="form.ersMkDelay"
                 min=0
                 max=120
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
 
@@ -607,7 +656,8 @@
             <b-form-select id="firemanLift"
                 :options="firemanLifts"
                 required
-                v-model="form.firemanLift">
+                v-model="form.firemanLift"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -620,7 +670,8 @@
             <b-form-select id="can0OutputSelection"
                 :options="can0OutputSelections"
                 required
-                v-model="form.can0OutputSelection">
+                v-model="form.can0OutputSelection"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -633,7 +684,8 @@
             <b-form-select id="can1OutputSelection"
                 :options="can1OutputSelections"
                 required
-                v-model="form.can1OutputSelection">
+                v-model="form.can1OutputSelection"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -646,7 +698,8 @@
             <b-form-select id="can2OutputSelection"
                 :options="can2OutputSelections"
                 required
-                v-model="form.can2OutputSelection">
+                v-model="form.can2OutputSelection"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -659,7 +712,8 @@
             <b-form-select id="motionInInspection"
                 :options="motionInInspections"
                 required
-                v-model="form.motionInInspection">
+                v-model="form.motionInInspection"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -672,7 +726,8 @@
             <b-form-select id="buttonFaultControl"
                 :options="buttonFaultControls"
                 required
-                v-model="form.buttonFaultControl">
+                v-model="form.buttonFaultControl"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -685,7 +740,8 @@
             <b-form-select id="vvvfLevelSpeed"
                 :options="vvvfLevelSpeeds"
                 required
-                v-model="form.vvvfLevelSpeed">
+                v-model="form.vvvfLevelSpeed"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -698,7 +754,8 @@
             <b-form-select id="directionArrow"
                 :options="directionArrows"
                 required
-                v-model="form.directionArrow">
+                v-model="form.directionArrow"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -711,7 +768,8 @@
             <b-form-select id="hydraulicTopStopFault"
                 :options="hydraulicTopStopFaults"
                 required
-                v-model="form.hydraulicTopStopFault">
+                v-model="form.hydraulicTopStopFault"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -726,7 +784,8 @@
                 v-model="form.vipFloor1"
                 min=0
                 max=63
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
 
@@ -741,7 +800,8 @@
                 v-model="form.vipFloor2"
                 min=0
                 max=63
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
 
@@ -756,7 +816,8 @@
                 v-model="form.vipFloor3"
                 min=0
                 max=63
-                required>
+                required
+                :disabled="!edit">
             </b-form-input>
         </b-form-group>
 
@@ -769,7 +830,8 @@
             <b-form-select id="speedGovernorCoil"
                 :options="speedGovernorCoils"
                 required
-                v-model="form.speedGovernorCoil">
+                v-model="form.speedGovernorCoil"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -782,7 +844,8 @@
             <b-form-select id="ucmCheckType"
                 :options="ucmCheckTypes"
                 required
-                v-model="form.ucmCheckType">
+                v-model="form.ucmCheckType"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -795,7 +858,8 @@
             <b-form-select id="doorRelayOutput"
                 :options="doorRelayOutputs"
                 required
-                v-model="form.doorRelayOutput">
+                v-model="form.doorRelayOutput"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -808,7 +872,8 @@
             <b-form-select id="ressetingShalter"
                 :options="ressetingShalters"
                 required
-                v-model="form.ressetingShalter">
+                v-model="form.ressetingShalter"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -821,7 +886,8 @@
             <b-form-select id="ersLastStep"
                 :options="ersLastSteps"
                 required
-                v-model="form.ersLastStep">
+                v-model="form.ersLastStep"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -834,7 +900,8 @@
             <b-form-select id="lcd2ndCharSet"
                 :options="lcd2ndCharSets"
                 required
-                v-model="form.lcd2ndCharSet">
+                v-model="form.lcd2ndCharSet"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -847,7 +914,8 @@
             <b-form-select id="ucmErrorBlock"
                 :options="ucmErrorBlocks"
                 required
-                v-model="form.ucmErrorBlock">
+                v-model="form.ucmErrorBlock"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
 
@@ -1133,73 +1201,76 @@ export default {
             ],
             error: null,
             interval: null,
+            edit: false
         };
     },
     methods: {
         setFormFromResponse(data) {
-            this.form.afterLockFailure = parseInt(data.auxilary_params.substring(8,10));
-            this.form.errorReport = parseInt(data.auxilary_params.substring(10,12));
-            this.form.parkDefinition = parseInt(data.auxilary_params.substring(12,14));
-            this.form.parkFloor = parseInt(data.auxilary_params.substring(14,16), 16);
-            this.form.fireFloor1 = parseInt(data.auxilary_params.substring(16,18), 16);
-            this.form.maximumCabinCalls = parseInt(data.auxilary_params.substring(18,20), 16);
-            this.form.breakpointCode = parseInt(data.auxilary_params.substring(20,22));
-            this.form.continueOnError = parseInt(data.auxilary_params.substring(22,24));
-            this.form.waitDoorOpen = parseInt(data.auxilary_params.substring(24,26));
-            this.form.remoteReporting = parseInt(data.auxilary_params.substring(26,28));
-            this.form.language = parseInt(data.auxilary_params.substring(28,30));
-            this.form.maximumErrorRepeat = parseInt(data.auxilary_params.substring(30,32), 16);
-            this.form.serialPort1 = parseInt(data.auxilary_params.substring(32,34));
-            this.form.serialPort2 = parseInt(data.auxilary_params.substring(34,36));
-            this.form.serialPort3 = parseInt(data.auxilary_params.substring(36,38));
-            this.form.serialPort4 = parseInt(data.auxilary_params.substring(38,40));
-            this.form.hallCallsInhibit = parseInt(data.auxilary_params.substring(40,42));
-            this.form.twoDoorsSelection = parseInt(data.auxilary_params.substring(42,44));
-            this.form.afterStopFailure = parseInt(data.auxilary_params.substring(44,46));
-            this.form.inspectionSpeed = parseInt(data.auxilary_params.substring(46,48));
-            this.form.thermometer = parseInt(data.auxilary_params.substring(48,50));
-            this.form.inspectionSwitch = parseInt(data.auxilary_params.substring(50,52));
-            this.form.ptcControl = parseInt(data.auxilary_params.substring(52,54));
-            this.form.phaseControl = parseInt(data.auxilary_params.substring(54,56));
-            this.form.hydraulicStopStyle = parseInt(data.auxilary_params.substring(56,58));
-            this.form.ersMotorInverter = parseInt(data.auxilary_params.substring(58,60));
-            this.form.backlight = parseInt(data.auxilary_params.substring(60,62));
-            this.form.halfLoadCurrent = parseInt(data.auxilary_params.substring(64,66), 16);
-            this.form.maximumCurrent = parseInt(data.auxilary_params.substring(66,68), 16);
-            this.form.idControl = parseInt(data.auxilary_params.substring(68,70));
-            this.form.gongSelection = parseInt(data.auxilary_params.substring(70,72));
-            this.form.doorAtStop = parseInt(data.auxilary_params.substring(72,74));
-            this.form.mkSwitch = parseInt(data.auxilary_params.substring(74,76));
-            this.form.mkDelay = parseInt(data.auxilary_params.substring(76,78), 16);
-            this.form.blockingControl = parseInt(data.auxilary_params.substring(78,80));
-            this.form.encoderRatio = parseInt(data.auxilary_params.substring(80,82), 16);
-            this.form.carDisplayOutput = parseInt(data.auxilary_params.substring(82,84));
-            this.form.hallDisplayOutput = parseInt(data.auxilary_params.substring(84,86));
-            this.form.fireFloor2 = parseInt(data.auxilary_params.substring(86,88));
-            this.form.prioritySystem = parseInt(data.auxilary_params.substring(88,90));
-            this.form.machineRoomMinimumTemperature = parseInt(data.auxilary_params.substring(90,92), 16);
-            this.form.machineRoomMaximumTemperature = parseInt(data.auxilary_params.substring(92,94), 16);
-            this.form.dateAndTime = parseInt(data.auxilary_params.substring(94,96));
-            this.form.ersMkDelay = parseInt(data.auxilary_params.substring(96,98), 16);
-            this.form.firemanLift = parseInt(data.auxilary_params.substring(98,100));
-            this.form.can0OutputSelection = parseInt(data.auxilary_params.substring(100,102));
-            this.form.can1OutputSelection = parseInt(data.auxilary_params.substring(102,104));
-            this.form.can2OutputSelection = parseInt(data.auxilary_params.substring(104,106));
-            this.form.motionInInspection = parseInt(data.auxilary_params.substring(106,108));
-            this.form.buttonFaultControl = parseInt(data.auxilary_params.substring(108,110));
-            this.form.vvvfLevelSpeed = parseInt(data.auxilary_params.substring(110,112));
-            this.form.directionArrow = parseInt(data.auxilary_params.substring(112,114));
-            this.form.hydraulicTopStopFault = parseInt(data.auxilary_params.substring(114,116));
-            this.form.vipFloor1 = parseInt(data.auxilary_params.substring(116,118), 16);
-            this.form.vipFloor2 = parseInt(data.auxilary_params.substring(118,120), 16);
-            this.form.vipFloor3 = parseInt(data.auxilary_params.substring(120,122), 16);
-            this.form.speedGovernorCoil = parseInt(data.auxilary_params.substring(122,124));
-            this.form.ucmCheckType = parseInt(data.auxilary_params.substring(124,126));
-            this.form.doorRelayOutput = parseInt(data.auxilary_params.substring(126,128));
-            this.form.ressetingShalter = parseInt(data.auxilary_params.substring(128,130));
-            this.form.ersLastStep = parseInt(data.auxilary_params.substring(130,132));
-            this.form.lcd2ndCharSet = parseInt(data.auxilary_params.substring(132,134));
-            this.form.ucmErrorBlock = parseInt(data.auxilary_params.substring(134,136));
+            if (!this.edit) {
+                this.form.afterLockFailure = parseInt(data.auxilary_params.substring(8,10));
+                this.form.errorReport = parseInt(data.auxilary_params.substring(10,12));
+                this.form.parkDefinition = parseInt(data.auxilary_params.substring(12,14));
+                this.form.parkFloor = parseInt(data.auxilary_params.substring(14,16), 16);
+                this.form.fireFloor1 = parseInt(data.auxilary_params.substring(16,18), 16);
+                this.form.maximumCabinCalls = parseInt(data.auxilary_params.substring(18,20), 16);
+                this.form.breakpointCode = parseInt(data.auxilary_params.substring(20,22));
+                this.form.continueOnError = parseInt(data.auxilary_params.substring(22,24));
+                this.form.waitDoorOpen = parseInt(data.auxilary_params.substring(24,26));
+                this.form.remoteReporting = parseInt(data.auxilary_params.substring(26,28));
+                this.form.language = parseInt(data.auxilary_params.substring(28,30));
+                this.form.maximumErrorRepeat = parseInt(data.auxilary_params.substring(30,32), 16);
+                this.form.serialPort1 = parseInt(data.auxilary_params.substring(32,34));
+                this.form.serialPort2 = parseInt(data.auxilary_params.substring(34,36));
+                this.form.serialPort3 = parseInt(data.auxilary_params.substring(36,38));
+                this.form.serialPort4 = parseInt(data.auxilary_params.substring(38,40));
+                this.form.hallCallsInhibit = parseInt(data.auxilary_params.substring(40,42));
+                this.form.twoDoorsSelection = parseInt(data.auxilary_params.substring(42,44));
+                this.form.afterStopFailure = parseInt(data.auxilary_params.substring(44,46));
+                this.form.inspectionSpeed = parseInt(data.auxilary_params.substring(46,48));
+                this.form.thermometer = parseInt(data.auxilary_params.substring(48,50));
+                this.form.inspectionSwitch = parseInt(data.auxilary_params.substring(50,52));
+                this.form.ptcControl = parseInt(data.auxilary_params.substring(52,54));
+                this.form.phaseControl = parseInt(data.auxilary_params.substring(54,56));
+                this.form.hydraulicStopStyle = parseInt(data.auxilary_params.substring(56,58));
+                this.form.ersMotorInverter = parseInt(data.auxilary_params.substring(58,60));
+                this.form.backlight = parseInt(data.auxilary_params.substring(60,62));
+                this.form.halfLoadCurrent = parseInt(data.auxilary_params.substring(64,66), 16);
+                this.form.maximumCurrent = parseInt(data.auxilary_params.substring(66,68), 16);
+                this.form.idControl = parseInt(data.auxilary_params.substring(68,70));
+                this.form.gongSelection = parseInt(data.auxilary_params.substring(70,72));
+                this.form.doorAtStop = parseInt(data.auxilary_params.substring(72,74));
+                this.form.mkSwitch = parseInt(data.auxilary_params.substring(74,76));
+                this.form.mkDelay = parseInt(data.auxilary_params.substring(76,78), 16);
+                this.form.blockingControl = parseInt(data.auxilary_params.substring(78,80));
+                this.form.encoderRatio = parseInt(data.auxilary_params.substring(80,82), 16);
+                this.form.carDisplayOutput = parseInt(data.auxilary_params.substring(82,84));
+                this.form.hallDisplayOutput = parseInt(data.auxilary_params.substring(84,86));
+                this.form.fireFloor2 = parseInt(data.auxilary_params.substring(86,88));
+                this.form.prioritySystem = parseInt(data.auxilary_params.substring(88,90));
+                this.form.machineRoomMinimumTemperature = parseInt(data.auxilary_params.substring(90,92), 16);
+                this.form.machineRoomMaximumTemperature = parseInt(data.auxilary_params.substring(92,94), 16);
+                this.form.dateAndTime = parseInt(data.auxilary_params.substring(94,96));
+                this.form.ersMkDelay = parseInt(data.auxilary_params.substring(96,98), 16);
+                this.form.firemanLift = parseInt(data.auxilary_params.substring(98,100));
+                this.form.can0OutputSelection = parseInt(data.auxilary_params.substring(100,102));
+                this.form.can1OutputSelection = parseInt(data.auxilary_params.substring(102,104));
+                this.form.can2OutputSelection = parseInt(data.auxilary_params.substring(104,106));
+                this.form.motionInInspection = parseInt(data.auxilary_params.substring(106,108));
+                this.form.buttonFaultControl = parseInt(data.auxilary_params.substring(108,110));
+                this.form.vvvfLevelSpeed = parseInt(data.auxilary_params.substring(110,112));
+                this.form.directionArrow = parseInt(data.auxilary_params.substring(112,114));
+                this.form.hydraulicTopStopFault = parseInt(data.auxilary_params.substring(114,116));
+                this.form.vipFloor1 = parseInt(data.auxilary_params.substring(116,118), 16);
+                this.form.vipFloor2 = parseInt(data.auxilary_params.substring(118,120), 16);
+                this.form.vipFloor3 = parseInt(data.auxilary_params.substring(120,122), 16);
+                this.form.speedGovernorCoil = parseInt(data.auxilary_params.substring(122,124));
+                this.form.ucmCheckType = parseInt(data.auxilary_params.substring(124,126));
+                this.form.doorRelayOutput = parseInt(data.auxilary_params.substring(126,128));
+                this.form.ressetingShalter = parseInt(data.auxilary_params.substring(128,130));
+                this.form.ersLastStep = parseInt(data.auxilary_params.substring(130,132));
+                this.form.lcd2ndCharSet = parseInt(data.auxilary_params.substring(132,134));
+                this.form.ucmErrorBlock = parseInt(data.auxilary_params.substring(134,136));
+            }
 
         },
         fetchData() {
@@ -1209,7 +1280,79 @@ export default {
         },
         onSubmit (evt) {
             evt.preventDefault();
-            alert(JSON.stringify(this.form));
+            
+            var value = this.form.afterLockFailure + "," +
+                this.form.errorReport + "," +
+                this.form.parkDefinition + "," +
+                this.form.parkFloor + "," +
+                this.form.fireFloor1 + "," +
+                this.form.maximumCabinCalls + "," +
+                this.form.breakpointCode + "," +
+                this.form.continueOnError + "," +
+                this.form.waitDoorOpen + "," +
+                this.form.remoteReporting + "," +
+                this.form.language + "," +
+                this.form.maximumErrorRepeat + "," +
+                this.form.serialPort1 + "," +
+                this.form.serialPort2 + "," +
+                this.form.serialPort3 + "," +
+                this.form.serialPort4 + "," +
+                this.form.hallCallsInhibit + "," +
+                this.form.twoDoorsSelection + "," +
+                this.form.afterStopFailure + "," +
+                this.form.inspectionSpeed + "," +
+                this.form.thermometer + "," +
+                this.form.inspectionSwitch + "," +
+                this.form.ptcControl + "," +
+                this.form.phaseControl + "," +
+                this.form.hydraulicStopStyle + "," +
+                this.form.ersMotorInverter + "," +
+                this.form.backlight + "," +
+                this.form.halfLoadCurrent + "," +
+                this.form.maximumCurrent + "," +
+                this.form.idControl + "," +
+                this.form.gongSelection + "," +
+                this.form.doorAtStop + "," +
+                this.form.mkSwitch + "," +
+                this.form.mkDelay + "," +
+                this.form.blockingControl + "," +
+                this.form.encoderRatio + "," +
+                this.form.carDisplayOutput + "," +
+                this.form.hallDisplayOutput + "," +
+                this.form.fireFloor2 + "," +
+                this.form.prioritySystem + "," +
+                this.form.machineRoomMinimumTemperature + "," +
+                this.form.machineRoomMaximumTemperature + "," +
+                this.form.dateAndTime + "," +
+                this.form.ersMkDelay + "," +
+                this.form.firemanLift + "," +
+                this.form.can0OutputSelection + "," +
+                this.form.can1OutputSelection + "," +
+                this.form.can2OutputSelection + "," +
+                this.form.motionInInspection + "," +
+                this.form.buttonFaultControl + "," +
+                this.form.vvvfLevelSpeed + "," +
+                this.form.directionArrow + "," +
+                this.form.hydraulicTopStopFault + "," +
+                this.form.vipFloor1 + "," +
+                this.form.vipFloor2 + "," +
+                this.form.vipFloor3 + "," +
+                this.form.speedGovernorCoil + "," +
+                this.form.ucmCheckType + "," +
+                this.form.doorRelayOutput + "," +
+                this.form.ressetingShalter + "," +
+                this.form.ersLastStep + "," +
+                this.form.lcd2ndCharSet + "," +
+                this.form.ucmErrorBlock;
+;
+
+            var params = {
+                'value': value,
+                'parameterType' : 'auxilary_params'
+            };
+            axios.post('/api/lift-param-change', params).then(response => {
+               this.edit = false; 
+            });
         },
     },
     created() {

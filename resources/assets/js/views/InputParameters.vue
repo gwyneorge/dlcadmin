@@ -1,6 +1,11 @@
 <template>
     <b-form @submit="onSubmit">
         <h3>Input parameters</h3>
+        <div class="fixedElement">
+            <b-button v-on:click="edit=true" v-show="!edit" variant="primary">Edit</b-button>
+            <b-button v-on:click="edit=false" v-show="edit" variant="danger">Cancel</b-button>
+            <b-button v-show="edit" type="submit" variant="success">Submit</b-button>
+        </div>
         
         <b-form-group id="I0"
             horizontal
@@ -11,7 +16,8 @@
             <b-form-select id="I0"
                 :options="inputs"
                 required
-                v-model="form.I0">
+                v-model="form.I0"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -24,7 +30,8 @@
             <b-form-select id="I1"
                 :options="inputs"
                 required
-                v-model="form.I1">
+                v-model="form.I1"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -37,7 +44,8 @@
             <b-form-select id="I2"
                 :options="inputs"
                 required
-                v-model="form.I2">
+                v-model="form.I2"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -50,7 +58,8 @@
             <b-form-select id="I3"
                 :options="inputs"
                 required
-                v-model="form.I3">
+                v-model="form.I3"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -63,7 +72,8 @@
             <b-form-select id="I4"
                 :options="inputs"
                 required
-                v-model="form.I4">
+                v-model="form.I4"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -76,7 +86,8 @@
             <b-form-select id="I5"
                 :options="inputs"
                 required
-                v-model="form.I5">
+                v-model="form.I5"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -89,7 +100,8 @@
             <b-form-select id="I6"
                 :options="inputs"
                 required
-                v-model="form.I6">
+                v-model="form.I6"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -102,7 +114,8 @@
             <b-form-select id="I7"
                 :options="inputs"
                 required
-                v-model="form.I7">
+                v-model="form.I7"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -115,7 +128,8 @@
             <b-form-select id="I8"
                 :options="inputs"
                 required
-                v-model="form.I8">
+                v-model="form.I8"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -128,7 +142,8 @@
             <b-form-select id="I9"
                 :options="inputs"
                 required
-                v-model="form.I9">
+                v-model="form.I9"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -141,7 +156,8 @@
             <b-form-select id="I10"
                 :options="inputs"
                 required
-                v-model="form.I10">
+                v-model="form.I10"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -154,7 +170,8 @@
             <b-form-select id="I11"
                 :options="inputs"
                 required
-                v-model="form.I11">
+                v-model="form.I11"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -167,7 +184,8 @@
             <b-form-select id="I12"
                 :options="inputs"
                 required
-                v-model="form.I12">
+                v-model="form.I12"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -180,7 +198,8 @@
             <b-form-select id="K1"
                 :options="inputs"
                 required
-                v-model="form.K1">
+                v-model="form.K1"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -193,7 +212,8 @@
             <b-form-select id="K2"
                 :options="inputs"
                 required
-                v-model="form.K2">
+                v-model="form.K2"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -206,7 +226,8 @@
             <b-form-select id="K3"
                 :options="inputs"
                 required
-                v-model="form.K3">
+                v-model="form.K3"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -219,7 +240,8 @@
             <b-form-select id="K4"
                 :options="inputs"
                 required
-                v-model="form.K4">
+                v-model="form.K4"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -232,7 +254,8 @@
             <b-form-select id="K5"
                 :options="inputs"
                 required
-                v-model="form.K5">
+                v-model="form.K5"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -245,7 +268,8 @@
             <b-form-select id="K6"
                 :options="inputs"
                 required
-                v-model="form.K6">
+                v-model="form.K6"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -258,7 +282,8 @@
             <b-form-select id="K7"
                 :options="inputs"
                 required
-                v-model="form.K7">
+                v-model="form.K7"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -271,7 +296,8 @@
             <b-form-select id="K8"
                 :options="inputs"
                 required
-                v-model="form.K8">
+                v-model="form.K8"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -284,7 +310,8 @@
             <b-form-select id="K9"
                 :options="inputs"
                 required
-                v-model="form.K9">
+                v-model="form.K9"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -297,7 +324,8 @@
             <b-form-select id="K10"
                 :options="inputs"
                 required
-                v-model="form.K10">
+                v-model="form.K10"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -310,7 +338,8 @@
             <b-form-select id="K11"
                 :options="inputs"
                 required
-                v-model="form.K11">
+                v-model="form.K11"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -323,7 +352,8 @@
             <b-form-select id="K12"
                 :options="inputs"
                 required
-                v-model="form.K12">
+                v-model="form.K12"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -336,7 +366,8 @@
             <b-form-select id="K13"
                 :options="inputs"
                 required
-                v-model="form.K13">
+                v-model="form.K13"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -349,7 +380,8 @@
             <b-form-select id="K14"
                 :options="inputs"
                 required
-                v-model="form.K14">
+                v-model="form.K14"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -362,7 +394,8 @@
             <b-form-select id="K15"
                 :options="inputs"
                 required
-                v-model="form.K15">
+                v-model="form.K15"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -375,7 +408,8 @@
             <b-form-select id="K16"
                 :options="inputs"
                 required
-                v-model="form.K16">
+                v-model="form.K16"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -388,7 +422,8 @@
             <b-form-select id="I13"
                 :options="inputs"
                 required
-                v-model="form.I13">
+                v-model="form.I13"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -401,7 +436,8 @@
             <b-form-select id="I14"
                 :options="inputs"
                 required
-                v-model="form.I14">
+                v-model="form.I14"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
         
@@ -414,7 +450,8 @@
             <b-form-select id="I15"
                 :options="inputs"
                 required
-                v-model="form.I15">
+                v-model="form.I15"
+                :disabled="!edit">
             </b-form-select>
         </b-form-group>
     </b-form>
@@ -521,42 +558,45 @@ export default {
             ],
             error: null,
             interval: null,
+            edit: false
         };
     },
     methods: {
         setFormFromResponse(data) {
-            this.form.I0 = parseInt(data.input_params.substring(8,10), 16);
-            this.form.I1 = parseInt(data.input_params.substring(10,12), 16);
-            this.form.I2 = parseInt(data.input_params.substring(12,14), 16);
-            this.form.I3 = parseInt(data.input_params.substring(14,16), 16);
-            this.form.I4 = parseInt(data.input_params.substring(16,18), 16);
-            this.form.I5 = parseInt(data.input_params.substring(18,20), 16);
-            this.form.I6 = parseInt(data.input_params.substring(20,22), 16);
-            this.form.I7 = parseInt(data.input_params.substring(22,24), 16);
-            this.form.I8 = parseInt(data.input_params.substring(24,26), 16);
-            this.form.I9 = parseInt(data.input_params.substring(26,28), 16);
-            this.form.I10 = parseInt(data.input_params.substring(28,30), 16);
-            this.form.I11 = parseInt(data.input_params.substring(30,32), 16);
-            this.form.I12 = parseInt(data.input_params.substring(32,34), 16);
-            this.form.K1 = parseInt(data.input_params.substring(34,36), 16);
-            this.form.K2 = parseInt(data.input_params.substring(36,38), 16);
-            this.form.K3 = parseInt(data.input_params.substring(38,40), 16);
-            this.form.K4 = parseInt(data.input_params.substring(40,42), 16);
-            this.form.K5 = parseInt(data.input_params.substring(42,44), 16);
-            this.form.K6 = parseInt(data.input_params.substring(44,46), 16);
-            this.form.K7 = parseInt(data.input_params.substring(46,48), 16);
-            this.form.K8 = parseInt(data.input_params.substring(48,50), 16);
-            this.form.K9 = parseInt(data.input_params.substring(50,52), 16);
-            this.form.K10 = parseInt(data.input_params.substring(52,54), 16);
-            this.form.K11 = parseInt(data.input_params.substring(54,56), 16);
-            this.form.K12 = parseInt(data.input_params.substring(56,58), 16);
-            this.form.K13 = parseInt(data.input_params.substring(58,60), 16);
-            this.form.K14 = parseInt(data.input_params.substring(60,62), 16);
-            this.form.K15 = parseInt(data.input_params.substring(62,64), 16);
-            this.form.K16 = parseInt(data.input_params.substring(64,66), 16);
-            this.form.I13 = parseInt(data.input_params.substring(66,68), 16);
-            this.form.I14 = parseInt(data.input_params.substring(68,70), 16);
-            this.form.I15 = parseInt(data.input_params.substring(70,72), 16);
+            if (!this.edit) {
+                this.form.I0 = parseInt(data.input_params.substring(8,10), 16);
+                this.form.I1 = parseInt(data.input_params.substring(10,12), 16);
+                this.form.I2 = parseInt(data.input_params.substring(12,14), 16);
+                this.form.I3 = parseInt(data.input_params.substring(14,16), 16);
+                this.form.I4 = parseInt(data.input_params.substring(16,18), 16);
+                this.form.I5 = parseInt(data.input_params.substring(18,20), 16);
+                this.form.I6 = parseInt(data.input_params.substring(20,22), 16);
+                this.form.I7 = parseInt(data.input_params.substring(22,24), 16);
+                this.form.I8 = parseInt(data.input_params.substring(24,26), 16);
+                this.form.I9 = parseInt(data.input_params.substring(26,28), 16);
+                this.form.I10 = parseInt(data.input_params.substring(28,30), 16);
+                this.form.I11 = parseInt(data.input_params.substring(30,32), 16);
+                this.form.I12 = parseInt(data.input_params.substring(32,34), 16);
+                this.form.K1 = parseInt(data.input_params.substring(34,36), 16);
+                this.form.K2 = parseInt(data.input_params.substring(36,38), 16);
+                this.form.K3 = parseInt(data.input_params.substring(38,40), 16);
+                this.form.K4 = parseInt(data.input_params.substring(40,42), 16);
+                this.form.K5 = parseInt(data.input_params.substring(42,44), 16);
+                this.form.K6 = parseInt(data.input_params.substring(44,46), 16);
+                this.form.K7 = parseInt(data.input_params.substring(46,48), 16);
+                this.form.K8 = parseInt(data.input_params.substring(48,50), 16);
+                this.form.K9 = parseInt(data.input_params.substring(50,52), 16);
+                this.form.K10 = parseInt(data.input_params.substring(52,54), 16);
+                this.form.K11 = parseInt(data.input_params.substring(54,56), 16);
+                this.form.K12 = parseInt(data.input_params.substring(56,58), 16);
+                this.form.K13 = parseInt(data.input_params.substring(58,60), 16);
+                this.form.K14 = parseInt(data.input_params.substring(60,62), 16);
+                this.form.K15 = parseInt(data.input_params.substring(62,64), 16);
+                this.form.K16 = parseInt(data.input_params.substring(64,66), 16);
+                this.form.I13 = parseInt(data.input_params.substring(66,68), 16);
+                this.form.I14 = parseInt(data.input_params.substring(68,70), 16);
+                this.form.I15 = parseInt(data.input_params.substring(70,72), 16);
+            }
         },
         fetchData() {
             axios.get('/api/lift-status').then(response => {
@@ -565,7 +605,46 @@ export default {
         },
         onSubmit (evt) {
             evt.preventDefault();
-            alert(JSON.stringify(this.form));
+            var value = this.form.I0 + "," +
+                this.form.I1 + "," +
+                this.form.I2 + "," +
+                this.form.I3 + "," +
+                this.form.I4 + "," +
+                this.form.I5 + "," +
+                this.form.I6 + "," +
+                this.form.I7 + "," +
+                this.form.I8 + "," +
+                this.form.I9 + "," +
+                this.form.I10 + "," +
+                this.form.I11 + "," +
+                this.form.I12 + "," +
+                this.form.K1 + "," +
+                this.form.K2 + "," +
+                this.form.K3 + "," +
+                this.form.K4 + "," +
+                this.form.K5 + "," +
+                this.form.K6 + "," +
+                this.form.K7 + "," +
+                this.form.K8 + "," +
+                this.form.K9 + "," +
+                this.form.K10 + "," +
+                this.form.K11 + "," +
+                this.form.K12 + "," +
+                this.form.K13 + "," +
+                this.form.K14 + "," +
+                this.form.K15 + "," +
+                this.form.K16 + "," +
+                this.form.I13 + "," +
+                this.form.I14 + "," +
+                this.form.I15;
+
+            var params = {
+                'value': value,
+                'parameterType' : 'input_params'
+            };
+            axios.post('/api/lift-param-change', params).then(response => {
+               this.edit = false; 
+            });
         },
     },
     created() {

@@ -35457,8 +35457,6 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 
     methods: {
         setFormFromResponse: function setFormFromResponse(data) {
-            console.log(data.input_output.substring(120, 122));
-            console.log(("00000000" + parseInt(data.input_output.substring(120, 122), 16).toString(2)).substr(-8));
             if (!this.edit) {
                 this.form.noOfStops = parseInt(data.main_params.substring(8, 10), 16);
                 this.form.commandSystem = parseInt(data.main_params.substring(10, 12)), this.form.liftType = parseInt(data.main_params.substring(12, 14)), this.form.doorType = parseInt(data.main_params.substring(14, 16)), this.form.floorSelectorSystem = parseInt(data.main_params.substring(16, 18)), this.form.preopeningDoor = parseInt(data.main_params.substring(18, 20)), this.form.leveling = parseInt(data.main_params.substring(20, 22)), this.form.noOfAutomaticDoorsInCabin = parseInt(data.main_params.substring(22, 24)), this.form.controllerShaftCommunication = parseInt(data.main_params.substring(24, 26)), this.form.noOfStoppers = parseInt(data.main_params.substring(26, 28)), this.form.highSpeed = parseInt(data.main_params.substring(28, 30)), this.form.group = parseInt(data.main_params.substring(30, 32)), this.form.groupNo = parseInt(data.main_params.substring(32, 34)), this.form.missingFloorBelow = parseInt(data.main_params.substring(34, 36)), this.form.missingFloorAbove = parseInt(data.main_params.substring(36, 38)), this.form.entranceFloor = parseInt(data.main_params.substring(38, 40)), this.form.ucmController = parseInt(data.main_params.substring(46, 48)), this.form.targetDistance = parseInt(data.main_params.substring(48, 50)), this.form.homelift = parseInt(data.main_params.substring(50, 52));
@@ -38005,6 +38003,74 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 //
 //
 //
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
 
 
 /* harmony default export */ __webpack_exports__["default"] = ({
@@ -38121,75 +38187,78 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
             errorReports: [{ text: "Single Line Report", value: 0 }, { text: "Full Screen Report", value: 1 }],
             afterLockFailures: [{ text: "Continue", value: 0 }, { text: "Block When Repeated", value: 1 }, { text: "Clear Registers", value: 2 }, { text: "BLOCK + TRY AGAIN", value: 3 }],
             error: null,
-            interval: null
+            interval: null,
+            edit: false
         };
     },
 
     methods: {
         setFormFromResponse: function setFormFromResponse(data) {
-            this.form.afterLockFailure = parseInt(data.auxilary_params.substring(8, 10));
-            this.form.errorReport = parseInt(data.auxilary_params.substring(10, 12));
-            this.form.parkDefinition = parseInt(data.auxilary_params.substring(12, 14));
-            this.form.parkFloor = parseInt(data.auxilary_params.substring(14, 16), 16);
-            this.form.fireFloor1 = parseInt(data.auxilary_params.substring(16, 18), 16);
-            this.form.maximumCabinCalls = parseInt(data.auxilary_params.substring(18, 20), 16);
-            this.form.breakpointCode = parseInt(data.auxilary_params.substring(20, 22));
-            this.form.continueOnError = parseInt(data.auxilary_params.substring(22, 24));
-            this.form.waitDoorOpen = parseInt(data.auxilary_params.substring(24, 26));
-            this.form.remoteReporting = parseInt(data.auxilary_params.substring(26, 28));
-            this.form.language = parseInt(data.auxilary_params.substring(28, 30));
-            this.form.maximumErrorRepeat = parseInt(data.auxilary_params.substring(30, 32), 16);
-            this.form.serialPort1 = parseInt(data.auxilary_params.substring(32, 34));
-            this.form.serialPort2 = parseInt(data.auxilary_params.substring(34, 36));
-            this.form.serialPort3 = parseInt(data.auxilary_params.substring(36, 38));
-            this.form.serialPort4 = parseInt(data.auxilary_params.substring(38, 40));
-            this.form.hallCallsInhibit = parseInt(data.auxilary_params.substring(40, 42));
-            this.form.twoDoorsSelection = parseInt(data.auxilary_params.substring(42, 44));
-            this.form.afterStopFailure = parseInt(data.auxilary_params.substring(44, 46));
-            this.form.inspectionSpeed = parseInt(data.auxilary_params.substring(46, 48));
-            this.form.thermometer = parseInt(data.auxilary_params.substring(48, 50));
-            this.form.inspectionSwitch = parseInt(data.auxilary_params.substring(50, 52));
-            this.form.ptcControl = parseInt(data.auxilary_params.substring(52, 54));
-            this.form.phaseControl = parseInt(data.auxilary_params.substring(54, 56));
-            this.form.hydraulicStopStyle = parseInt(data.auxilary_params.substring(56, 58));
-            this.form.ersMotorInverter = parseInt(data.auxilary_params.substring(58, 60));
-            this.form.backlight = parseInt(data.auxilary_params.substring(60, 62));
-            this.form.halfLoadCurrent = parseInt(data.auxilary_params.substring(64, 66), 16);
-            this.form.maximumCurrent = parseInt(data.auxilary_params.substring(66, 68), 16);
-            this.form.idControl = parseInt(data.auxilary_params.substring(68, 70));
-            this.form.gongSelection = parseInt(data.auxilary_params.substring(70, 72));
-            this.form.doorAtStop = parseInt(data.auxilary_params.substring(72, 74));
-            this.form.mkSwitch = parseInt(data.auxilary_params.substring(74, 76));
-            this.form.mkDelay = parseInt(data.auxilary_params.substring(76, 78), 16);
-            this.form.blockingControl = parseInt(data.auxilary_params.substring(78, 80));
-            this.form.encoderRatio = parseInt(data.auxilary_params.substring(80, 82), 16);
-            this.form.carDisplayOutput = parseInt(data.auxilary_params.substring(82, 84));
-            this.form.hallDisplayOutput = parseInt(data.auxilary_params.substring(84, 86));
-            this.form.fireFloor2 = parseInt(data.auxilary_params.substring(86, 88));
-            this.form.prioritySystem = parseInt(data.auxilary_params.substring(88, 90));
-            this.form.machineRoomMinimumTemperature = parseInt(data.auxilary_params.substring(90, 92), 16);
-            this.form.machineRoomMaximumTemperature = parseInt(data.auxilary_params.substring(92, 94), 16);
-            this.form.dateAndTime = parseInt(data.auxilary_params.substring(94, 96));
-            this.form.ersMkDelay = parseInt(data.auxilary_params.substring(96, 98), 16);
-            this.form.firemanLift = parseInt(data.auxilary_params.substring(98, 100));
-            this.form.can0OutputSelection = parseInt(data.auxilary_params.substring(100, 102));
-            this.form.can1OutputSelection = parseInt(data.auxilary_params.substring(102, 104));
-            this.form.can2OutputSelection = parseInt(data.auxilary_params.substring(104, 106));
-            this.form.motionInInspection = parseInt(data.auxilary_params.substring(106, 108));
-            this.form.buttonFaultControl = parseInt(data.auxilary_params.substring(108, 110));
-            this.form.vvvfLevelSpeed = parseInt(data.auxilary_params.substring(110, 112));
-            this.form.directionArrow = parseInt(data.auxilary_params.substring(112, 114));
-            this.form.hydraulicTopStopFault = parseInt(data.auxilary_params.substring(114, 116));
-            this.form.vipFloor1 = parseInt(data.auxilary_params.substring(116, 118), 16);
-            this.form.vipFloor2 = parseInt(data.auxilary_params.substring(118, 120), 16);
-            this.form.vipFloor3 = parseInt(data.auxilary_params.substring(120, 122), 16);
-            this.form.speedGovernorCoil = parseInt(data.auxilary_params.substring(122, 124));
-            this.form.ucmCheckType = parseInt(data.auxilary_params.substring(124, 126));
-            this.form.doorRelayOutput = parseInt(data.auxilary_params.substring(126, 128));
-            this.form.ressetingShalter = parseInt(data.auxilary_params.substring(128, 130));
-            this.form.ersLastStep = parseInt(data.auxilary_params.substring(130, 132));
-            this.form.lcd2ndCharSet = parseInt(data.auxilary_params.substring(132, 134));
-            this.form.ucmErrorBlock = parseInt(data.auxilary_params.substring(134, 136));
+            if (!this.edit) {
+                this.form.afterLockFailure = parseInt(data.auxilary_params.substring(8, 10));
+                this.form.errorReport = parseInt(data.auxilary_params.substring(10, 12));
+                this.form.parkDefinition = parseInt(data.auxilary_params.substring(12, 14));
+                this.form.parkFloor = parseInt(data.auxilary_params.substring(14, 16), 16);
+                this.form.fireFloor1 = parseInt(data.auxilary_params.substring(16, 18), 16);
+                this.form.maximumCabinCalls = parseInt(data.auxilary_params.substring(18, 20), 16);
+                this.form.breakpointCode = parseInt(data.auxilary_params.substring(20, 22));
+                this.form.continueOnError = parseInt(data.auxilary_params.substring(22, 24));
+                this.form.waitDoorOpen = parseInt(data.auxilary_params.substring(24, 26));
+                this.form.remoteReporting = parseInt(data.auxilary_params.substring(26, 28));
+                this.form.language = parseInt(data.auxilary_params.substring(28, 30));
+                this.form.maximumErrorRepeat = parseInt(data.auxilary_params.substring(30, 32), 16);
+                this.form.serialPort1 = parseInt(data.auxilary_params.substring(32, 34));
+                this.form.serialPort2 = parseInt(data.auxilary_params.substring(34, 36));
+                this.form.serialPort3 = parseInt(data.auxilary_params.substring(36, 38));
+                this.form.serialPort4 = parseInt(data.auxilary_params.substring(38, 40));
+                this.form.hallCallsInhibit = parseInt(data.auxilary_params.substring(40, 42));
+                this.form.twoDoorsSelection = parseInt(data.auxilary_params.substring(42, 44));
+                this.form.afterStopFailure = parseInt(data.auxilary_params.substring(44, 46));
+                this.form.inspectionSpeed = parseInt(data.auxilary_params.substring(46, 48));
+                this.form.thermometer = parseInt(data.auxilary_params.substring(48, 50));
+                this.form.inspectionSwitch = parseInt(data.auxilary_params.substring(50, 52));
+                this.form.ptcControl = parseInt(data.auxilary_params.substring(52, 54));
+                this.form.phaseControl = parseInt(data.auxilary_params.substring(54, 56));
+                this.form.hydraulicStopStyle = parseInt(data.auxilary_params.substring(56, 58));
+                this.form.ersMotorInverter = parseInt(data.auxilary_params.substring(58, 60));
+                this.form.backlight = parseInt(data.auxilary_params.substring(60, 62));
+                this.form.halfLoadCurrent = parseInt(data.auxilary_params.substring(64, 66), 16);
+                this.form.maximumCurrent = parseInt(data.auxilary_params.substring(66, 68), 16);
+                this.form.idControl = parseInt(data.auxilary_params.substring(68, 70));
+                this.form.gongSelection = parseInt(data.auxilary_params.substring(70, 72));
+                this.form.doorAtStop = parseInt(data.auxilary_params.substring(72, 74));
+                this.form.mkSwitch = parseInt(data.auxilary_params.substring(74, 76));
+                this.form.mkDelay = parseInt(data.auxilary_params.substring(76, 78), 16);
+                this.form.blockingControl = parseInt(data.auxilary_params.substring(78, 80));
+                this.form.encoderRatio = parseInt(data.auxilary_params.substring(80, 82), 16);
+                this.form.carDisplayOutput = parseInt(data.auxilary_params.substring(82, 84));
+                this.form.hallDisplayOutput = parseInt(data.auxilary_params.substring(84, 86));
+                this.form.fireFloor2 = parseInt(data.auxilary_params.substring(86, 88));
+                this.form.prioritySystem = parseInt(data.auxilary_params.substring(88, 90));
+                this.form.machineRoomMinimumTemperature = parseInt(data.auxilary_params.substring(90, 92), 16);
+                this.form.machineRoomMaximumTemperature = parseInt(data.auxilary_params.substring(92, 94), 16);
+                this.form.dateAndTime = parseInt(data.auxilary_params.substring(94, 96));
+                this.form.ersMkDelay = parseInt(data.auxilary_params.substring(96, 98), 16);
+                this.form.firemanLift = parseInt(data.auxilary_params.substring(98, 100));
+                this.form.can0OutputSelection = parseInt(data.auxilary_params.substring(100, 102));
+                this.form.can1OutputSelection = parseInt(data.auxilary_params.substring(102, 104));
+                this.form.can2OutputSelection = parseInt(data.auxilary_params.substring(104, 106));
+                this.form.motionInInspection = parseInt(data.auxilary_params.substring(106, 108));
+                this.form.buttonFaultControl = parseInt(data.auxilary_params.substring(108, 110));
+                this.form.vvvfLevelSpeed = parseInt(data.auxilary_params.substring(110, 112));
+                this.form.directionArrow = parseInt(data.auxilary_params.substring(112, 114));
+                this.form.hydraulicTopStopFault = parseInt(data.auxilary_params.substring(114, 116));
+                this.form.vipFloor1 = parseInt(data.auxilary_params.substring(116, 118), 16);
+                this.form.vipFloor2 = parseInt(data.auxilary_params.substring(118, 120), 16);
+                this.form.vipFloor3 = parseInt(data.auxilary_params.substring(120, 122), 16);
+                this.form.speedGovernorCoil = parseInt(data.auxilary_params.substring(122, 124));
+                this.form.ucmCheckType = parseInt(data.auxilary_params.substring(124, 126));
+                this.form.doorRelayOutput = parseInt(data.auxilary_params.substring(126, 128));
+                this.form.ressetingShalter = parseInt(data.auxilary_params.substring(128, 130));
+                this.form.ersLastStep = parseInt(data.auxilary_params.substring(130, 132));
+                this.form.lcd2ndCharSet = parseInt(data.auxilary_params.substring(132, 134));
+                this.form.ucmErrorBlock = parseInt(data.auxilary_params.substring(134, 136));
+            }
         },
         fetchData: function fetchData() {
             var _this = this;
@@ -38199,8 +38268,20 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
             });
         },
         onSubmit: function onSubmit(evt) {
+            var _this2 = this;
+
             evt.preventDefault();
-            alert(JSON.stringify(this.form));
+
+            var value = this.form.afterLockFailure + "," + this.form.errorReport + "," + this.form.parkDefinition + "," + this.form.parkFloor + "," + this.form.fireFloor1 + "," + this.form.maximumCabinCalls + "," + this.form.breakpointCode + "," + this.form.continueOnError + "," + this.form.waitDoorOpen + "," + this.form.remoteReporting + "," + this.form.language + "," + this.form.maximumErrorRepeat + "," + this.form.serialPort1 + "," + this.form.serialPort2 + "," + this.form.serialPort3 + "," + this.form.serialPort4 + "," + this.form.hallCallsInhibit + "," + this.form.twoDoorsSelection + "," + this.form.afterStopFailure + "," + this.form.inspectionSpeed + "," + this.form.thermometer + "," + this.form.inspectionSwitch + "," + this.form.ptcControl + "," + this.form.phaseControl + "," + this.form.hydraulicStopStyle + "," + this.form.ersMotorInverter + "," + this.form.backlight + "," + this.form.halfLoadCurrent + "," + this.form.maximumCurrent + "," + this.form.idControl + "," + this.form.gongSelection + "," + this.form.doorAtStop + "," + this.form.mkSwitch + "," + this.form.mkDelay + "," + this.form.blockingControl + "," + this.form.encoderRatio + "," + this.form.carDisplayOutput + "," + this.form.hallDisplayOutput + "," + this.form.fireFloor2 + "," + this.form.prioritySystem + "," + this.form.machineRoomMinimumTemperature + "," + this.form.machineRoomMaximumTemperature + "," + this.form.dateAndTime + "," + this.form.ersMkDelay + "," + this.form.firemanLift + "," + this.form.can0OutputSelection + "," + this.form.can1OutputSelection + "," + this.form.can2OutputSelection + "," + this.form.motionInInspection + "," + this.form.buttonFaultControl + "," + this.form.vvvfLevelSpeed + "," + this.form.directionArrow + "," + this.form.hydraulicTopStopFault + "," + this.form.vipFloor1 + "," + this.form.vipFloor2 + "," + this.form.vipFloor3 + "," + this.form.speedGovernorCoil + "," + this.form.ucmCheckType + "," + this.form.doorRelayOutput + "," + this.form.ressetingShalter + "," + this.form.ersLastStep + "," + this.form.lcd2ndCharSet + "," + this.form.ucmErrorBlock;
+            ;
+
+            var params = {
+                'value': value,
+                'parameterType': 'auxilary_params'
+            };
+            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.post('/api/lift-param-change', params).then(function (response) {
+                _this2.edit = false;
+            });
         }
     },
     created: function created() {
@@ -38231,6 +38312,71 @@ var render = function() {
       _c("h3", [_vm._v("Auxilary parameters (B)")]),
       _vm._v(" "),
       _c(
+        "div",
+        { staticClass: "fixedElement" },
+        [
+          _c(
+            "b-button",
+            {
+              directives: [
+                {
+                  name: "show",
+                  rawName: "v-show",
+                  value: !_vm.edit,
+                  expression: "!edit"
+                }
+              ],
+              attrs: { variant: "primary" },
+              on: {
+                click: function($event) {
+                  _vm.edit = true
+                }
+              }
+            },
+            [_vm._v("Edit")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-button",
+            {
+              directives: [
+                {
+                  name: "show",
+                  rawName: "v-show",
+                  value: _vm.edit,
+                  expression: "edit"
+                }
+              ],
+              attrs: { variant: "danger" },
+              on: {
+                click: function($event) {
+                  _vm.edit = false
+                }
+              }
+            },
+            [_vm._v("Cancel")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-button",
+            {
+              directives: [
+                {
+                  name: "show",
+                  rawName: "v-show",
+                  value: _vm.edit,
+                  expression: "edit"
+                }
+              ],
+              attrs: { type: "submit", variant: "success" }
+            },
+            [_vm._v("Submit")]
+          )
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
         "b-form-group",
         {
           attrs: {
@@ -38247,7 +38393,8 @@ var render = function() {
             attrs: {
               id: "afterLockFailure",
               options: _vm.afterLockFailures,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.afterLockFailure,
@@ -38278,7 +38425,8 @@ var render = function() {
             attrs: {
               id: "errorReport",
               options: _vm.errorReports,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.errorReport,
@@ -38309,7 +38457,8 @@ var render = function() {
             attrs: {
               id: "parkDefinition",
               options: _vm.parkDefinitions,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.parkDefinition,
@@ -38342,7 +38491,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "63",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.parkFloor,
@@ -38375,7 +38525,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "63",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.fireFloor1,
@@ -38408,7 +38559,8 @@ var render = function() {
               type: "number",
               min: "1",
               max: "64",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.maximumCabinCalls,
@@ -38439,7 +38591,8 @@ var render = function() {
             attrs: {
               id: "breakpointCode",
               options: _vm.breakpointCodes,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.breakpointCode,
@@ -38470,7 +38623,8 @@ var render = function() {
             attrs: {
               id: "continueOnError",
               options: _vm.continueOnErrors,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.continueOnError,
@@ -38501,7 +38655,8 @@ var render = function() {
             attrs: {
               id: "waitDoorOpen",
               options: _vm.waitDoorOpens,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.waitDoorOpen,
@@ -38532,7 +38687,8 @@ var render = function() {
             attrs: {
               id: "remoteReporting",
               options: _vm.remoteReportings,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.remoteReporting,
@@ -38560,7 +38716,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "language", options: _vm.languages, required: "" },
+            attrs: {
+              id: "language",
+              options: _vm.languages,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.language,
               callback: function($$v) {
@@ -38592,7 +38753,8 @@ var render = function() {
               type: "number",
               min: "4",
               max: "100",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.maximumErrorRepeat,
@@ -38623,7 +38785,8 @@ var render = function() {
             attrs: {
               id: "serialPort1",
               options: _vm.serialPorts,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.serialPort1,
@@ -38654,7 +38817,8 @@ var render = function() {
             attrs: {
               id: "serialPort2",
               options: _vm.serialPorts,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.serialPort2,
@@ -38685,7 +38849,8 @@ var render = function() {
             attrs: {
               id: "serialPort3",
               options: _vm.serialPorts,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.serialPort3,
@@ -38716,7 +38881,8 @@ var render = function() {
             attrs: {
               id: "serialPort4",
               options: _vm.serialPorts,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.serialPort4,
@@ -38747,7 +38913,8 @@ var render = function() {
             attrs: {
               id: "hallCallsInhibit",
               options: _vm.hallCallsInhibits,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.hallCallsInhibit,
@@ -38778,7 +38945,8 @@ var render = function() {
             attrs: {
               id: "twoDoorsSelection",
               options: _vm.twoDoorsSelections,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.twoDoorsSelection,
@@ -38809,7 +38977,8 @@ var render = function() {
             attrs: {
               id: "afterStopFailure",
               options: _vm.afterStopFailures,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.afterStopFailure,
@@ -38840,7 +39009,8 @@ var render = function() {
             attrs: {
               id: "inspectionSpeed",
               options: _vm.inspectionSpeeds,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.inspectionSpeed,
@@ -38871,7 +39041,8 @@ var render = function() {
             attrs: {
               id: "thermometer",
               options: _vm.thermometers,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.thermometer,
@@ -38902,7 +39073,8 @@ var render = function() {
             attrs: {
               id: "inspectionSwitch",
               options: _vm.inspectionSwitches,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.inspectionSwitch,
@@ -38930,7 +39102,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "ptcControl", options: _vm.ptcControls, required: "" },
+            attrs: {
+              id: "ptcControl",
+              options: _vm.ptcControls,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.ptcControl,
               callback: function($$v) {
@@ -38960,7 +39137,8 @@ var render = function() {
             attrs: {
               id: "phaseControl",
               options: _vm.phaseControls,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.phaseControl,
@@ -38991,7 +39169,8 @@ var render = function() {
             attrs: {
               id: "hydraulicStopStyle",
               options: _vm.hydraulicStopStyles,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.hydraulicStopStyle,
@@ -39022,7 +39201,8 @@ var render = function() {
             attrs: {
               id: "ersMotorInverter",
               options: _vm.ersMotorInverters,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.ersMotorInverter,
@@ -39050,7 +39230,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "backlight", options: _vm.backlights, required: "" },
+            attrs: {
+              id: "backlight",
+              options: _vm.backlights,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.backlight,
               callback: function($$v) {
@@ -39082,7 +39267,8 @@ var render = function() {
               type: "number",
               min: "1",
               max: "60",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.halfLoadCurrent,
@@ -39115,7 +39301,8 @@ var render = function() {
               type: "number",
               min: "2",
               max: "100",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.maximumCurrent,
@@ -39143,7 +39330,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "idControl", options: _vm.idControls, required: "" },
+            attrs: {
+              id: "idControl",
+              options: _vm.idControls,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.idControl,
               callback: function($$v) {
@@ -39173,7 +39365,8 @@ var render = function() {
             attrs: {
               id: "gongSelection",
               options: _vm.gongSelections,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.gongSelection,
@@ -39201,7 +39394,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "doorAtStop", options: _vm.doorAtStops, required: "" },
+            attrs: {
+              id: "doorAtStop",
+              options: _vm.doorAtStops,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.doorAtStop,
               callback: function($$v) {
@@ -39228,7 +39426,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "mkSwitch", options: _vm.mkSwitches, required: "" },
+            attrs: {
+              id: "mkSwitch",
+              options: _vm.mkSwitches,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.mkSwitch,
               callback: function($$v) {
@@ -39260,7 +39463,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "50",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.mkDelay,
@@ -39291,7 +39495,8 @@ var render = function() {
             attrs: {
               id: "blockingControl",
               options: _vm.blockingControls,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.blockingControl,
@@ -39324,7 +39529,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "100",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.encoderRatio,
@@ -39355,7 +39561,8 @@ var render = function() {
             attrs: {
               id: "carDisplayOutput",
               options: _vm.carDisplayOutputs,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.carDisplayOutput,
@@ -39386,7 +39593,8 @@ var render = function() {
             attrs: {
               id: "hallDisplayOutput",
               options: _vm.hallDisplayOutputs,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.hallDisplayOutput,
@@ -39419,7 +39627,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "63",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.fireFloor2,
@@ -39450,7 +39659,8 @@ var render = function() {
             attrs: {
               id: "prioritySystem",
               options: _vm.prioritySystems,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.prioritySystem,
@@ -39483,7 +39693,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "10",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.machineRoomMinimumTemperature,
@@ -39516,7 +39727,8 @@ var render = function() {
               type: "number",
               min: "30",
               max: "60",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.machineRoomMaximumTemperature,
@@ -39547,7 +39759,8 @@ var render = function() {
             attrs: {
               id: "dateAndTime",
               options: _vm.dateAndTimes,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.dateAndTime,
@@ -39580,7 +39793,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "120",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.ersMkDelay,
@@ -39611,7 +39825,8 @@ var render = function() {
             attrs: {
               id: "firemanLift",
               options: _vm.firemanLifts,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.firemanLift,
@@ -39642,7 +39857,8 @@ var render = function() {
             attrs: {
               id: "can0OutputSelection",
               options: _vm.can0OutputSelections,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.can0OutputSelection,
@@ -39673,7 +39889,8 @@ var render = function() {
             attrs: {
               id: "can1OutputSelection",
               options: _vm.can1OutputSelections,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.can1OutputSelection,
@@ -39704,7 +39921,8 @@ var render = function() {
             attrs: {
               id: "can2OutputSelection",
               options: _vm.can2OutputSelections,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.can2OutputSelection,
@@ -39735,7 +39953,8 @@ var render = function() {
             attrs: {
               id: "motionInInspection",
               options: _vm.motionInInspections,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.motionInInspection,
@@ -39766,7 +39985,8 @@ var render = function() {
             attrs: {
               id: "buttonFaultControl",
               options: _vm.buttonFaultControls,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.buttonFaultControl,
@@ -39797,7 +40017,8 @@ var render = function() {
             attrs: {
               id: "vvvfLevelSpeed",
               options: _vm.vvvfLevelSpeeds,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.vvvfLevelSpeed,
@@ -39828,7 +40049,8 @@ var render = function() {
             attrs: {
               id: "directionArrow",
               options: _vm.directionArrows,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.directionArrow,
@@ -39859,7 +40081,8 @@ var render = function() {
             attrs: {
               id: "hydraulicTopStopFault",
               options: _vm.hydraulicTopStopFaults,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.hydraulicTopStopFault,
@@ -39892,7 +40115,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "63",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.vipFloor1,
@@ -39925,7 +40149,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "63",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.vipFloor2,
@@ -39958,7 +40183,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "63",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.vipFloor3,
@@ -39989,7 +40215,8 @@ var render = function() {
             attrs: {
               id: "speedGovernorCoil",
               options: _vm.speedGovernorCoils,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.speedGovernorCoil,
@@ -40020,7 +40247,8 @@ var render = function() {
             attrs: {
               id: "ucmCheckType",
               options: _vm.ucmCheckTypes,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.ucmCheckType,
@@ -40051,7 +40279,8 @@ var render = function() {
             attrs: {
               id: "doorRelayOutput",
               options: _vm.doorRelayOutputs,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.doorRelayOutput,
@@ -40082,7 +40311,8 @@ var render = function() {
             attrs: {
               id: "ressetingShalter",
               options: _vm.ressetingShalters,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.ressetingShalter,
@@ -40113,7 +40343,8 @@ var render = function() {
             attrs: {
               id: "ersLastStep",
               options: _vm.ersLastSteps,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.ersLastStep,
@@ -40144,7 +40375,8 @@ var render = function() {
             attrs: {
               id: "lcd2ndCharSet",
               options: _vm.lcd2ndCharSets,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.lcd2ndCharSet,
@@ -40175,7 +40407,8 @@ var render = function() {
             attrs: {
               id: "ucmErrorBlock",
               options: _vm.ucmErrorBlocks,
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.ucmErrorBlock,
@@ -40942,6 +41175,51 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 //
 //
 //
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
 
 
 /* harmony default export */ __webpack_exports__["default"] = ({
@@ -40995,57 +41273,60 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
                 c45: null
             },
             error: null,
-            interval: null
+            interval: null,
+            edit: false
         };
     },
 
     methods: {
         setFormFromResponse: function setFormFromResponse(data) {
-            this.form.c01 = parseInt(data.time_params.substring(8, 12), 16);
-            this.form.c02 = parseInt(data.time_params.substring(12, 16), 16);
-            this.form.c03 = parseInt(data.time_params.substring(16, 20), 16);
-            this.form.c04 = parseInt(data.time_params.substring(20, 24), 16);
-            this.form.c05 = parseInt(data.time_params.substring(24, 28), 16);
-            this.form.c06 = parseInt(data.time_params.substring(28, 32), 16);
-            this.form.c07 = parseInt(data.time_params.substring(32, 36), 16);
-            this.form.c08 = parseInt(data.time_params.substring(36, 40), 16);
-            this.form.c09 = parseInt(data.time_params.substring(40, 44), 16);
-            this.form.c10 = parseInt(data.time_params.substring(44, 48), 16);
-            this.form.c11 = parseInt(data.time_params.substring(48, 52), 16);
-            this.form.c12 = parseInt(data.time_params.substring(52, 56), 16);
-            this.form.c13 = parseInt(data.time_params.substring(56, 60), 16);
-            this.form.c14 = parseInt(data.time_params.substring(60, 64), 16);
-            this.form.c15 = parseInt(data.time_params.substring(64, 68), 16);
-            this.form.c16 = parseInt(data.time_params.substring(68, 72), 16);
-            this.form.c17 = parseInt(data.time_params.substring(72, 76), 16);
-            this.form.c18 = parseInt(data.time_params.substring(76, 80), 16);
-            this.form.c19 = parseInt(data.time_params.substring(80, 84), 16);
-            this.form.c20 = parseInt(data.time_params.substring(84, 88), 16);
-            this.form.c21 = parseInt(data.time_params.substring(88, 92), 16);
-            this.form.c22 = parseInt(data.time_params.substring(92, 96), 16);
-            this.form.c23 = parseInt(data.time_params.substring(96, 100), 16);
-            this.form.c24 = parseInt(data.time_params.substring(100, 104), 16);
-            this.form.c25 = parseInt(data.time_params.substring(104, 108), 16);
-            this.form.c26 = parseInt(data.time_params.substring(108, 112), 16);
-            this.form.c27 = parseInt(data.time_params.substring(112, 116), 16);
-            this.form.c28 = parseInt(data.time_params.substring(116, 120), 16);
-            this.form.c29 = parseInt(data.time_params.substring(120, 124), 16);
-            this.form.c30 = parseInt(data.time_params.substring(124, 128), 16);
-            this.form.c31 = parseInt(data.time_params.substring(128, 132), 16);
-            this.form.c32 = parseInt(data.time_params.substring(132, 136), 16);
-            this.form.c33 = parseInt(data.time_params.substring(136, 140), 16);
-            this.form.c34 = parseInt(data.time_params.substring(140, 144), 16);
-            this.form.c35 = parseInt(data.time_params.substring(144, 148), 16);
-            this.form.c36 = parseInt(data.time_params.substring(148, 152), 16);
-            this.form.c37 = parseInt(data.time_params.substring(152, 156), 16);
-            this.form.c38 = parseInt(data.time_params.substring(156, 160), 16);
-            this.form.c39 = parseInt(data.time_params.substring(160, 164), 16);
-            this.form.c40 = parseInt(data.time_params.substring(164, 168), 16);
-            this.form.c41 = parseInt(data.time_params.substring(168, 172), 16);
-            this.form.c42 = parseInt(data.time_params.substring(172, 176), 16);
-            this.form.c43 = parseInt(data.time_params.substring(176, 180), 16);
-            this.form.c44 = parseInt(data.time_params.substring(180, 184), 16);
-            this.form.c45 = parseInt(data.time_params.substring(184, 188), 16);
+            if (!this.edit) {
+                this.form.c01 = parseInt(data.time_params.substring(8, 12), 16);
+                this.form.c02 = parseInt(data.time_params.substring(12, 16), 16);
+                this.form.c03 = parseInt(data.time_params.substring(16, 20), 16);
+                this.form.c04 = parseInt(data.time_params.substring(20, 24), 16);
+                this.form.c05 = parseInt(data.time_params.substring(24, 28), 16);
+                this.form.c06 = parseInt(data.time_params.substring(28, 32), 16);
+                this.form.c07 = parseInt(data.time_params.substring(32, 36), 16);
+                this.form.c08 = parseInt(data.time_params.substring(36, 40), 16);
+                this.form.c09 = parseInt(data.time_params.substring(40, 44), 16);
+                this.form.c10 = parseInt(data.time_params.substring(44, 48), 16);
+                this.form.c11 = parseInt(data.time_params.substring(48, 52), 16);
+                this.form.c12 = parseInt(data.time_params.substring(52, 56), 16);
+                this.form.c13 = parseInt(data.time_params.substring(56, 60), 16);
+                this.form.c14 = parseInt(data.time_params.substring(60, 64), 16);
+                this.form.c15 = parseInt(data.time_params.substring(64, 68), 16);
+                this.form.c16 = parseInt(data.time_params.substring(68, 72), 16);
+                this.form.c17 = parseInt(data.time_params.substring(72, 76), 16);
+                this.form.c18 = parseInt(data.time_params.substring(76, 80), 16);
+                this.form.c19 = parseInt(data.time_params.substring(80, 84), 16);
+                this.form.c20 = parseInt(data.time_params.substring(84, 88), 16);
+                this.form.c21 = parseInt(data.time_params.substring(88, 92), 16);
+                this.form.c22 = parseInt(data.time_params.substring(92, 96), 16);
+                this.form.c23 = parseInt(data.time_params.substring(96, 100), 16);
+                this.form.c24 = parseInt(data.time_params.substring(100, 104), 16);
+                this.form.c25 = parseInt(data.time_params.substring(104, 108), 16);
+                this.form.c26 = parseInt(data.time_params.substring(108, 112), 16);
+                this.form.c27 = parseInt(data.time_params.substring(112, 116), 16);
+                this.form.c28 = parseInt(data.time_params.substring(116, 120), 16);
+                this.form.c29 = parseInt(data.time_params.substring(120, 124), 16);
+                this.form.c30 = parseInt(data.time_params.substring(124, 128), 16);
+                this.form.c31 = parseInt(data.time_params.substring(128, 132), 16);
+                this.form.c32 = parseInt(data.time_params.substring(132, 136), 16);
+                this.form.c33 = parseInt(data.time_params.substring(136, 140), 16);
+                this.form.c34 = parseInt(data.time_params.substring(140, 144), 16);
+                this.form.c35 = parseInt(data.time_params.substring(144, 148), 16);
+                this.form.c36 = parseInt(data.time_params.substring(148, 152), 16);
+                this.form.c37 = parseInt(data.time_params.substring(152, 156), 16);
+                this.form.c38 = parseInt(data.time_params.substring(156, 160), 16);
+                this.form.c39 = parseInt(data.time_params.substring(160, 164), 16);
+                this.form.c40 = parseInt(data.time_params.substring(164, 168), 16);
+                this.form.c41 = parseInt(data.time_params.substring(168, 172), 16);
+                this.form.c42 = parseInt(data.time_params.substring(172, 176), 16);
+                this.form.c43 = parseInt(data.time_params.substring(176, 180), 16);
+                this.form.c44 = parseInt(data.time_params.substring(180, 184), 16);
+                this.form.c45 = parseInt(data.time_params.substring(184, 188), 16);
+            }
         },
         fetchData: function fetchData() {
             var _this = this;
@@ -41055,8 +41336,18 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
             });
         },
         onSubmit: function onSubmit(evt) {
+            var _this2 = this;
+
             evt.preventDefault();
-            alert(JSON.stringify(this.form));
+            var value = this.form.c01 + "," + this.form.c02 + "," + this.form.c03 + "," + this.form.c04 + "," + this.form.c05 + "," + this.form.c06 + "," + this.form.c07 + "," + this.form.c08 + "," + this.form.c09 + "," + this.form.c10 + "," + this.form.c11 + "," + this.form.c12 + "," + this.form.c13 + "," + this.form.c14 + "," + this.form.c15 + "," + this.form.c16 + "," + this.form.c17 + "," + this.form.c18 + "," + this.form.c19 + "," + this.form.c20 + "," + this.form.c21 + "," + this.form.c22 + "," + this.form.c23 + "," + this.form.c24 + "," + this.form.c25 + "," + this.form.c26 + "," + this.form.c27 + "," + this.form.c28 + "," + this.form.c29 + "," + this.form.c30 + "," + this.form.c31 + "," + this.form.c32 + "," + this.form.c33 + "," + this.form.c34 + "," + this.form.c35 + "," + this.form.c36 + "," + this.form.c37 + "," + this.form.c38 + "," + this.form.c39 + "," + this.form.c40 + "," + this.form.c41 + "," + this.form.c42 + "," + this.form.c43 + "," + this.form.c44 + "," + this.form.c45;
+
+            var params = {
+                'value': value,
+                'parameterType': 'time_params'
+            };
+            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.post('/api/lift-param-change', params).then(function (response) {
+                _this2.edit = false;
+            });
         }
     },
     created: function created() {
@@ -41090,13 +41381,63 @@ var render = function() {
         "div",
         { staticClass: "fixedElement" },
         [
-          _c("b-button", { attrs: { variant: "primary" } }, [_vm._v("Edit")]),
+          _c(
+            "b-button",
+            {
+              directives: [
+                {
+                  name: "show",
+                  rawName: "v-show",
+                  value: !_vm.edit,
+                  expression: "!edit"
+                }
+              ],
+              attrs: { variant: "primary" },
+              on: {
+                click: function($event) {
+                  _vm.edit = true
+                }
+              }
+            },
+            [_vm._v("Edit")]
+          ),
           _vm._v(" "),
-          _c("b-button", { attrs: { variant: "danger" } }, [_vm._v("Cancel")]),
+          _c(
+            "b-button",
+            {
+              directives: [
+                {
+                  name: "show",
+                  rawName: "v-show",
+                  value: _vm.edit,
+                  expression: "edit"
+                }
+              ],
+              attrs: { variant: "danger" },
+              on: {
+                click: function($event) {
+                  _vm.edit = false
+                }
+              }
+            },
+            [_vm._v("Cancel")]
+          ),
           _vm._v(" "),
-          _c("b-button", { attrs: { type: "submit", variant: "success" } }, [
-            _vm._v("Submit")
-          ])
+          _c(
+            "b-button",
+            {
+              directives: [
+                {
+                  name: "show",
+                  rawName: "v-show",
+                  value: _vm.edit,
+                  expression: "edit"
+                }
+              ],
+              attrs: { type: "submit", variant: "success" }
+            },
+            [_vm._v("Submit")]
+          )
         ],
         1
       ),
@@ -41120,7 +41461,8 @@ var render = function() {
               type: "number",
               min: "20",
               max: "999",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c01,
@@ -41153,7 +41495,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "9999",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c02,
@@ -41186,7 +41529,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "500",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c03,
@@ -41219,7 +41563,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "999",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c04,
@@ -41252,7 +41597,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "999",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c05,
@@ -41285,7 +41631,8 @@ var render = function() {
               type: "number",
               min: "20",
               max: "999",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c06,
@@ -41318,7 +41665,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "100",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c07,
@@ -41351,7 +41699,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "9999",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c08,
@@ -41384,7 +41733,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "999",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c09,
@@ -41417,7 +41767,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "999",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c10,
@@ -41450,7 +41801,8 @@ var render = function() {
               type: "number",
               min: "6",
               max: "999",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c11,
@@ -41483,7 +41835,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "100",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c12,
@@ -41516,7 +41869,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "99",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c13,
@@ -41549,7 +41903,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "99",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c14,
@@ -41582,7 +41937,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "99",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c15,
@@ -41615,7 +41971,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "30000",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c16,
@@ -41648,7 +42005,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "999",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c17,
@@ -41681,7 +42039,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "999",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c18,
@@ -41714,7 +42073,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "999",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c19,
@@ -41747,7 +42107,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "150",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c20,
@@ -41780,7 +42141,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "100",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c21,
@@ -41813,7 +42175,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "160",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c22,
@@ -41846,7 +42209,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "500",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c23,
@@ -41879,7 +42243,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "35",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c24,
@@ -41912,7 +42277,8 @@ var render = function() {
               type: "number",
               min: "600",
               max: "5000",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c25,
@@ -41945,7 +42311,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "99",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c26,
@@ -41978,7 +42345,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "110",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c27,
@@ -42011,7 +42379,8 @@ var render = function() {
               type: "number",
               min: "200",
               max: "3000",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c28,
@@ -42044,7 +42413,8 @@ var render = function() {
               type: "number",
               min: "20",
               max: "300",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c29,
@@ -42077,7 +42447,8 @@ var render = function() {
               type: "number",
               min: "6",
               max: "200",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c30,
@@ -42110,7 +42481,8 @@ var render = function() {
               type: "number",
               min: "6",
               max: "200",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c31,
@@ -42143,7 +42515,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "9999",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c32,
@@ -42176,7 +42549,8 @@ var render = function() {
               type: "number",
               min: "20",
               max: "99",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c33,
@@ -42209,7 +42583,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "10",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c34,
@@ -42242,7 +42617,8 @@ var render = function() {
               type: "number",
               min: "300",
               max: "3000",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c35,
@@ -42275,7 +42651,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "60",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c36,
@@ -42308,7 +42685,8 @@ var render = function() {
               type: "number",
               min: "20",
               max: "200",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c37,
@@ -42341,7 +42719,8 @@ var render = function() {
               type: "number",
               min: "100",
               max: "9999",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c38,
@@ -42374,7 +42753,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "50",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c39,
@@ -42407,7 +42787,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "3000",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c40,
@@ -42440,7 +42821,8 @@ var render = function() {
               type: "number",
               min: "10",
               max: "200",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c41,
@@ -42473,7 +42855,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "80",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c42,
@@ -42506,7 +42889,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "200",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c43,
@@ -42539,7 +42923,8 @@ var render = function() {
               type: "number",
               min: "20",
               max: "500",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c44,
@@ -42572,7 +42957,8 @@ var render = function() {
               type: "number",
               min: "0",
               max: "30",
-              required: ""
+              required: "",
+              disabled: !_vm.edit
             },
             model: {
               value: _vm.form.c45,
@@ -43075,6 +43461,43 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 //
 //
 //
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
 
 
 /* harmony default export */ __webpack_exports__["default"] = ({
@@ -43116,44 +43539,47 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
             },
             inputs: [{ text: "Not set", value: 0 }, { text: "M0_", value: 1 }, { text: "M1_", value: 2 }, { text: "869", value: 3 }, { text: "K20", value: 4 }, { text: "DTS", value: 5 }, { text: "FOT", value: 6 }, { text: "804", value: 7 }, { text: "FR1", value: 8 }, { text: "805", value: 9 }, { text: "WTM", value: 10 }, { text: "FR2", value: 11 }, { text: "500", value: 12 }, { text: "501", value: 13 }, { text: "RUN", value: 14 }, { text: "DL1", value: 15 }, { text: "DL2", value: 16 }, { text: "K22", value: 17 }, { text: "DT2", value: 18 }, { text: "FT2", value: 19 }, { text: "DOB", value: 20 }, { text: "DOA", value: 21 }, { text: "SIF", value: 22 }, { text: "SIS", value: 23 }, { text: "DER", value: 24 }, { text: "FDT", value: 25 }, { text: "HD", value: 26 }, { text: "HU", value: 27 }, { text: "EMA", value: 28 }, { text: "LDB", value: 29 }, { text: "802", value: 30 }, { text: "FRM", value: 31 }, { text: "ERS", value: 32 }, { text: "M2", value: 33 }, { text: "M3", value: 34 }, { text: "M4", value: 35 }, { text: "DIK", value: 36 }, { text: "THR", value: 37 }, { text: "FKI", value: 38 }, { text: "DPM", value: 39 }, { text: "555", value: 40 }, { text: "FRC", value: 41 }, { text: "AGS", value: 42 }, { text: "RDY", value: 43 }, { text: "CAL", value: 44 }, { text: "UCM", value: 45 }, { text: "MKU", value: 46 }, { text: "VP1", value: 47 }, { text: "VP2", value: 48 }, { text: "VP3", value: 49 }, { text: "BR1", value: 50 }, { text: "BR2", value: 51 }, { text: "SGC", value: 52 }, { text: "SGO", value: 53 }, { text: "WM2", value: 54 }, { text: "DSB", value: 55 }, { text: "917", value: 56 }, { text: "918", value: 57 }, { text: "BAT", value: 58 }],
             error: null,
-            interval: null
+            interval: null,
+            edit: false
         };
     },
 
     methods: {
         setFormFromResponse: function setFormFromResponse(data) {
-            this.form.I0 = parseInt(data.input_params.substring(8, 10), 16);
-            this.form.I1 = parseInt(data.input_params.substring(10, 12), 16);
-            this.form.I2 = parseInt(data.input_params.substring(12, 14), 16);
-            this.form.I3 = parseInt(data.input_params.substring(14, 16), 16);
-            this.form.I4 = parseInt(data.input_params.substring(16, 18), 16);
-            this.form.I5 = parseInt(data.input_params.substring(18, 20), 16);
-            this.form.I6 = parseInt(data.input_params.substring(20, 22), 16);
-            this.form.I7 = parseInt(data.input_params.substring(22, 24), 16);
-            this.form.I8 = parseInt(data.input_params.substring(24, 26), 16);
-            this.form.I9 = parseInt(data.input_params.substring(26, 28), 16);
-            this.form.I10 = parseInt(data.input_params.substring(28, 30), 16);
-            this.form.I11 = parseInt(data.input_params.substring(30, 32), 16);
-            this.form.I12 = parseInt(data.input_params.substring(32, 34), 16);
-            this.form.K1 = parseInt(data.input_params.substring(34, 36), 16);
-            this.form.K2 = parseInt(data.input_params.substring(36, 38), 16);
-            this.form.K3 = parseInt(data.input_params.substring(38, 40), 16);
-            this.form.K4 = parseInt(data.input_params.substring(40, 42), 16);
-            this.form.K5 = parseInt(data.input_params.substring(42, 44), 16);
-            this.form.K6 = parseInt(data.input_params.substring(44, 46), 16);
-            this.form.K7 = parseInt(data.input_params.substring(46, 48), 16);
-            this.form.K8 = parseInt(data.input_params.substring(48, 50), 16);
-            this.form.K9 = parseInt(data.input_params.substring(50, 52), 16);
-            this.form.K10 = parseInt(data.input_params.substring(52, 54), 16);
-            this.form.K11 = parseInt(data.input_params.substring(54, 56), 16);
-            this.form.K12 = parseInt(data.input_params.substring(56, 58), 16);
-            this.form.K13 = parseInt(data.input_params.substring(58, 60), 16);
-            this.form.K14 = parseInt(data.input_params.substring(60, 62), 16);
-            this.form.K15 = parseInt(data.input_params.substring(62, 64), 16);
-            this.form.K16 = parseInt(data.input_params.substring(64, 66), 16);
-            this.form.I13 = parseInt(data.input_params.substring(66, 68), 16);
-            this.form.I14 = parseInt(data.input_params.substring(68, 70), 16);
-            this.form.I15 = parseInt(data.input_params.substring(70, 72), 16);
+            if (!this.edit) {
+                this.form.I0 = parseInt(data.input_params.substring(8, 10), 16);
+                this.form.I1 = parseInt(data.input_params.substring(10, 12), 16);
+                this.form.I2 = parseInt(data.input_params.substring(12, 14), 16);
+                this.form.I3 = parseInt(data.input_params.substring(14, 16), 16);
+                this.form.I4 = parseInt(data.input_params.substring(16, 18), 16);
+                this.form.I5 = parseInt(data.input_params.substring(18, 20), 16);
+                this.form.I6 = parseInt(data.input_params.substring(20, 22), 16);
+                this.form.I7 = parseInt(data.input_params.substring(22, 24), 16);
+                this.form.I8 = parseInt(data.input_params.substring(24, 26), 16);
+                this.form.I9 = parseInt(data.input_params.substring(26, 28), 16);
+                this.form.I10 = parseInt(data.input_params.substring(28, 30), 16);
+                this.form.I11 = parseInt(data.input_params.substring(30, 32), 16);
+                this.form.I12 = parseInt(data.input_params.substring(32, 34), 16);
+                this.form.K1 = parseInt(data.input_params.substring(34, 36), 16);
+                this.form.K2 = parseInt(data.input_params.substring(36, 38), 16);
+                this.form.K3 = parseInt(data.input_params.substring(38, 40), 16);
+                this.form.K4 = parseInt(data.input_params.substring(40, 42), 16);
+                this.form.K5 = parseInt(data.input_params.substring(42, 44), 16);
+                this.form.K6 = parseInt(data.input_params.substring(44, 46), 16);
+                this.form.K7 = parseInt(data.input_params.substring(46, 48), 16);
+                this.form.K8 = parseInt(data.input_params.substring(48, 50), 16);
+                this.form.K9 = parseInt(data.input_params.substring(50, 52), 16);
+                this.form.K10 = parseInt(data.input_params.substring(52, 54), 16);
+                this.form.K11 = parseInt(data.input_params.substring(54, 56), 16);
+                this.form.K12 = parseInt(data.input_params.substring(56, 58), 16);
+                this.form.K13 = parseInt(data.input_params.substring(58, 60), 16);
+                this.form.K14 = parseInt(data.input_params.substring(60, 62), 16);
+                this.form.K15 = parseInt(data.input_params.substring(62, 64), 16);
+                this.form.K16 = parseInt(data.input_params.substring(64, 66), 16);
+                this.form.I13 = parseInt(data.input_params.substring(66, 68), 16);
+                this.form.I14 = parseInt(data.input_params.substring(68, 70), 16);
+                this.form.I15 = parseInt(data.input_params.substring(70, 72), 16);
+            }
         },
         fetchData: function fetchData() {
             var _this = this;
@@ -43163,8 +43589,18 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
             });
         },
         onSubmit: function onSubmit(evt) {
+            var _this2 = this;
+
             evt.preventDefault();
-            alert(JSON.stringify(this.form));
+            var value = this.form.I0 + "," + this.form.I1 + "," + this.form.I2 + "," + this.form.I3 + "," + this.form.I4 + "," + this.form.I5 + "," + this.form.I6 + "," + this.form.I7 + "," + this.form.I8 + "," + this.form.I9 + "," + this.form.I10 + "," + this.form.I11 + "," + this.form.I12 + "," + this.form.K1 + "," + this.form.K2 + "," + this.form.K3 + "," + this.form.K4 + "," + this.form.K5 + "," + this.form.K6 + "," + this.form.K7 + "," + this.form.K8 + "," + this.form.K9 + "," + this.form.K10 + "," + this.form.K11 + "," + this.form.K12 + "," + this.form.K13 + "," + this.form.K14 + "," + this.form.K15 + "," + this.form.K16 + "," + this.form.I13 + "," + this.form.I14 + "," + this.form.I15;
+
+            var params = {
+                'value': value,
+                'parameterType': 'input_params'
+            };
+            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.post('/api/lift-param-change', params).then(function (response) {
+                _this2.edit = false;
+            });
         }
     },
     created: function created() {
@@ -43195,6 +43631,71 @@ var render = function() {
       _c("h3", [_vm._v("Input parameters")]),
       _vm._v(" "),
       _c(
+        "div",
+        { staticClass: "fixedElement" },
+        [
+          _c(
+            "b-button",
+            {
+              directives: [
+                {
+                  name: "show",
+                  rawName: "v-show",
+                  value: !_vm.edit,
+                  expression: "!edit"
+                }
+              ],
+              attrs: { variant: "primary" },
+              on: {
+                click: function($event) {
+                  _vm.edit = true
+                }
+              }
+            },
+            [_vm._v("Edit")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-button",
+            {
+              directives: [
+                {
+                  name: "show",
+                  rawName: "v-show",
+                  value: _vm.edit,
+                  expression: "edit"
+                }
+              ],
+              attrs: { variant: "danger" },
+              on: {
+                click: function($event) {
+                  _vm.edit = false
+                }
+              }
+            },
+            [_vm._v("Cancel")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-button",
+            {
+              directives: [
+                {
+                  name: "show",
+                  rawName: "v-show",
+                  value: _vm.edit,
+                  expression: "edit"
+                }
+              ],
+              attrs: { type: "submit", variant: "success" }
+            },
+            [_vm._v("Submit")]
+          )
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
         "b-form-group",
         {
           attrs: {
@@ -43208,7 +43709,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "I0", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "I0",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.I0,
               callback: function($$v) {
@@ -43235,7 +43741,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "I1", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "I1",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.I1,
               callback: function($$v) {
@@ -43262,7 +43773,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "I2", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "I2",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.I2,
               callback: function($$v) {
@@ -43289,7 +43805,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "I3", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "I3",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.I3,
               callback: function($$v) {
@@ -43316,7 +43837,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "I4", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "I4",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.I4,
               callback: function($$v) {
@@ -43343,7 +43869,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "I5", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "I5",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.I5,
               callback: function($$v) {
@@ -43370,7 +43901,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "I6", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "I6",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.I6,
               callback: function($$v) {
@@ -43397,7 +43933,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "I7", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "I7",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.I7,
               callback: function($$v) {
@@ -43424,7 +43965,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "I8", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "I8",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.I8,
               callback: function($$v) {
@@ -43451,7 +43997,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "I9", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "I9",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.I9,
               callback: function($$v) {
@@ -43478,7 +44029,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "I10", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "I10",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.I10,
               callback: function($$v) {
@@ -43505,7 +44061,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "I11", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "I11",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.I11,
               callback: function($$v) {
@@ -43532,7 +44093,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "I12", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "I12",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.I12,
               callback: function($$v) {
@@ -43559,7 +44125,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "K1", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "K1",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.K1,
               callback: function($$v) {
@@ -43586,7 +44157,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "K2", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "K2",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.K2,
               callback: function($$v) {
@@ -43613,7 +44189,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "K3", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "K3",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.K3,
               callback: function($$v) {
@@ -43640,7 +44221,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "K4", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "K4",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.K4,
               callback: function($$v) {
@@ -43667,7 +44253,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "K5", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "K5",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.K5,
               callback: function($$v) {
@@ -43694,7 +44285,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "K6", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "K6",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.K6,
               callback: function($$v) {
@@ -43721,7 +44317,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "K7", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "K7",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.K7,
               callback: function($$v) {
@@ -43748,7 +44349,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "K8", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "K8",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.K8,
               callback: function($$v) {
@@ -43775,7 +44381,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "K9", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "K9",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.K9,
               callback: function($$v) {
@@ -43802,7 +44413,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "K10", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "K10",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.K10,
               callback: function($$v) {
@@ -43829,7 +44445,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "K11", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "K11",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.K11,
               callback: function($$v) {
@@ -43856,7 +44477,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "K12", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "K12",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.K12,
               callback: function($$v) {
@@ -43883,7 +44509,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "K13", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "K13",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.K13,
               callback: function($$v) {
@@ -43910,7 +44541,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "K14", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "K14",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.K14,
               callback: function($$v) {
@@ -43937,7 +44573,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "K15", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "K15",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.K15,
               callback: function($$v) {
@@ -43964,7 +44605,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "K16", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "K16",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.K16,
               callback: function($$v) {
@@ -43991,7 +44637,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "I13", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "I13",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.I13,
               callback: function($$v) {
@@ -44018,7 +44669,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "I14", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "I14",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.I14,
               callback: function($$v) {
@@ -44045,7 +44701,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "I15", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "I15",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.I15,
               callback: function($$v) {
@@ -44573,6 +45234,46 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 //
 //
 //
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
 
 
 /* harmony default export */ __webpack_exports__["default"] = ({
@@ -44616,46 +45317,49 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
             },
             inputs: [{ text: "Not set", value: 0 }, { text: "STOP CLOSED", value: 1 }, { text: "STOP OPEN", value: 2 }, { text: "INSPECTION", value: 3 }, { text: "NORMAL OPERATION", value: 4 }, { text: "FAULT OCCURANCE", value: 5 }, { text: "NO FAULT", value: 6 }, { text: "SLOW MOTION", value: 7 }, { text: "NO SLOW MOTION", value: 8 }, { text: "NO MOTION", value: 9 }, { text: "MOTION", value: 10 }, { text: "FAST MOTION", value: 11 }, { text: "FAST/HIGH MOTION", value: 12 }, { text: "DOOR LOCK CLOSED", value: 13 }, { text: "DOOR LOCK OPEN", value: 14 }, { text: "AT FLOOR LEVEL", value: 15 }, { text: "AT FLOOR LEVEL NO MOTION", value: 16 }, { text: "DIRECTION UP", value: 17 }, { text: "DIRECTION DOWN", value: 18 }, { text: "BUSY ON", value: 19 }, { text: "START OR MOTION", value: 20 }, { text: "VVVF BRAKE", value: 21 }, { text: "LEVELING UP", value: 22 }, { text: "LEVELING MOTION", value: 23 }, { text: "PARK TIME", value: 24 }, { text: "MOTION+BRAKE", value: 25 }, { text: "RETIRING CAM", value: 26 }, { text: "MOTION+BRAKE(INS)", value: 27 }, { text: "HIGH SPEED", value: 28 }, { text: "PAWL DEVICE", value: 29 }, { text: "START AND LOCK", value: 30 }, { text: "NO CALLS", value: 31 }, { text: "ZERO SPEED", value: 32 }, { text: "JOG SPEED", value: 33 }, { text: "M0 SIMULATOR", value: 34 }, { text: "MK SIMULATOR", value: 35 }, { text: "817 SIMULATOR", value: 36 }, { text: "HYDRAULIC UP", value: 37 }, { text: "HYDRAULIC DOWN", value: 38 }, { text: "DEVICE RESET", value: 39 }, { text: "M0", value: 40 }, { text: "M1", value: 41 }, { text: "M2", value: 42 }, { text: "M3", value: 43 }, { text: "M4", value: 44 }, { text: "CLOSE 2.DOOR", value: 45 }, { text: "OPEN 2.DOOR", value: 46 }, { text: "GONG", value: 47 }, { text: "LEVELING", value: 48 }, { text: "PREOPEN+LEVELING", value: 49 }, { text: "DOOR BRIDGING", value: 50 }, { text: "DOOR LOCK+BRAKE", value: 51 }, { text: "FAST DELAY", value: 52 }, { text: "DOWN SERVICE ARROW", value: 53 }, { text: "UP SERVICE ARROW", value: 54 }, { text: "MAX. START COUNTER", value: 55 }, { text: "ML OUTPUT", value: 56 }, { text: "HYDRAULIC MOTION", value: 57 }, { text: "ALARM FILTER", value: 58 }, { text: "PREOPEN+LEV. 2 DOOR", value: 59 }, { text: "FIRE DOOR ALARM", value: 60 }, { text: "NO FLR LEV.140", value: 61 }, { text: "PRIORITY CALL", value: 62 }, { text: "OUT OF SERVICE", value: 63 }, { text: "OVERLOAD", value: 64 }, { text: "OVERLOAD SIGNAL", value: 65 }, { text: "SLOW OR STOP", value: 66 }, { text: "POW. LINE OK", value: 67 }, { text: "POW. LINE FAILURE", value: 68 }, { text: "ERS is PASSIVE", value: 69 }, { text: "ERS is WORKING", value: 70 }, { text: "UPS ERS", value: 71 }, { text: "ERS FKK", value: 72 }, { text: "FIRE", value: 73 }, { text: "DOOR SIDE A", value: 74 }, { text: "DOOR SIDE B", value: 75 }, { text: "COUNTER M0", value: 76 }, { text: "NEXT DIRECTION DOWN", value: 77 }, { text: "NEXT DIRECTION UP", value: 78 }, { text: "NOT BUSY", value: 79 }, { text: "FAN", value: 80 }, { text: "SHORT FLOOR BOTTOM", value: 81 }, { text: "SHORT FLOOR TOP", value: 82 }, { text: "SPEED GOVERNER COIL", value: 83 }, { text: "HALL CALL SIGNAL", value: 84 }, { text: "DOWN IN FIRE", value: 85 }, { text: "UP IN FIRE", value: 86 }, { text: "HIGH TEMPERATURE", value: 87 }, { text: "DOOR INHIBITED", value: 88 }, { text: "BLOCKED", value: 89 }, { text: "ULTRA SPEED", value: 90 }, { text: "B0 BINARY CODE", value: 91 }, { text: "B1 BINARY CODE", value: 92 }, { text: "B2 BINARY CODE", value: 93 }, { text: "B3 BINARY CODE", value: 94 }, { text: "B4 BINARY CODE", value: 95 }, { text: "LOADING BUTTON", value: 96 }, { text: "SWITCH OFF UPS", value: 97 }, { text: "CAR STAYING AT 0 FLOOR", value: 100 }, { text: "CAR STAYING AT 1 FLOOR", value: 101 }, { text: "CAR STAYING AT 2 FLOOR", value: 102 }, { text: "CAR STAYING AT 3 FLOOR", value: 103 }, { text: "CAR STAYING AT 4 FLOOR", value: 104 }, { text: "CAR STAYING AT 5 FLOOR", value: 105 }, { text: "CAR STAYING AT 6 FLOOR", value: 106 }, { text: "CAR STAYING AT 7 FLOOR", value: 107 }, { text: "CAR STAYING AT 8 FLOOR", value: 108 }, { text: "CAR STAYING AT 9 FLOOR", value: 109 }, { text: "CAR STAYING AT 10 FLOOR", value: 110 }, { text: "CAR STAYING AT 11 FLOOR", value: 111 }, { text: "CAR STAYING AT 12 FLOOR", value: 112 }, { text: "CAR STAYING AT 13 FLOOR", value: 113 }, { text: "CAR STAYING AT 14 FLOOR", value: 114 }, { text: "CAR STAYING AT 15 FLOOR", value: 115 }, { text: "CAR STAYING AT 16 FLOOR", value: 116 }, { text: "CAR STAYING AT 17 FLOOR", value: 117 }, { text: "CAR STAYING AT 18 FLOOR", value: 118 }, { text: "CAR STAYING AT 19 FLOOR", value: 119 }, { text: "CAR STAYING AT 20 FLOOR", value: 120 }, { text: "CAR STAYING AT 21 FLOOR", value: 121 }, { text: "CAR STAYING AT 22 FLOOR", value: 122 }, { text: "CAR STAYING AT 23 FLOOR", value: 123 }, { text: "CAR STAYING AT 24 FLOOR", value: 124 }, { text: "CAR STAYING AT 25 FLOOR", value: 125 }, { text: "CAR STAYING AT 26 FLOOR", value: 126 }, { text: "CAR STAYING AT 27 FLOOR", value: 127 }, { text: "CAR STAYING AT 28 FLOOR", value: 128 }, { text: "CAR STAYING AT 29 FLOOR", value: 129 }, { text: "CAR STAYING AT 30 FLOOR", value: 130 }, { text: "CAR STAYING AT 31 FLOOR", value: 131 }, { text: "CAR STAYING AT 32 FLOOR", value: 132 }, { text: "CAR STAYING AT 33 FLOOR", value: 133 }, { text: "CAR STAYING AT 34 FLOOR", value: 134 }, { text: "CAR STAYING AT 35 FLOOR", value: 135 }, { text: "CAR STAYING AT 36 FLOOR", value: 136 }, { text: "CAR STAYING AT 37 FLOOR", value: 137 }, { text: "CAR STAYING AT 38 FLOOR", value: 138 }, { text: "CAR STAYING AT 39 FLOOR", value: 139 }, { text: "CAR STAYING AT 40 FLOOR", value: 140 }, { text: "CAR STAYING AT 41 FLOOR", value: 141 }, { text: "CAR STAYING AT 42 FLOOR", value: 142 }, { text: "CAR STAYING AT 43 FLOOR", value: 143 }, { text: "CAR STAYING AT 44 FLOOR", value: 144 }, { text: "CAR STAYING AT 45 FLOOR", value: 145 }, { text: "CAR STAYING AT 46 FLOOR", value: 146 }, { text: "CAR STAYING AT 47 FLOOR", value: 147 }, { text: "CAR STAYING AT 48 FLOOR", value: 148 }, { text: "CAR STAYING AT 49 FLOOR", value: 149 }, { text: "CAR STAYING AT 50 FLOOR", value: 150 }, { text: "CAR STAYING AT 51 FLOOR", value: 151 }, { text: "CAR STAYING AT 52 FLOOR", value: 152 }, { text: "CAR STAYING AT 53 FLOOR", value: 153 }, { text: "CAR STAYING AT 54 FLOOR", value: 154 }, { text: "CAR STAYING AT 55 FLOOR", value: 155 }, { text: "CAR STAYING AT 56 FLOOR", value: 156 }, { text: "CAR STAYING AT 57 FLOOR", value: 157 }, { text: "CAR STAYING AT 58 FLOOR", value: 158 }, { text: "CAR STAYING AT 59 FLOOR", value: 159 }, { text: "CAR STAYING AT 60 FLOOR", value: 160 }, { text: "CAR STAYING AT 61 FLOOR", value: 161 }, { text: "CAR STAYING AT 62 FLOOR", value: 162 }, { text: "CAR STAYING AT 63 FLOOR", value: 163 }, { text: "CAR IS AT 0 FLOOR", value: 200 }, { text: "CAR IS AT 1 FLOOR", value: 201 }, { text: "CAR IS AT 2 FLOOR", value: 202 }, { text: "CAR IS AT 3 FLOOR", value: 203 }, { text: "CAR IS AT 4 FLOOR", value: 204 }, { text: "CAR IS AT 5 FLOOR", value: 205 }, { text: "CAR IS AT 6 FLOOR", value: 206 }, { text: "CAR IS AT 7 FLOOR", value: 207 }, { text: "CAR IS AT 8 FLOOR", value: 208 }, { text: "CAR IS AT 9 FLOOR", value: 209 }, { text: "CAR IS AT 10 FLOOR", value: 210 }, { text: "CAR IS AT 11 FLOOR", value: 211 }, { text: "CAR IS AT 12 FLOOR", value: 212 }, { text: "CAR IS AT 13 FLOOR", value: 213 }, { text: "CAR IS AT 14 FLOOR", value: 214 }, { text: "CAR IS AT 15 FLOOR", value: 215 }, { text: "CAR IS AT 16 FLOOR", value: 216 }, { text: "CAR IS AT 17 FLOOR", value: 217 }, { text: "CAR IS AT 18 FLOOR", value: 218 }, { text: "CAR IS AT 19 FLOOR", value: 219 }, { text: "CAR IS AT 20 FLOOR", value: 220 }, { text: "CAR IS AT 21 FLOOR", value: 221 }, { text: "CAR IS AT 22 FLOOR", value: 222 }, { text: "CAR IS AT 23 FLOOR", value: 223 }, { text: "CAR IS AT 24 FLOOR", value: 224 }, { text: "CAR IS AT 25 FLOOR", value: 225 }, { text: "CAR IS AT 26 FLOOR", value: 226 }, { text: "CAR IS AT 27 FLOOR", value: 227 }, { text: "CAR IS AT 28 FLOOR", value: 228 }, { text: "CAR IS AT 29 FLOOR", value: 229 }, { text: "CAR IS AT 30 FLOOR", value: 230 }, { text: "CAR IS AT 31 FLOOR", value: 231 }, { text: "CAR IS AT 32 FLOOR", value: 232 }, { text: "CAR IS AT 33 FLOOR", value: 233 }, { text: "CAR IS AT 34 FLOOR", value: 234 }, { text: "CAR IS AT 35 FLOOR", value: 235 }, { text: "CAR IS AT 36 FLOOR", value: 236 }, { text: "CAR IS AT 37 FLOOR", value: 237 }, { text: "CAR IS AT 38 FLOOR", value: 238 }, { text: "CAR IS AT 39 FLOOR", value: 239 }, { text: "CAR IS AT 40 FLOOR", value: 240 }, { text: "CAR IS AT 41 FLOOR", value: 241 }, { text: "CAR IS AT 42 FLOOR", value: 242 }, { text: "CAR IS AT 43 FLOOR", value: 243 }, { text: "CAR IS AT 44 FLOOR", value: 244 }, { text: "CAR IS AT 45 FLOOR", value: 245 }, { text: "CAR IS AT 46 FLOOR", value: 246 }, { text: "CAR IS AT 47 FLOOR", value: 247 }, { text: "CAR IS AT 48 FLOOR", value: 248 }, { text: "CAR IS AT 49 FLOOR", value: 249 }],
             error: null,
-            interval: null
+            interval: null,
+            edit: false
         };
     },
 
     methods: {
         setFormFromResponse: function setFormFromResponse(data) {
-            this.form.S1 = parseInt(data.output_params.substring(10, 12), 16);
-            this.form.S2 = parseInt(data.output_params.substring(12, 14), 16);
-            this.form.S3 = parseInt(data.output_params.substring(14, 16), 16);
-            this.form.S4 = parseInt(data.output_params.substring(16, 18), 16);
-            this.form.O1 = parseInt(data.output_params.substring(18, 20), 16);
-            this.form.O2 = parseInt(data.output_params.substring(20, 22), 16);
-            this.form.O3 = parseInt(data.output_params.substring(22, 24), 16);
-            this.form.O4 = parseInt(data.output_params.substring(24, 26), 16);
-            this.form.O5 = parseInt(data.output_params.substring(26, 28), 16);
-            this.form.O6 = parseInt(data.output_params.substring(28, 30), 16);
-            this.form.O7 = parseInt(data.output_params.substring(30, 32), 16);
-            this.form.O8 = parseInt(data.output_params.substring(32, 34), 16);
-            this.form.O9 = parseInt(data.output_params.substring(34, 36), 16);
-            this.form.OA = parseInt(data.output_params.substring(36, 38), 16);
-            this.form.OB = parseInt(data.output_params.substring(38, 40), 16);
-            this.form.OC = parseInt(data.output_params.substring(40, 42), 16);
-            this.form.R1 = parseInt(data.output_params.substring(42, 44), 16);
-            this.form.R2 = parseInt(data.output_params.substring(44, 46), 16);
-            this.form.R3 = parseInt(data.output_params.substring(46, 48), 16);
-            this.form.R4 = parseInt(data.output_params.substring(48, 50), 16);
-            this.form.R5 = parseInt(data.output_params.substring(50, 52), 16);
-            this.form.R6 = parseInt(data.output_params.substring(52, 54), 16);
-            this.form.R7 = parseInt(data.output_params.substring(54, 56), 16);
-            this.form.E1 = parseInt(data.output_params.substring(56, 58), 16);
-            this.form.E2 = parseInt(data.output_params.substring(58, 60), 16);
-            this.form.E3 = parseInt(data.output_params.substring(60, 62), 16);
-            this.form.E4 = parseInt(data.output_params.substring(62, 64), 16);
-            this.form.E5 = parseInt(data.output_params.substring(64, 66), 16);
-            this.form.E6 = parseInt(data.output_params.substring(66, 68), 16);
-            this.form.E7 = parseInt(data.output_params.substring(68, 70), 16);
-            this.form.E8 = parseInt(data.output_params.substring(70, 72), 16);
-            this.form.ES1 = parseInt(data.output_params.substring(72, 74), 16);
-            this.form.KK = parseInt(data.output_params.substring(74, 76), 16);
-            this.form.KA = parseInt(data.output_params.substring(76, 78), 16);
+            if (!this.edit) {
+                this.form.S1 = parseInt(data.output_params.substring(10, 12), 16);
+                this.form.S2 = parseInt(data.output_params.substring(12, 14), 16);
+                this.form.S3 = parseInt(data.output_params.substring(14, 16), 16);
+                this.form.S4 = parseInt(data.output_params.substring(16, 18), 16);
+                this.form.O1 = parseInt(data.output_params.substring(18, 20), 16);
+                this.form.O2 = parseInt(data.output_params.substring(20, 22), 16);
+                this.form.O3 = parseInt(data.output_params.substring(22, 24), 16);
+                this.form.O4 = parseInt(data.output_params.substring(24, 26), 16);
+                this.form.O5 = parseInt(data.output_params.substring(26, 28), 16);
+                this.form.O6 = parseInt(data.output_params.substring(28, 30), 16);
+                this.form.O7 = parseInt(data.output_params.substring(30, 32), 16);
+                this.form.O8 = parseInt(data.output_params.substring(32, 34), 16);
+                this.form.O9 = parseInt(data.output_params.substring(34, 36), 16);
+                this.form.OA = parseInt(data.output_params.substring(36, 38), 16);
+                this.form.OB = parseInt(data.output_params.substring(38, 40), 16);
+                this.form.OC = parseInt(data.output_params.substring(40, 42), 16);
+                this.form.R1 = parseInt(data.output_params.substring(42, 44), 16);
+                this.form.R2 = parseInt(data.output_params.substring(44, 46), 16);
+                this.form.R3 = parseInt(data.output_params.substring(46, 48), 16);
+                this.form.R4 = parseInt(data.output_params.substring(48, 50), 16);
+                this.form.R5 = parseInt(data.output_params.substring(50, 52), 16);
+                this.form.R6 = parseInt(data.output_params.substring(52, 54), 16);
+                this.form.R7 = parseInt(data.output_params.substring(54, 56), 16);
+                this.form.E1 = parseInt(data.output_params.substring(56, 58), 16);
+                this.form.E2 = parseInt(data.output_params.substring(58, 60), 16);
+                this.form.E3 = parseInt(data.output_params.substring(60, 62), 16);
+                this.form.E4 = parseInt(data.output_params.substring(62, 64), 16);
+                this.form.E5 = parseInt(data.output_params.substring(64, 66), 16);
+                this.form.E6 = parseInt(data.output_params.substring(66, 68), 16);
+                this.form.E7 = parseInt(data.output_params.substring(68, 70), 16);
+                this.form.E8 = parseInt(data.output_params.substring(70, 72), 16);
+                this.form.ES1 = parseInt(data.output_params.substring(72, 74), 16);
+                this.form.KK = parseInt(data.output_params.substring(74, 76), 16);
+                this.form.KA = parseInt(data.output_params.substring(76, 78), 16);
+            }
         },
         fetchData: function fetchData() {
             var _this = this;
@@ -44665,8 +45369,18 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
             });
         },
         onSubmit: function onSubmit(evt) {
+            var _this2 = this;
+
             evt.preventDefault();
-            alert(JSON.stringify(this.form));
+            var value = this.form.S1 + "," + this.form.S2 + "," + this.form.S3 + "," + this.form.S4 + "," + this.form.O1 + "," + this.form.O2 + "," + this.form.O3 + "," + this.form.O4 + "," + this.form.O5 + "," + this.form.O6 + "," + this.form.O7 + "," + this.form.O8 + "," + this.form.O9 + "," + this.form.OA + "," + this.form.OB + "," + this.form.OC + "," + this.form.R1 + "," + this.form.R2 + "," + this.form.R3 + "," + this.form.R4 + "," + this.form.R5 + "," + this.form.R6 + "," + this.form.R7 + "," + this.form.E1 + "," + this.form.E2 + "," + this.form.E3 + "," + this.form.E4 + "," + this.form.E5 + "," + this.form.E6 + "," + this.form.E7 + "," + this.form.E8 + "," + this.form.ES1 + "," + this.form.KK + "," + this.form.KA;
+
+            var params = {
+                'value': value,
+                'parameterType': 'output_params'
+            };
+            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.post('/api/lift-param-change', params).then(function (response) {
+                _this2.edit = false;
+            });
         }
     },
     created: function created() {
@@ -44697,6 +45411,71 @@ var render = function() {
       _c("h3", [_vm._v("Output parameters")]),
       _vm._v(" "),
       _c(
+        "div",
+        { staticClass: "fixedElement" },
+        [
+          _c(
+            "b-button",
+            {
+              directives: [
+                {
+                  name: "show",
+                  rawName: "v-show",
+                  value: !_vm.edit,
+                  expression: "!edit"
+                }
+              ],
+              attrs: { variant: "primary" },
+              on: {
+                click: function($event) {
+                  _vm.edit = true
+                }
+              }
+            },
+            [_vm._v("Edit")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-button",
+            {
+              directives: [
+                {
+                  name: "show",
+                  rawName: "v-show",
+                  value: _vm.edit,
+                  expression: "edit"
+                }
+              ],
+              attrs: { variant: "danger" },
+              on: {
+                click: function($event) {
+                  _vm.edit = false
+                }
+              }
+            },
+            [_vm._v("Cancel")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-button",
+            {
+              directives: [
+                {
+                  name: "show",
+                  rawName: "v-show",
+                  value: _vm.edit,
+                  expression: "edit"
+                }
+              ],
+              attrs: { type: "submit", variant: "success" }
+            },
+            [_vm._v("Submit")]
+          )
+        ],
+        1
+      ),
+      _vm._v(" "),
+      _c(
         "b-form-group",
         {
           attrs: {
@@ -44710,7 +45489,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "S1", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "S1",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.S1,
               callback: function($$v) {
@@ -44737,7 +45521,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "S2", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "S2",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.S2,
               callback: function($$v) {
@@ -44764,7 +45553,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "S3", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "S3",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.S3,
               callback: function($$v) {
@@ -44791,7 +45585,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "S4", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "S4",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.S4,
               callback: function($$v) {
@@ -44818,7 +45617,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "O1", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "O1",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.O1,
               callback: function($$v) {
@@ -44845,7 +45649,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "O2", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "O2",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.O2,
               callback: function($$v) {
@@ -44872,7 +45681,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "O3", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "O3",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.O3,
               callback: function($$v) {
@@ -44899,7 +45713,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "O4", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "O4",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.O4,
               callback: function($$v) {
@@ -44926,7 +45745,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "O5", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "O5",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.O5,
               callback: function($$v) {
@@ -44953,7 +45777,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "O6", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "O6",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.O6,
               callback: function($$v) {
@@ -44980,7 +45809,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "O7", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "O7",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.O7,
               callback: function($$v) {
@@ -45007,7 +45841,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "O8", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "O8",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.O8,
               callback: function($$v) {
@@ -45034,7 +45873,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "O9", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "O9",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.O9,
               callback: function($$v) {
@@ -45061,7 +45905,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "OA", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "OA",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.OA,
               callback: function($$v) {
@@ -45088,7 +45937,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "OB", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "OB",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.OB,
               callback: function($$v) {
@@ -45115,7 +45969,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "OC", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "OC",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.OC,
               callback: function($$v) {
@@ -45142,7 +46001,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "R1", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "R1",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.R1,
               callback: function($$v) {
@@ -45169,7 +46033,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "R2", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "R2",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.R2,
               callback: function($$v) {
@@ -45196,7 +46065,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "R3", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "R3",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.R3,
               callback: function($$v) {
@@ -45223,7 +46097,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "R4", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "R4",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.R4,
               callback: function($$v) {
@@ -45250,7 +46129,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "R5", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "R5",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.R5,
               callback: function($$v) {
@@ -45277,7 +46161,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "R6", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "R6",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.R6,
               callback: function($$v) {
@@ -45304,7 +46193,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "R7", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "R7",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.R7,
               callback: function($$v) {
@@ -45331,7 +46225,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "E1", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "E1",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.E1,
               callback: function($$v) {
@@ -45358,7 +46257,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "E2", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "E2",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.E2,
               callback: function($$v) {
@@ -45385,7 +46289,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "E3", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "E3",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.E3,
               callback: function($$v) {
@@ -45412,7 +46321,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "E4", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "E4",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.E4,
               callback: function($$v) {
@@ -45439,7 +46353,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "E5", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "E5",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.E5,
               callback: function($$v) {
@@ -45466,7 +46385,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "E6", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "E6",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.E6,
               callback: function($$v) {
@@ -45493,7 +46417,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "E7", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "E7",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.E7,
               callback: function($$v) {
@@ -45520,7 +46449,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "E8", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "E8",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.E8,
               callback: function($$v) {
@@ -45547,7 +46481,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "ES1", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "ES1",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.ES1,
               callback: function($$v) {
@@ -45574,7 +46513,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "KK", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "KK",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.KK,
               callback: function($$v) {
@@ -45601,7 +46545,12 @@ var render = function() {
         },
         [
           _c("b-form-select", {
-            attrs: { id: "KA", options: _vm.inputs, required: "" },
+            attrs: {
+              id: "KA",
+              options: _vm.inputs,
+              required: "",
+              disabled: !_vm.edit
+            },
             model: {
               value: _vm.form.KA,
               callback: function($$v) {
