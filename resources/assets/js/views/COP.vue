@@ -37,7 +37,7 @@ export default {
 			  	var params = {
 					action: this.form.floor,
 				};
-			  	axios.post('/api/lift-action', params).then(response => {
+			  	axios.post('/lift-action', params).then(response => {
 				    
 				});
 		  	}

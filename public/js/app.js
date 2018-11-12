@@ -34876,6 +34876,15 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 //
 //
 //
+//
+//
+//
+//
+//
+//
+//
+//
+//
 
 /* harmony default export */ __webpack_exports__["default"] = ({});
 
@@ -34970,6 +34979,28 @@ var render = function() {
                       )
                     ],
                     1
+                  )
+                ],
+                1
+              ),
+              _vm._v(" "),
+              _c(
+                "b-navbar-nav",
+                { staticClass: "ml-auto" },
+                [
+                  _c(
+                    "b-nav-item-dropdown",
+                    { attrs: { right: "" } },
+                    [
+                      _c("template", { slot: "button-content" }, [
+                        _c("em", [_vm._v("User")])
+                      ]),
+                      _vm._v(" "),
+                      _c("b-dropdown-item", { attrs: { href: "/logout" } }, [
+                        _vm._v("Signout")
+                      ])
+                    ],
+                    2
                   )
                 ],
                 1
@@ -35467,7 +35498,7 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 
             this.error = this.users = null;
             this.loading = true;
-            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.get('/api/lift-status').then(function (response) {
+            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.get('/lift-status').then(function (response) {
                 _this.setFormFromResponse(response.data);
             });
         },
@@ -35481,7 +35512,7 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
                 'value': value,
                 'parameterType': 'main_params'
             };
-            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.post('/api/lift-param-change', params).then(function (response) {
+            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.post('/lift-param-change', params).then(function (response) {
                 _this2.edit = false;
             });
         }
@@ -38263,7 +38294,7 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
         fetchData: function fetchData() {
             var _this = this;
 
-            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.get('/api/lift-status').then(function (response) {
+            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.get('/lift-status').then(function (response) {
                 _this.setFormFromResponse(response.data);
             });
         },
@@ -38279,7 +38310,7 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
                 'value': value,
                 'parameterType': 'auxilary_params'
             };
-            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.post('/api/lift-param-change', params).then(function (response) {
+            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.post('/lift-param-change', params).then(function (response) {
                 _this2.edit = false;
             });
         }
@@ -41331,7 +41362,7 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
         fetchData: function fetchData() {
             var _this = this;
 
-            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.get('/api/lift-status').then(function (response) {
+            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.get('/lift-status').then(function (response) {
                 _this.setFormFromResponse(response.data);
             });
         },
@@ -41345,7 +41376,7 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
                 'value': value,
                 'parameterType': 'time_params'
             };
-            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.post('/api/lift-param-change', params).then(function (response) {
+            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.post('/lift-param-change', params).then(function (response) {
                 _this2.edit = false;
             });
         }
@@ -43584,7 +43615,7 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
         fetchData: function fetchData() {
             var _this = this;
 
-            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.get('/api/lift-status').then(function (response) {
+            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.get('/lift-status').then(function (response) {
                 _this.setFormFromResponse(response.data);
             });
         },
@@ -43598,7 +43629,7 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
                 'value': value,
                 'parameterType': 'input_params'
             };
-            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.post('/api/lift-param-change', params).then(function (response) {
+            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.post('/lift-param-change', params).then(function (response) {
                 _this2.edit = false;
             });
         }
@@ -45364,7 +45395,7 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
         fetchData: function fetchData() {
             var _this = this;
 
-            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.get('/api/lift-status').then(function (response) {
+            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.get('/lift-status').then(function (response) {
                 _this.setFormFromResponse(response.data);
             });
         },
@@ -45378,7 +45409,7 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
                 'value': value,
                 'parameterType': 'output_params'
             };
-            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.post('/api/lift-param-change', params).then(function (response) {
+            __WEBPACK_IMPORTED_MODULE_0_axios___default.a.post('/lift-param-change', params).then(function (response) {
                 _this2.edit = false;
             });
         }
@@ -46671,7 +46702,7 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 				var params = {
 					action: this.form.floor
 				};
-				__WEBPACK_IMPORTED_MODULE_0_axios___default.a.post('/api/lift-action', params).then(function (response) {});
+				__WEBPACK_IMPORTED_MODULE_0_axios___default.a.post('/lift-action', params).then(function (response) {});
 			}
 		}
 	}
@@ -46847,7 +46878,7 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 				var params = {
 					action: this.form.direction + "-" + this.form.floor
 				};
-				__WEBPACK_IMPORTED_MODULE_0_axios___default.a.post('/api/lift-action', params).then(function (response) {});
+				__WEBPACK_IMPORTED_MODULE_0_axios___default.a.post('/lift-action', params).then(function (response) {});
 			}
 		}
 	}

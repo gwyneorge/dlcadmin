@@ -836,7 +836,7 @@ export default {
             }
         },
         fetchData() {
-            axios.get('/api/lift-status').then(response => {
+            axios.get('/lift-status').then(response => {
                 this.setFormFromResponse(response.data);
             });
         },
@@ -892,7 +892,7 @@ export default {
                 'value': value,
                 'parameterType' : 'time_params'
             };
-            axios.post('/api/lift-param-change', params).then(response => {
+            axios.post('/lift-param-change', params).then(response => {
                this.edit = false; 
             });
         },
