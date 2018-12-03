@@ -35039,7 +35039,7 @@ if (false) {
 var disposed = false
 var normalizeComponent = __webpack_require__(10)
 /* script */
-var __vue_script__ = null
+var __vue_script__ = __webpack_require__(252)
 /* template */
 var __vue_template__ = __webpack_require__(204)
 /* template functional */
@@ -35087,7 +35087,450 @@ var render = function() {
   var _vm = this
   var _h = _vm.$createElement
   var _c = _vm._self._c || _h
-  return _c("div", [_vm._v("This is the homepage")])
+  return _c(
+    "b-container",
+    { staticClass: "text-light text-center", attrs: { fluid: "" } },
+    [
+      _c(
+        "b-row",
+        [
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["120"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("120")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["130"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("130")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["140"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("140")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["817"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("817")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["818"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("818")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["869"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("869")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["870"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("870")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["CNT"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("CNT")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["RUN"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("RUN")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["FRM"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("FRM")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["WTM"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("WTM")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["PTC"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("PTC")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["FKK"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("FKK")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["EKS"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("EKS")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["M4"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("M4")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["M3"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("M3")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["M2"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("M2")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["THR"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("THR")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["HU"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("HU")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["HD"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("HD")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["M1"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("M1")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["M0"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("M0")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["804"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("804")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["DIK"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("DIK")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["LDB"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("LDB")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["802"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("802")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["805"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("805")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["FR2"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("FR2")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["FR1"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("FR1")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["DL2"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("DL2")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["FT2"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("FT2")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["DT2"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("DT2")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["K22"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("K22")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["DL1"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("DL1")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["FOT"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("FOT")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["DTS"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("DTS")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["K20"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("K20")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["551"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("551")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["501"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("501")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["550"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("550")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["500"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("500")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["ML2"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("ML2")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["DER"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("DER")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["FDT"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("FDT")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["MKU"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("MKU")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["MK"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("MK")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["ML1"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("ML1")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["RF"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("RF")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["RH"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("RH")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["RD"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("RD")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["RU"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("RU")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["KA"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("KA")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["KK"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("KK")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["2KA"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("2KA")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["2KK"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("2KK")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["R4"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("R4")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["R3"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("R3")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["R2"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("R2")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["R1"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("R1")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["O4"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("O4")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["O3"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("O3")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["O2"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("O2")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["O1"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("O1")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["S4"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("S4")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["S3"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("S3")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["S2"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("S2")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["S1"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("S1")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["CL"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("CL")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["39"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("39")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["35"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("35")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["32"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("32")]
+          ),
+          _vm._v(" "),
+          _c(
+            "b-col",
+            { class: [_vm.inputOutput["31"] ? "bg-success" : "bg-danger"] },
+            [_vm._v("31")]
+          )
+        ],
+        1
+      )
+    ],
+    1
+  )
 }
 var staticRenderFns = []
 render._withStripped = true
@@ -46987,6 +47430,295 @@ if (false) {
 /***/ (function(module, exports) {
 
 // removed by extract-text-webpack-plugin
+
+/***/ }),
+/* 245 */,
+/* 246 */,
+/* 247 */,
+/* 248 */,
+/* 249 */,
+/* 250 */,
+/* 251 */,
+/* 252 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_axios__ = __webpack_require__(15);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_axios___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_axios__);
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+
+
+/* harmony default export */ __webpack_exports__["default"] = ({
+		data: function data() {
+				return {
+						inputOutput: {
+								'120': false,
+								'130': false,
+								'140': false,
+								'817': false,
+								'818': false,
+								'869': false,
+								'870': false,
+								'CNT': false,
+								'RUN': false,
+								'FRM': false,
+								'WTM': false,
+								'PTC': false,
+								'FKK': false,
+								'EKS': false,
+								'M4': false,
+								'M3': false,
+								'M2': false,
+								'THR': false,
+								'HU': false,
+								'HD': false,
+								'M1': false,
+								'M0': false,
+								'804': false,
+								'DIK': false,
+								'LDB': false,
+								'802': false,
+								'805': false,
+								'FR2': false,
+								'FR1': false,
+								'DL2': false,
+								'FT2': false,
+								'DT2': false,
+								'K22': false,
+								'DL1': false,
+								'FOT': false,
+								'DTS': false,
+								'K20': false,
+								'551': false,
+								'501': false,
+								'550': false,
+								'500': false,
+								'ML2': false,
+								'DER': false,
+								'FDT': false,
+								'MKU': false,
+								'MK': false,
+								'ML1': false,
+								'RF': false,
+								'RH': false,
+								'RD': false,
+								'RU': false,
+								'KA': false,
+								'KK': false,
+								'2KA': false,
+								'2KK': false,
+								'R4': false,
+								'R3': false,
+								'R2': false,
+								'R1': false,
+								'O4': false,
+								'O3': false,
+								'O2': false,
+								'O1': false,
+								'S4': false,
+								'S3': false,
+								'S2': false,
+								'S1': false,
+								'CL': false,
+								'39': false,
+								'35': false,
+								'32': false,
+								'31': false
+						},
+						interval: null
+				};
+		},
+
+		methods: {
+				setBooleanFromString: function setBooleanFromString(data) {
+						if (data == '1') return true;else return false;
+				},
+				setFromResponse: function setFromResponse(data) {
+						var responseArray = data['input_output'].split(" ");
+						var tmpByte = responseArray[33];
+						this.inputOutput['120'] = this.setBooleanFromString(tmpByte.substring(0, 1));
+						this.inputOutput['130'] = this.setBooleanFromString(tmpByte.substring(1, 2));
+						this.inputOutput['140'] = this.setBooleanFromString(tmpByte.substring(2, 3));
+						this.inputOutput['817'] = this.setBooleanFromString(tmpByte.substring(3, 4));
+						this.inputOutput['818'] = this.setBooleanFromString(tmpByte.substring(4, 5));
+						this.inputOutput['870'] = this.setBooleanFromString(tmpByte.substring(5, 6));
+						this.inputOutput['CNT'] = this.setBooleanFromString(tmpByte.substring(6, 7));
+						tmpByte = responseArray[66];
+						this.inputOutput['RUN'] = this.setBooleanFromString(tmpByte.substring(0, 1));
+						this.inputOutput['FRM'] = this.setBooleanFromString(tmpByte.substring(6, 7));
+						this.inputOutput['WTM'] = this.setBooleanFromString(tmpByte.substring(7, 8));
+						tmpByte = responseArray[67];
+						this.inputOutput['PTC'] = this.setBooleanFromString(tmpByte.substring(0, 1));
+						this.inputOutput['FKK'] = this.setBooleanFromString(tmpByte.substring(1, 2));
+						this.inputOutput['EKS'] = this.setBooleanFromString(tmpByte.substring(2, 3));
+						this.inputOutput['M4'] = this.setBooleanFromString(tmpByte.substring(3, 4));
+						this.inputOutput['M3'] = this.setBooleanFromString(tmpByte.substring(4, 5));
+						this.inputOutput['M2'] = this.setBooleanFromString(tmpByte.substring(5, 6));
+						this.inputOutput['THR'] = this.setBooleanFromString(tmpByte.substring(6, 7));
+						tmpByte = responseArray[68];
+						this.inputOutput['HU'] = this.setBooleanFromString(tmpByte.substring(3, 4));
+						this.inputOutput['HD'] = this.setBooleanFromString(tmpByte.substring(4, 5));
+						this.inputOutput['869'] = this.setBooleanFromString(tmpByte.substring(5, 6));
+						this.inputOutput['M1'] = this.setBooleanFromString(tmpByte.substring(6, 7));
+						this.inputOutput['M0'] = this.setBooleanFromString(tmpByte.substring(7, 8));
+						tmpByte = responseArray[69];
+						this.inputOutput['804'] = this.setBooleanFromString(tmpByte.substring(0, 1));
+						this.inputOutput['DIK'] = this.setBooleanFromString(tmpByte.substring(2, 3));
+						this.inputOutput['LDB'] = this.setBooleanFromString(tmpByte.substring(3, 4));
+						this.inputOutput['802'] = this.setBooleanFromString(tmpByte.substring(4, 5));
+						this.inputOutput['805'] = this.setBooleanFromString(tmpByte.substring(5, 6));
+						this.inputOutput['FR2'] = this.setBooleanFromString(tmpByte.substring(6, 7));
+						this.inputOutput['FR1'] = this.setBooleanFromString(tmpByte.substring(7, 8));
+						tmpByte = responseArray[61];
+						this.inputOutput['DL2'] = this.setBooleanFromString(tmpByte.substring(0, 1));
+						this.inputOutput['FT2'] = this.setBooleanFromString(tmpByte.substring(1, 2));
+						this.inputOutput['DT2'] = this.setBooleanFromString(tmpByte.substring(2, 3));
+						this.inputOutput['K22'] = this.setBooleanFromString(tmpByte.substring(3, 4));
+						this.inputOutput['DL1'] = this.setBooleanFromString(tmpByte.substring(4, 5));
+						this.inputOutput['FOT'] = this.setBooleanFromString(tmpByte.substring(5, 6));
+						this.inputOutput['DTS'] = this.setBooleanFromString(tmpByte.substring(6, 7));
+						this.inputOutput['K20'] = this.setBooleanFromString(tmpByte.substring(7, 8));
+						tmpByte = responseArray[62];
+						this.inputOutput['551'] = this.setBooleanFromString(tmpByte.substring(4, 5));
+						this.inputOutput['501'] = this.setBooleanFromString(tmpByte.substring(5, 6));
+						this.inputOutput['550'] = this.setBooleanFromString(tmpByte.substring(6, 7));
+						this.inputOutput['500'] = this.setBooleanFromString(tmpByte.substring(7, 8));
+						tmpByte = responseArray[63];
+						this.inputOutput['ML2'] = this.setBooleanFromString(tmpByte.substring(0, 1));
+						this.inputOutput['DER'] = this.setBooleanFromString(tmpByte.substring(1, 2));
+						this.inputOutput['FDT'] = this.setBooleanFromString(tmpByte.substring(2, 3));
+						this.inputOutput['MKU'] = this.setBooleanFromString(tmpByte.substring(5, 6));
+						this.inputOutput['MK'] = this.setBooleanFromString(tmpByte.substring(6, 7));
+						this.inputOutput['ML1'] = this.setBooleanFromString(tmpByte.substring(7, 8));
+						tmpByte = responseArray[59];
+						this.inputOutput['RF'] = this.setBooleanFromString(tmpByte.substring(4, 5));
+						this.inputOutput['RH'] = this.setBooleanFromString(tmpByte.substring(5, 6));
+						this.inputOutput['RD'] = this.setBooleanFromString(tmpByte.substring(6, 7));
+						this.inputOutput['RU'] = this.setBooleanFromString(tmpByte.substring(7, 8));
+						tmpByte = responseArray[73];
+						this.inputOutput['KA'] = this.setBooleanFromString(tmpByte.substring(0, 1));
+						this.inputOutput['KK'] = this.setBooleanFromString(tmpByte.substring(1, 2));
+						this.inputOutput['2KA'] = this.setBooleanFromString(tmpByte.substring(2, 3));
+						this.inputOutput['2KK'] = this.setBooleanFromString(tmpByte.substring(3, 4));
+						tmpByte = responseArray[65];
+						this.inputOutput['R4'] = this.setBooleanFromString(tmpByte.substring(0, 1));
+						this.inputOutput['R3'] = this.setBooleanFromString(tmpByte.substring(1, 2));
+						this.inputOutput['R2'] = this.setBooleanFromString(tmpByte.substring(2, 3));
+						this.inputOutput['R1'] = this.setBooleanFromString(tmpByte.substring(3, 4));
+						this.inputOutput['O4'] = this.setBooleanFromString(tmpByte.substring(4, 5));
+						this.inputOutput['O3'] = this.setBooleanFromString(tmpByte.substring(5, 6));
+						this.inputOutput['O2'] = this.setBooleanFromString(tmpByte.substring(6, 7));
+						this.inputOutput['O1'] = this.setBooleanFromString(tmpByte.substring(7, 8));
+						tmpByte = responseArray[64];
+						this.inputOutput['S4'] = this.setBooleanFromString(tmpByte.substring(4, 5));
+						this.inputOutput['S3'] = this.setBooleanFromString(tmpByte.substring(5, 6));
+						this.inputOutput['S2'] = this.setBooleanFromString(tmpByte.substring(6, 7));
+						this.inputOutput['S1'] = this.setBooleanFromString(tmpByte.substring(7, 8));
+						tmpByte = responseArray[60];
+						this.inputOutput['CL'] = this.setBooleanFromString(tmpByte.substring(3, 4));
+						this.inputOutput['39'] = this.setBooleanFromString(tmpByte.substring(4, 5));
+						this.inputOutput['35'] = this.setBooleanFromString(tmpByte.substring(5, 6));
+						this.inputOutput['32'] = this.setBooleanFromString(tmpByte.substring(6, 7));
+						this.inputOutput['31'] = this.setBooleanFromString(tmpByte.substring(7, 8));
+				},
+				fetchData: function fetchData() {
+						var _this = this;
+
+						__WEBPACK_IMPORTED_MODULE_0_axios___default.a.get('/lift-status').then(function (response) {
+								_this.setFromResponse(response.data);
+						});
+				}
+		},
+		created: function created() {
+				this.fetchData();
+
+				this.interval = setInterval(function () {
+						this.fetchData();
+				}.bind(this), 1000);
+		},
+
+		beforeDestroy: function beforeDestroy() {
+				clearInterval(this.interval);
+		}
+});
 
 /***/ })
 /******/ ]);
