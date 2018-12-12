@@ -15,7 +15,7 @@ Route::get('/lift-status', function () {
     return json_encode($status);
 })->middleware('auth');
 
-Route::post('/lift-action', function (Request $request) {
+Route::post('/lift-action', function (Illuminate\Http\Request $request) {
 	$actionName = $request->input('action');
 
 	DB::table('lift_actions')->insert([
@@ -27,7 +27,7 @@ Route::post('/lift-action', function (Request $request) {
     return response('ok', 200);
 })->middleware('auth');
 
-Route::post('/lift-param-change', function (Request $request) {
+Route::post('/lift-param-change', function (Illuminate\Http\Request $request) {
 	$parameterType = $request->input('parameterType');
 	$value = $request->input('value');
 
